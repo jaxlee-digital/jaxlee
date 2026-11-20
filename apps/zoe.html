@@ -1,0 +1,152 @@
+---
+layout: default
+title: Zoe
+section: apps
+permalink: /apps/zoe/
+description: Countdown to December 2nd.
+---
+
+<article class="appslet zoe-app">
+  <header class="appslet__header">
+    <p class="appslet__eyebrow"><a href="{{ '/apps/' | relative_url }}">← Apps</a></p>
+    <h1>Zoe</h1>
+    <p class="appslet__description">Counting down to December 2nd.</p>
+  </header>
+
+  <div class="appslet__body">
+    <div class="zoe-countdown" id="zoe-countdown" aria-live="polite" aria-atomic="true">
+      <div class="zoe-unit">
+        <span class="zoe-num" id="zoe-days">--</span>
+        <span class="zoe-label">days</span>
+      </div>
+      <div class="zoe-sep" aria-hidden="true">:</div>
+      <div class="zoe-unit">
+        <span class="zoe-num" id="zoe-hours">--</span>
+        <span class="zoe-label">hours</span>
+      </div>
+      <div class="zoe-sep" aria-hidden="true">:</div>
+      <div class="zoe-unit">
+        <span class="zoe-num" id="zoe-mins">--</span>
+        <span class="zoe-label">min</span>
+      </div>
+      <div class="zoe-sep" aria-hidden="true">:</div>
+      <div class="zoe-unit">
+        <span class="zoe-num" id="zoe-secs">--</span>
+        <span class="zoe-label">sec</span>
+      </div>
+    </div>
+    <p class="zoe-target" id="zoe-target-label">December 2, 2026 — 1:30 PM</p>
+    <p class="zoe-done" id="zoe-done" hidden>🎉 It's time!</p>
+  </div>
+</article>
+
+<style>
+.zoe-app .appslet__body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 2rem;
+}
+
+.zoe-countdown {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.zoe-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 4rem;
+}
+
+.zoe-num {
+  font-size: clamp(2.5rem, 10vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.zoe-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.6;
+  margin-top: 0.25rem;
+}
+
+.zoe-sep {
+  font-size: clamp(2rem, 8vw, 4rem);
+  font-weight: 300;
+  line-height: 1;
+  opacity: 0.4;
+  padding-top: 0.05em;
+}
+
+.zoe-target {
+  font-size: 0.875rem;
+  opacity: 0.55;
+  margin: 0;
+}
+
+.zoe-done {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+</style>
+
+<script>
+(function () {
+  'use strict';
+
+  // Target: December 2, 2026, 1:30 PM Eastern (America/New_York)
+  // Using a date string that the browser resolves in local time is fragile;
+  // compute the UTC timestamp explicitly for ET offset.
+  // EST = UTC-5, EDT = UTC-4. Dec 2 is after DST ends (Nov 1) so EST (-5h).
+  // 1:30 PM EST = 18:30 UTC
+  var target = new Date('2026-12-02T18:30:00Z');
+
+  var daysEl  = document.getElementById('zoe-days');
+  var hoursEl = document.getElementById('zoe-hours');
+  var minsEl  = document.getElementById('zoe-mins');
+  var secsEl  = document.getElementById('zoe-secs');
+  var doneEl  = document.getElementById('zoe-done');
+  var cdEl    = document.getElementById('zoe-countdown');
+
+  function pad(n) {
+    return n < 10 ? '0' + n : '' + n;
+  }
+
+  function tick() {
+    var now  = Date.now();
+    var diff = target.getTime() - now;
+
+    if (diff <= 0) {
+      cdEl.hidden = true;
+      doneEl.hidden = false;
+      return;
+    }
+
+    var totalSecs = Math.floor(diff / 1000);
+    var secs  = totalSecs % 60;
+    var totalMins = Math.floor(totalSecs / 60);
+    var mins  = totalMins % 60;
+    var totalHours = Math.floor(totalMins / 60);
+    var hours = totalHours % 24;
+    var days  = Math.floor(totalHours / 24);
+
+    daysEl.textContent  = days;
+    hoursEl.textContent = pad(hours);
+    minsEl.textContent  = pad(mins);
+    secsEl.textContent  = pad(secs);
+  }
+
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
