@@ -59,3 +59,9 @@ permalink: /resumes/sailing/
     <figcaption>Eckerd College sailing team, 2007–2011.</figcaption>
   </figure>
 </section>
+
+<section class="prose contact-inline" id="contact">
+  <h2>Get in touch</h2>
+  <p>Looking for crew, a skipper, or want to talk sailing? Send a note.</p>
+  {% include contact-form.html %}
+</section>

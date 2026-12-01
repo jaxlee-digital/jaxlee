@@ -32,3 +32,9 @@ permalink: /about/
 
   <img class="neka-peek neka-peek--about" src="{{ '/assets/images/icons/neka/profile.png' | relative_url }}" alt="" aria-hidden="true">
 </section>
+
+<section class="prose contact-inline" id="contact">
+  <h2>Get in touch</h2>
+  <p>Questions, project ideas, or just saying hi. Send a note and I'll reply within a couple of days.</p>
+  {% include contact-form.html %}
+</section>

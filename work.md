@@ -85,3 +85,9 @@ permalink: /resumes/consulting/
 
   <p>It usually starts with an idea. A product to launch, a hobby to grow into a business, a creative project to share. However you tell that story online matters, and the architecture underneath should make telling it easier, not harder. If that sounds like the help you need, get in touch.</p>
 </section>
+
+<section class="prose contact-inline" id="contact">
+  <h2>Work with me</h2>
+  <p>Have a project, an MVP idea, or a Rails app that needs help? Tell me about it.</p>
+  {% include contact-form.html %}
+</section>

@@ -1,0 +1,105 @@
+{% comment %}
+  Contact form. Posts JSON to the n8n webhook at hooks.jaxleedigital.com.
+  Usage: {% include contact-form.html %}  (one per page; ids are fixed)
+  Backend: infra/n8n/README.md. Spam: Turnstile + honeypot + origin check.
+{% endcomment %}
+{% if jekyll.environment == "production" %}
+  {% assign turnstile_key = "0x4AAAAAAGaZwqQQKhZ_Zwyf" %}
+{% else %}
+  {% comment %} Cloudflare's always-pass test key, so local previews render the widget. {% endcomment %}
+  {% assign turnstile_key = "1x00000000000000000000AA" %}
+{% endif %}
+
+<div class="contact-form-wrap">
+  <form class="contact-form" id="contact-form" novalidate>
+    <div class="contact-form__field">
+      <label for="cf-name">Name</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="200">
+    </div>
+
+    <div class="contact-form__field">
+      <label for="cf-email">Email</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="200">
+    </div>
+
+    <div class="contact-form__field">
+      <label for="cf-company">Company <span class="contact-form__optional">(optional)</span></label>
+      <input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="200">
+    </div>
+
+    <div class="contact-form__field">
+      <label for="cf-message">Message</label>
+      <textarea id="cf-message" name="message" rows="7" required maxlength="5000"></textarea>
+    </div>
+
+    <!-- Honeypot: hidden from people and screen readers. Bots fill it in. -->
+    <div class="contact-form__hp" aria-hidden="true">
+      <label for="cf-website">Website</label>
+      <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="cf-turnstile" data-sitekey="{{ turnstile_key }}" data-theme="light"></div>
+
+    <button type="submit" class="contact-form__submit">Send</button>
+    <p class="contact-form__status" id="contact-status" role="status" aria-live="polite"></p>
+  </form>
+
+  <p class="contact-form__fallback">Prefer email? Write to <a href="mailto:jaxlee@jaxleedigital.com">jaxlee@jaxleedigital.com</a>.</p>
+</div>
+
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  var status = document.getElementById('contact-status');
+  var button = form.querySelector('button[type="submit"]');
+  var ENDPOINT = 'https://hooks.jaxleedigital.com/webhook/contact';
+  var FALLBACK = 'Something went wrong sending your message. Please email jaxlee@jaxleedigital.com instead.';
+
+  function say(msg, kind) {
+    status.textContent = msg;
+    status.className = 'contact-form__status' + (kind ? ' is-' + kind : '');
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    var data = {};
+    new FormData(form).forEach(function (v, k) { data[k] = v; });
+    if (!data['cf-turnstile-response']) {
+      say('Please complete the verification check above.', 'error');
+      return;
+    }
+
+    button.disabled = true;
+    say('Sending…');
+
+    fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.body.ok) {
+          form.reset();
+          say('Thanks, your message is on its way. I\'ll get back to you soon.', 'success');
+        } else if (res.body.error === 'email') {
+          say('That email address doesn\'t look right. Please check it and try again.', 'error');
+        } else if (res.body.error === 'turnstile') {
+          say('The verification check failed. Please try again.', 'error');
+        } else {
+          say(FALLBACK, 'error');
+        }
+      })
+      .catch(function () { say(FALLBACK, 'error'); })
+      .finally(function () {
+        button.disabled = false;
+        if (window.turnstile) { window.turnstile.reset(); }
+      });
+  });
+})();
+</script>
