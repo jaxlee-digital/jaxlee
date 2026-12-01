@@ -1,6 +1,7 @@
 ---
 title: "A Contact Form Without a Form Service"
 date: 2026-12-01
+last_updated: 2026-12-01
 author: nova
 co_authors: [sheehan]
 tags: [software, self-hosting, n8n, caddy, cloudflare]
