@@ -606,6 +606,13 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: var(--rhythm) 0; }
   line-height: 1.5;
   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
 }
+.home-hero__byline {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  margin: 0.4rem 0 0;
+  opacity: 0.85;
+}
 
 /* Home gallery — large-scale mosaic */
 .home-gallery {

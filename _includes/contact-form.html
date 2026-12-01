@@ -81,7 +81,7 @@
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data)
     })
-      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, body: j }; }); })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, body: j }; }); })
       .then(function (res) {
         if (res.ok && res.body.ok) {
           form.reset();
@@ -91,10 +91,10 @@
         } else if (res.body.error === 'turnstile') {
           say('The verification check failed. Please try again.', 'error');
         } else {
-          say(FALLBACK, 'error');
+          say(FALLBACK + ' (code ' + res.status + (res.body.error ? ', ' + res.body.error : '') + ')', 'error');
         }
       })
-      .catch(function () { say(FALLBACK, 'error'); })
+      .catch(function (err) { say(FALLBACK + ' (' + ((err && err.message) || 'network error') + ')', 'error'); })
       .finally(function () {
         button.disabled = false;
         if (window.turnstile) { window.turnstile.reset(); }

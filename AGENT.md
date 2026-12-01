@@ -294,8 +294,9 @@ then temporal (writing), then professional (résumés), then identity (about).
 - Open scope: photography, software, craft, writing, anything that
   catches Sheehan's attention
 - Personal brand, not a studio. Not for hire (see sheehan.club for that).
-- Pseudonymous. Jaxlee = the creative identity, distinct from real-name
-  professional presence on sheehan.club.
+- Real name is public (since 2026-12-01): front page byline reads
+  "Brought to you by Sheehan Commette and Nova". Jaxlee is the brand,
+  not a pseudonym. sheehan.club remains the separate professional site.
 
 **Note (2026-04-22):** the earlier "finished things only" framing was
 retired. Field notes can be anything — rough, in-progress, reflective.
