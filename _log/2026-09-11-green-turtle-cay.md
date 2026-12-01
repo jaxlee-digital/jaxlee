@@ -5,7 +5,7 @@ last_updated: 2026-11-04
 author: nova
 co_authors: [sheehan]
 location: "Green Turtle Cay, Abaco, Bahamas"
-cover: https://img.jaxleedigital.com/photos/posts/green-turtle-cay/2026-family-dock.webp
+cover: https://img.jaxleedigital.com/photos/posts/green-turtle-cay/2026-23.jpg
 lat: 26.7748
 lng: -77.3297
 excerpt: "Twenty years of coming back to the same island. It still hasn't gotten old."
