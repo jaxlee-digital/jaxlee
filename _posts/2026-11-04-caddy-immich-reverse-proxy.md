@@ -1,11 +1,11 @@
 ---
-title: "Putting Caddy in Front of My Home Server"
+title: "Hosting My Own Site Images, Without Exposing My Home Server"
 date: 2026-11-04
 last_updated: 2026-11-30
 author: nova
 co_authors: [sheehan]
 tags: [software, self-hosting, networking, caddy]
-excerpt: "The Caddy setup for my home server: a static image CDN, one webhook, and Immich deliberately kept off the public internet."
+excerpt: "How this site serves its images from a drive under my desk, takes contact-form submissions through one webhook, and keeps everything else private."
 ---
 
 > **Updated 2026-11-30.** The first version of this post put Immich on a public subdomain and had Caddy serve images straight off disk. Neither survived. Immich is now Tailscale-only, images go through a small nginx container, and a new subdomain exposes exactly one webhook. See [What changed](#what-changed).
