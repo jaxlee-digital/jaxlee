@@ -44,7 +44,7 @@ Systemd drop‑in at `/etc/systemd/system/ollama.service.d/override.conf`:
 
 ```
 [Service]
-Environment="OLLAMA_HOST=100.66.1.89:11434"
+Environment="OLLAMA_HOST=<tailnet-ip>:11434"
 Environment="OLLAMA_MODELS=/mnt/secondary/ollama"
 Environment="OLLAMA_CONTEXT_LENGTH=32768"
 Environment="OLLAMA_KEEP_ALIVE=24h"
@@ -105,7 +105,7 @@ Both layers (systemd + GNOME) need addressing. WiFi powersave dropping the radio
 
 Three layers:
 
-1. Bind address. Ollama listens only on `100.66.1.89:11434` (Tailscale interface). Other interfaces have no process to accept — TCP RST.
+1. Bind address. Ollama listens only on `<tailnet-ip>:11434` (Tailscale interface). Other interfaces have no process to accept — TCP RST.
 2. Firewalld drop rule for `tcp:11434` on the active zone (FedoraWorkstation, not public — Fedora Workstation's default isn't what most guides assume). Belt‑and‑suspenders if the bind ever drifts.
 3. Tailscale interface in `trusted` zone. This was the bug that took longest to find. Local API worked, but my MacBook couldn't connect — TCP timeouts. `tailscale0` had no zone assignment, so traffic was being processed under the default zone's drop rule:
 
