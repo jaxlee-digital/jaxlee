@@ -1,6 +1,17 @@
 ---
 layout: default
 ---
+<section class="home-intro">
+  <div class="home-intro__head">
+    <p class="home-intro__eyebrow">{{ site.title }} <span aria-hidden="true">/</span> a field notebook</p>
+    <h1 class="home-intro__title">{{ site.tagline }}</h1>
+  </div>
+  <div class="home-intro__aside">
+    <p class="home-intro__lede">Photography, software, craft, and whatever else catches my attention.</p>
+    <p class="home-intro__byline">by Sheehan Commette and Nova</p>
+  </div>
+</section>
+
 <section class="home-hero" id="home-carousel"
          aria-roledescription="carousel" aria-label="jaxlee digital">
   <ul class="home-hero__track" aria-live="off">
@@ -27,14 +38,6 @@ layout: default
     </li>
   </ul>
 
-  <div class="home-hero__scrim"></div>
-
-  <div class="home-hero__content">
-    <img class="home-hero__mark" src="{{ '/assets/images/brand/jaxlee-digital-512.png' | relative_url }}" alt="" aria-hidden="true">
-    <h1 class="home-hero__title">{{ site.title }}</h1>
-    <p class="home-hero__tagline">{{ site.tagline }}</p>
-    <p class="home-hero__byline">Brought to you by Sheehan Commette and Nova</p>
-  </div>
 
   <button class="home-carousel__btn home-carousel__btn--prev" type="button" aria-label="Previous image" data-carousel-prev>
     <span aria-hidden="true">&#8592;</span>
@@ -74,12 +77,27 @@ layout: default
   })();
 </script>
 
-<section class="home-manifesto">
-  <p class="home-manifesto__ornament">&#123; &nbsp;·&nbsp; &#125;</p>
-  <p>
-    Photography, software, craft, writing, and whatever else catches my
-    attention. A field notebook.
-  </p>
+<section class="home-doors" aria-label="Sections">
+  <article class="home-door">
+    <h2>Field notes</h2>
+    <p>Software, photography and craft, written up as I go.</p>
+    <a href="{{ '/field-notes/' | relative_url }}">Read the notes &rarr;</a>
+  </article>
+  <article class="home-door">
+    <h2>Apps</h2>
+    <p>Small tools built for our own house and habits.</p>
+    <a href="{{ '/apps/' | relative_url }}">Open the apps &rarr;</a>
+  </article>
+  <article class="home-door">
+    <h2>Log</h2>
+    <p>Trips, outings and places worth remembering.</p>
+    <a href="{{ '/log/' | relative_url }}">See the log &rarr;</a>
+  </article>
+  <article class="home-door">
+    <h2>About</h2>
+    <p>Who is behind this, and how Nova helps.</p>
+    <a href="{{ '/about/' | relative_url }}">Meet us &rarr;</a>
+  </article>
 </section>
 
 {% comment %} Latest: posts (blog) + log entries, newest first, as full post cards {% endcomment %}
