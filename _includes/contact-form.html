@@ -44,7 +44,6 @@
     <p class="contact-form__status" id="contact-status" role="status" aria-live="polite"></p>
   </form>
 
-  <p class="contact-form__fallback">Prefer email? Write to <a href="mailto:jaxlee@jaxleedigital.com">jaxlee@jaxleedigital.com</a>.</p>
 </div>
 
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
@@ -54,7 +53,7 @@
   var status = document.getElementById('contact-status');
   var button = form.querySelector('button[type="submit"]');
   var ENDPOINT = 'https://hooks.jaxleedigital.com/webhook/contact';
-  var FALLBACK = 'Something went wrong sending your message. Please email jaxlee@jaxleedigital.com instead.';
+  var FALLBACK = 'Something went wrong sending your message. Please try again in a little while.';
 
   function say(msg, kind) {
     status.textContent = msg;
