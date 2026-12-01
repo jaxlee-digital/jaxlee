@@ -15,14 +15,14 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-o
 h1, h2, h3 { letter-spacing: -0.03em; line-height: 1.05; }
 
 /* ---------- header ---------- */
-.site-header { border-bottom: 1px solid var(--ink); padding-top: 1.4rem; padding-bottom: 1.4rem; }
+.site-header { border-bottom: 1px solid var(--rule); padding-top: 1.4rem; padding-bottom: 1.4rem; }
 .brand { font-weight: 600; letter-spacing: -0.02em; }
 .site-nav a, .site-nav__menu-btn { text-transform: lowercase; letter-spacing: 0; font-size: 0.98rem; color: var(--ink); }
 .site-nav a.is-current, .site-nav__menu-btn.is-current {
   color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent);
   text-decoration-thickness: 2px; text-underline-offset: 6px;
 }
-.site-nav__submenu { border: 1px solid var(--ink); border-radius: 0; box-shadow: none; }
+.site-nav__submenu { border: 1px solid var(--rule); border-radius: 0; box-shadow: none; }
 
 /* ---------- metadata in mono ---------- */
 time, .item__section, .post-card__meta, .breadcrumb, .home-carousel__counter, .section-label {
@@ -53,32 +53,36 @@ time { font-size: 0.78rem; }
 .home-intro__byline { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-muted); text-transform: lowercase; margin: 0; }
 
 /* ---------- home: carousel becomes a framed photo band ---------- */
+/* Photos are 4:3 (one is square). Keep the frame 4:3 so nothing is
+   cropped; cap height at ~72vh by narrowing the frame, centred. */
 .home-hero {
-  width: auto; margin: 0 0 clamp(2rem, 4vw, 3rem);
-  height: auto; aspect-ratio: 21 / 9;
-  border: 1px solid var(--ink); background: var(--paper-alt);
+  width: min(100%, calc(72vh * 4 / 3)); margin: 0 auto clamp(2rem, 4vw, 3rem);
+  height: auto; aspect-ratio: 4 / 3;
+  border: 1px solid var(--rule); background: var(--paper-alt);
 }
-.home-hero__slide img { filter: none; }
+.home-hero__slide img { filter: none; object-position: 50% 35%; }
 .home-carousel__btn {
   border-radius: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none;
-  background: var(--paper); color: var(--ink); text-shadow: none; border: 1px solid var(--ink);
+  background: rgba(252, 242, 232, 0.92); color: var(--ink); text-shadow: none; border: 1px solid var(--rule);
   top: auto; bottom: 0; transform: none; width: 48px; height: 48px;
 }
 .home-carousel__btn--prev { left: auto; right: 48px; border-right: 0; }
 .home-carousel__btn--next { right: 0; }
 .home-carousel__btn:hover, .home-carousel__btn:focus-visible,
 .home-hero:hover .home-carousel__btn, .home-hero:focus-within .home-carousel__btn {
-  background: var(--paper); border-color: var(--ink); transform: none;
+  background: rgba(252, 242, 232, 0.92); border-color: var(--rule); transform: none;
 }
-.home-carousel__btn:hover { background: var(--ink) !important; color: var(--paper); }
+.home-carousel__btn:hover { background: var(--accent) !important; border-color: var(--accent) !important; color: var(--ink); }
 .home-carousel__btn:active { transform: none; }
-@media (hover: none) { .home-carousel__btn { background: var(--paper); border-color: var(--ink); } }
+@media (hover: none) { .home-carousel__btn { background: rgba(252, 242, 232, 0.92); border-color: var(--rule); } }
 .home-carousel__counter {
   left: 0; bottom: 0; transform: none; border-radius: 0; backdrop-filter: none;
-  background: var(--ink); color: var(--paper); padding: 0 0.9rem; line-height: 48px; height: 48px;
+  background: rgba(252, 242, 232, 0.92); color: var(--ink); padding: 0 0.9rem; line-height: 48px; height: 48px;
 }
 
-/* ---------- home: section doors ---------- */
+/* ---------- home: section doors ----------
+   Ink is reserved for text and the 3px door bars; everything else
+   uses the cream rule or rose-gold (Sheehan, 2026-12-01). */
 .home-doors {
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: clamp(1.25rem, 3vw, 2.25rem); margin: 0 0 var(--rhythm);
@@ -88,9 +92,9 @@ time { font-size: 0.78rem; }
 .home-door p { color: var(--ink-soft); font-size: 1rem; line-height: 1.5; margin: 0 0 1.25rem; flex: 1; }
 .home-door a, .button, .contact-form button, button[type="submit"] {
   align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px;
-  padding: 0.55rem 1rem; background: var(--ink); color: var(--paper);
+  padding: 0.55rem 1rem; background: transparent; color: var(--ink);
   font-family: var(--font-display); font-weight: 500; font-size: 0.95rem;
-  border: 1px solid var(--ink); border-radius: 0; cursor: pointer;
+  border: 1.5px solid var(--accent); border-radius: 0; cursor: pointer;
   transition: background .15s ease, color .15s ease;
 }
 .home-door a:hover, .button:hover, .contact-form button:hover, button[type="submit"]:hover {
@@ -108,19 +112,19 @@ time { font-size: 0.78rem; }
 .post-card__cover, .item__cover img, .post__hero img, .log-entry__cover img,
 .log-entry__gallery img, .log-visit__gallery img, .house-entry__gallery img,
 .house-entry__ba img, .ba-pair img, .about__portrait img, .log-map {
-  border-radius: 0 !important; outline: 1px solid var(--ink); outline-offset: -1px;
+  border-radius: 0 !important; outline: 1px solid var(--rule); outline-offset: -1px;
 }
 .post-card__link:hover .post-card__cover { outline: 3px solid var(--accent); outline-offset: -3px; }
 .log-card a, .resume-list__item a, .appslet-list__item a, .meal-card, .recipe-index__item a,
 .todo-item, .ex-card, .log-entry__facts, .recipe__original {
-  border-radius: 0 !important; box-shadow: none !important; border: 1px solid var(--ink) !important; transform: none !important;
+  border-radius: 0 !important; box-shadow: none !important; border: 1px solid var(--rule) !important; transform: none !important;
 }
 .tag, .post-card__badge, .ex-tag, .recipe-tags li {
   border-radius: 0 !important; font-family: var(--font-mono); font-size: 0.74rem; text-transform: lowercase;
 }
-.tag { border: 1px solid var(--ink); background: transparent; }
-.tag:hover { background: var(--ink); color: var(--paper); }
-input, textarea, select { border-radius: 0 !important; border: 1px solid var(--ink) !important; }
+.tag { border: 1px solid var(--rule); background: transparent; }
+.tag:hover { border-color: var(--accent); color: var(--ink); }
+input, textarea, select { border-radius: 0 !important; border: 1px solid var(--ink-muted) !important; }
 input:focus, textarea:focus { outline: 3px solid var(--accent); outline-offset: 0; }
 
 /* ---------- posts ---------- */
@@ -131,10 +135,10 @@ input:focus, textarea:focus { outline: 3px solid var(--accent); outline-offset: 
 .post__body a:hover, .prose a:hover { text-decoration-thickness: 2px; }
 .post__body code { border-radius: 0; font-family: var(--font-mono); }
 .post__body pre { border-radius: 0; font-family: var(--font-mono); }
-.neka-widget__bubble { box-shadow: none; border: 1px solid var(--ink); }
+.neka-widget__bubble { box-shadow: none; border: 1px solid var(--rule); }
 
 /* ---------- footer ---------- */
-.site-footer { border-top: 1px solid var(--ink); }
+.site-footer { border-top: 1px solid var(--rule); }
 .site-footer p { font-family: var(--font-mono); font-size: 0.78rem; }
 
 /* ---------- responsive ---------- */
@@ -144,7 +148,6 @@ input:focus, textarea:focus { outline: 3px solid var(--accent); outline-offset: 
 @media (max-width: 700px) {
   .home-intro { grid-template-columns: minmax(0, 1fr); margin-top: 0; }
   .home-intro__title { font-size: clamp(1.9rem, 8vw, 2.4rem); }
-  .home-hero { aspect-ratio: 4 / 3; }
 }
 @media (max-width: 480px) {
   .home-doors { grid-template-columns: minmax(0, 1fr); }
