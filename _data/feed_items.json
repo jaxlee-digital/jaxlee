@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T23:18:59Z",
-  "count": 47,
+  "updated": "2026-12-02T23:20:34Z",
+  "count": 57,
   "errors": [],
   "items": [
     {
@@ -140,12 +140,28 @@
       "tag": "electronics"
     },
     {
+      "title": "Precision Driving To Your Telltales",
+      "link": "https://www.sailingworld.com/how-to/precision-driving-to-your-telltales/",
+      "date": "2026-11-30T21:24:22Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
       "title": "credentials:keys, bulk Action Text, and more!",
       "link": "https://rubyonrails.org/2026/11/27/this-week-in-rails",
       "date": "2026-11-27T00:00:00Z",
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
       "tag": "rails"
+    },
+    {
+      "title": "Even in Spirit, Turner Gets In the Last Word",
+      "link": "https://www.sailingworld.com/racing/even-in-spirit-turner-gets-in-the-last-word/",
+      "date": "2026-11-23T20:24:21Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
     },
     {
       "title": "Securing Rails",
@@ -172,6 +188,14 @@
       "tag": "rails"
     },
     {
+      "title": "Team Merlin Wins BVI Championship in Sunsail Bareboat Showdown",
+      "link": "https://www.sailingworld.com/regatta-series/team-merlin-wins-bvi-championship-in-sunsail-bareboat-showdown/",
+      "date": "2026-11-11T22:37:40Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
       "title": "This Week in Rails: November 6, 2026",
       "link": "https://rubyonrails.org/2026/11/6/this-week-in-rails",
       "date": "2026-11-06T00:00:00Z",
@@ -194,6 +218,22 @@
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
       "tag": "rails"
+    },
+    {
+      "title": "Meet the Fleet: Six Teams Set to Battle for the BVI Championship",
+      "link": "https://www.sailingworld.com/regatta-series/meet-the-fleet-six-teams-set-to-battle-for-the-bvi-championship/",
+      "date": "2026-10-27T18:32:50Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
+      "title": "Gary Jobson’s Rules for Coaching from the Back of the Boat",
+      "link": "https://www.sailingworld.com/racing/gary-jobsons-rules-for-coaching-from-the-back-of-the-boat/",
+      "date": "2026-10-27T12:47:41Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
     },
     {
       "title": "Seven years from China",
@@ -268,12 +308,52 @@
       "tag": "rails"
     },
     {
+      "title": "Racing Into the Crystal Ball",
+      "link": "https://www.sailingworld.com/racing/racing-into-the-crystal-ball/",
+      "date": "2026-09-30T15:38:02Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
+      "title": "Intercollegiate Offshore Regatta Season Underway",
+      "link": "https://www.sailingworld.com/racing/intercollegiate-offshore-regatta-season-underway/",
+      "date": "2026-09-29T20:53:16Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
       "title": "What a time to be alive",
       "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
       "date": "2026-09-12T00:02:11Z",
       "source": "Aaron Patterson",
       "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
+    },
+    {
+      "title": "US SailGP Victorious in Valencia For Second Season Win",
+      "link": "https://www.sailingworld.com/racing/us-sailgp-victorious-in-valencia-for-second-season-win/",
+      "date": "2026-09-08T16:47:49Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
+      "title": "SailGP and Germany All Good for Flying Roos",
+      "link": "https://www.sailingworld.com/racing/sailgp-and-germany-all-good-for-flying-roos/",
+      "date": "2026-08-25T18:23:37Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
+      "title": "For the New Love of Classic Yacht Racing",
+      "link": "https://www.sailingworld.com/racing/for-the-new-love-of-classic-yacht-racing/",
+      "date": "2026-08-25T15:56:30Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
     },
     {
       "title": "Endless execution",

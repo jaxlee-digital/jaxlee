@@ -30,3 +30,8 @@ feeds:
     site: "https://tenderlovemaking.com/"
     feed: "https://tenderlovemaking.com/atom.xml"
     tag: rails
+
+  - name: "Sailing World"
+    site: "https://www.sailingworld.com/"
+    feed: "https://www.sailingworld.com/feed/"
+    tag: sailing
