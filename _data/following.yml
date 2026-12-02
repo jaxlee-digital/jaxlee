@@ -1,0 +1,32 @@
+# Feeds Sheehan follows. Rendered at /apps/following/ and /apps/following.opml.
+# Latest posts are fetched every 6h by .github/workflows/fetch-feeds.yml
+# (script: _scripts/fetch_feeds.py) into _data/feed_items.json.
+#
+# Add a feed: copy a block, fill in name/site/feed, push.
+# tag is optional and used for grouping in the sidebar.
+
+feeds:
+  - name: "Adafruit Blog"
+    site: "https://blog.adafruit.com/"
+    feed: "https://blog.adafruit.com/feed/"
+    tag: electronics
+
+  - name: "Hackaday"
+    site: "https://hackaday.com/"
+    feed: "https://hackaday.com/blog/feed/"
+    tag: electronics
+
+  - name: "Ruby on Rails"
+    site: "https://rubyonrails.org/"
+    feed: "https://rubyonrails.org/feed.xml"
+    tag: rails
+
+  - name: "DHH"
+    site: "https://world.hey.com/dhh"
+    feed: "https://world.hey.com/dhh/feed.atom"
+    tag: rails
+
+  - name: "Aaron Patterson"
+    site: "https://tenderlovemaking.com/"
+    feed: "https://tenderlovemaking.com/atom.xml"
+    tag: rails

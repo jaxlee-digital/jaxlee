@@ -1,0 +1,383 @@
+{
+  "updated": "2026-12-02T23:18:59Z",
+  "count": 47,
+  "errors": [],
+  "items": [
+    {
+      "title": "A DIY frequency generator has great capabilities",
+      "link": "https://blog.adafruit.com/2026/12/02/a-diy-frequency-generator-has-great-capabilities/",
+      "date": "2026-12-02T21:55:13Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "ty 1.0: a fast Python type checker and language server",
+      "link": "https://blog.adafruit.com/2026/12/02/ty-1-0-a-fast-python-type-checker-and-language-server/",
+      "date": "2026-12-02T21:42:34Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "OpenMono: the open-source mono font",
+      "link": "https://blog.adafruit.com/2026/12/02/openmono-the-open-source-mono-font/",
+      "date": "2026-12-02T21:30:45Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D plotting on legacy handhelds",
+      "link": "https://blog.adafruit.com/2026/12/02/3d-plotting-on-legacy-handhelds/",
+      "date": "2026-12-02T21:22:58Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Bluetooth, USB-C, and a cassette deck: Maxell’s new player is quietly brilliant",
+      "link": "https://blog.adafruit.com/2026/12/02/bluetooth-usb-c-and-a-cassette-deck-maxells-new-player-is-quietly-brilliant/",
+      "date": "2026-12-02T21:17:58Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "TinyGo 0.45.0 is out now with more features",
+      "link": "https://blog.adafruit.com/2026/12/02/tinygo-0-45-0-is-out-now-with-more-features/",
+      "date": "2026-12-02T21:14:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The command-line diehards were right all along",
+      "link": "https://blog.adafruit.com/2026/12/02/the-command-line-diehards-were-right-all-along/",
+      "date": "2026-12-02T21:05:22Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Budget Synth Build Simplifies Sound Theory",
+      "link": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
+      "date": "2026-12-02T21:00:53Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "US air traffic control is finally phasing out the floppy",
+      "link": "https://blog.adafruit.com/2026/12/02/us-air-traffic-control-is-finally-phasing-out-the-floppy/",
+      "date": "2026-12-02T20:57:53Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/02/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-2-2/",
+      "date": "2026-12-02T20:48:59Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Undroid gives you Android 13 in your browser",
+      "link": "https://blog.adafruit.com/2026/12/02/undroid-gives-you-android-13-in-your-browser/",
+      "date": "2026-12-02T20:40:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Railway Mania As A Cautionary Tale",
+      "link": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
+      "date": "2026-12-02T18:00:18Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Naughty NAS Nets Noteworthy Noodling",
+      "link": "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/",
+      "date": "2026-12-02T16:30:50Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Underwhelming Supersonic Cargo Service That Died In The 20th Century",
+      "link": "https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/",
+      "date": "2026-12-02T15:00:02Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "With Omnidrive One Blu-Ray Drive Can Backup Them All",
+      "link": "https://hackaday.com/2026/12/02/with-omnidrive-one-blu-ray-drive-can-backup-them-all/",
+      "date": "2026-12-02T12:00:38Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
+      "link": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
+      "date": "2026-12-02T09:00:27Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Frequency Generator for Not a Lot",
+      "link": "https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/",
+      "date": "2026-12-02T06:00:59Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "credentials:keys, bulk Action Text, and more!",
+      "link": "https://rubyonrails.org/2026/11/27/this-week-in-rails",
+      "date": "2026-11-27T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Securing Rails",
+      "link": "https://rubyonrails.org/2026/11/20/this-week-in-rails",
+      "date": "2026-11-20T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "On Rails — Marco Roth: Teaching Rails to Read Its Own Template",
+      "link": "https://rubyonrails.org/2026/11/13/on-rails-marco-roth-herb-reaction-view",
+      "date": "2026-11-13T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Hotwire guide and more",
+      "link": "https://rubyonrails.org/2026/11/13/this-week-in-rails",
+      "date": "2026-11-13T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "This Week in Rails: November 6, 2026",
+      "link": "https://rubyonrails.org/2026/11/6/this-week-in-rails",
+      "date": "2026-11-06T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Rails Versions 8.0.5.2 and 8.1.4.1 have been released!",
+      "link": "https://rubyonrails.org/2026/11/4/Rails-8.0.5.2-and-8.1.4.1-have-been-released",
+      "date": "2026-11-04T02:30:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "No tricks, just treats",
+      "link": "https://rubyonrails.org/2026/10/30/this-week-in-rails",
+      "date": "2026-10-30T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Seven years from China",
+      "link": "https://world.hey.com/dhh/seven-years-from-china-a63b03cc",
+      "date": "2026-10-24T12:53:44Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Be a tech bro",
+      "link": "https://world.hey.com/dhh/be-a-tech-bro-30db1962",
+      "date": "2026-10-24T10:16:07Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Safer secrets, ZJIT, and more!",
+      "link": "https://rubyonrails.org/2026/10/23/this-week-in-rails",
+      "date": "2026-10-23T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "On Rails — Hussain Akram &amp; Antonio Carlos de Souza: Rails Scales for the Rest of Us",
+      "link": "https://rubyonrails.org/2026/10/22/on-rails-hussain-akram-and-antonio-carlos-de-souza-donorbox",
+      "date": "2026-10-22T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Static Analysis for the Uninitialized",
+      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
+      "date": "2026-10-19T03:20:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Faster blank? checks, safer SQLite rollbacks, and more!",
+      "link": "https://rubyonrails.org/2026/10/16/this-week-in-rails",
+      "date": "2026-10-16T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Redundancy is the engine of progress",
+      "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
+      "date": "2026-10-07T08:01:15Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Over my dead pencil",
+      "link": "https://world.hey.com/dhh/over-my-dead-pencil-fb0f3647",
+      "date": "2026-10-06T07:28:30Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "What on earth are you dooming about?",
+      "link": "https://world.hey.com/dhh/what-on-earth-are-you-dooming-about-386cc1da",
+      "date": "2026-10-05T13:30:45Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "What a time to be alive",
+      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+      "date": "2026-09-12T00:02:11Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Endless execution",
+      "link": "https://world.hey.com/dhh/endless-execution-4157e065",
+      "date": "2026-08-09T20:27:38Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "I'm sorry, Dave",
+      "link": "https://world.hey.com/dhh/i-m-sorry-dave-380ec27d",
+      "date": "2026-07-27T15:26:47Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Sitting down with Senra",
+      "link": "https://world.hey.com/dhh/sitting-down-with-senra-69f5e368",
+      "date": "2026-07-26T17:22:08Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Wolves, sheep, and gypsies",
+      "link": "https://world.hey.com/dhh/wolves-sheep-and-gypsies-ba44af6a",
+      "date": "2026-07-21T20:02:31Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Three sacred cows that must die so Europe can live",
+      "link": "https://world.hey.com/dhh/three-sacred-cows-that-must-die-so-europe-can-live-1afb203d",
+      "date": "2026-07-16T19:15:59Z",
+      "source": "DHH",
+      "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Detecting Full Table Scans With SQLite",
+      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
+      "date": "2026-07-15T15:26:22Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Rails Security, AI, and IBB",
+      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
+      "date": "2026-05-06T17:31:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Bainbridge Island Mochi Tsuki",
+      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
+      "date": "2026-01-19T23:18:23Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Pixoo64 Ruby Client",
+      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
+      "date": "2026-01-02T03:17:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Cat Pics",
+      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
+      "date": "2025-12-31T02:00:58Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Can Bundler Be as Fast as uv?",
+      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
+      "date": "2025-12-29T20:26:00Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Happy Holidays",
+      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
+      "date": "2025-12-23T00:01:02Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Seattle Waterfront",
+      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
+      "date": "2025-12-17T00:49:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    }
+  ]
+}

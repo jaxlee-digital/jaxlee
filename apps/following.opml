@@ -1,0 +1,15 @@
+---
+permalink: /apps/following.opml
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>{{ site.title | xml_escape }}: Following</title>
+    <ownerName>{{ site.title | xml_escape }}</ownerName>
+  </head>
+  <body>
+{% for f in site.data.following.feeds %}    <outline type="rss" text="{{ f.name | xml_escape }}" title="{{ f.name | xml_escape }}" xmlUrl="{{ f.feed | xml_escape }}" htmlUrl="{{ f.site | xml_escape }}"{% if f.tag %} category="{{ f.tag | xml_escape }}"{% endif %}/>
+{% endfor %}  </body>
+</opml>

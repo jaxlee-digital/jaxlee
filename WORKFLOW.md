@@ -130,9 +130,12 @@ For multi-year/recurring places, use inline `<h2 id="YYYY">` headings in the bod
 - **Internal links** use `{{ site.baseurl }}/path/` or `relative_url` filter.
 - **GitHub Pages plugins only.** Allowed: `jekyll-feed`,
   `jekyll-seo-tag`, `jekyll-sitemap`, `jekyll-paginate`.
-- **No `.github/workflows/`.** Pages builds directly from the
-  default branch. Don't add Actions unless deliberately moving
-  off the default-branch build.
+- **Pages builds directly from the default branch.** The only
+  Action is `.github/workflows/fetch-feeds.yml` (added 2026-12-02,
+  feeds `/apps/following/`, see `infra/jaxlee-following/README.md`).
+  It commits `_data/feed_items.json` every few hours, so
+  `git pull --rebase` before pushing. Don't add other Actions or
+  move the site build to Actions without asking.
 
 ## Approval gate
 

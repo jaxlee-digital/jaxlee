@@ -41,4 +41,10 @@ Small, single-purpose appslets. Each one does exactly one thing.
       <p>Countdown to December 2nd.</p>
     </a>
   </li>
+  <li class="appslet-list__item">
+    <a href="{{ '/apps/following/' | relative_url }}">
+      <h2>Following</h2>
+      <p>Latest posts from feeds I follow.</p>
+    </a>
+  </li>
 </ul>
