@@ -1,140 +1,140 @@
 {
-  "updated": "2026-12-02T23:20:34Z",
+  "updated": "2026-12-04T01:08:57Z",
   "count": 57,
   "errors": [],
   "items": [
     {
-      "title": "A DIY frequency generator has great capabilities",
-      "link": "https://blog.adafruit.com/2026/12/02/a-diy-frequency-generator-has-great-capabilities/",
-      "date": "2026-12-02T21:55:13Z",
+      "title": "Rockstar made GTA 6. The players are making GTA 7",
+      "link": "https://blog.adafruit.com/2026/12/03/rockstar-made-gta-6-the-players-are-making-gta-7/",
+      "date": "2026-12-04T01:02:32Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "ty 1.0: a fast Python type checker and language server",
-      "link": "https://blog.adafruit.com/2026/12/02/ty-1-0-a-fast-python-type-checker-and-language-server/",
-      "date": "2026-12-02T21:42:34Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "OpenMono: the open-source mono font",
-      "link": "https://blog.adafruit.com/2026/12/02/openmono-the-open-source-mono-font/",
-      "date": "2026-12-02T21:30:45Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "3D plotting on legacy handhelds",
-      "link": "https://blog.adafruit.com/2026/12/02/3d-plotting-on-legacy-handhelds/",
-      "date": "2026-12-02T21:22:58Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Bluetooth, USB-C, and a cassette deck: Maxell’s new player is quietly brilliant",
-      "link": "https://blog.adafruit.com/2026/12/02/bluetooth-usb-c-and-a-cassette-deck-maxells-new-player-is-quietly-brilliant/",
-      "date": "2026-12-02T21:17:58Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "TinyGo 0.45.0 is out now with more features",
-      "link": "https://blog.adafruit.com/2026/12/02/tinygo-0-45-0-is-out-now-with-more-features/",
-      "date": "2026-12-02T21:14:11Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The command-line diehards were right all along",
-      "link": "https://blog.adafruit.com/2026/12/02/the-command-line-diehards-were-right-all-along/",
-      "date": "2026-12-02T21:05:22Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Budget Synth Build Simplifies Sound Theory",
-      "link": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory/",
-      "date": "2026-12-02T21:00:53Z",
+      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
+      "link": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
+      "date": "2026-12-04T00:00:36Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "US air traffic control is finally phasing out the floppy",
-      "link": "https://blog.adafruit.com/2026/12/02/us-air-traffic-control-is-finally-phasing-out-the-floppy/",
-      "date": "2026-12-02T20:57:53Z",
+      "title": "Articulated Christmas Tree Charm – Flexi Fidget, Keychain, Earrings, Ornaments #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/03/articulated-christmas-tree-charm-flexi-fidget-keychain-earrings-ornaments-3dthursday-3dprinting/",
+      "date": "2026-12-04T00:00:20Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Christmas Tree Gnome #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/03/christmas-tree-gnome-3dthursday-3dprinting/",
+      "date": "2026-12-03T23:00:20Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A microcontroller board emulates over 15 classic systems",
+      "link": "https://blog.adafruit.com/2026/12/03/a-microcontroller-board-emulates-over-15-classic-systems/",
+      "date": "2026-12-03T22:33:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Tiny Hat Linux puts old PCs back in the game",
+      "link": "https://blog.adafruit.com/2026/12/03/tiny-hat-linux-puts-old-pcs-back-in-the-game/",
+      "date": "2026-12-03T22:25:56Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Build a Rust WiFi server on the ESP32-C6-DevKit-C1",
+      "link": "https://blog.adafruit.com/2026/12/03/build-a-rust-wifi-server-on-the-esp32-c6-devkit-c1/",
+      "date": "2026-12-03T22:21:48Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Weather dashboard shows off satellite data",
+      "link": "https://blog.adafruit.com/2026/12/03/weather-dashboard-shows-off-satellite-data/",
+      "date": "2026-12-03T22:17:42Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/02/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-2-2/",
-      "date": "2026-12-02T20:48:59Z",
+      "link": "https://blog.adafruit.com/2026/12/03/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-3-2/",
+      "date": "2026-12-03T22:17:01Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "Undroid gives you Android 13 in your browser",
-      "link": "https://blog.adafruit.com/2026/12/02/undroid-gives-you-android-13-in-your-browser/",
-      "date": "2026-12-02T20:40:36Z",
+      "title": "Hanukkah in a Box – Pocket Menorah + Candles in Altoids-Tin Size #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/03/hanukkah-in-a-box-pocket-menorah-candles-in-altoids-tin-size-3dthursday-3dprinting/",
+      "date": "2026-12-03T22:00:35Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "Railway Mania As A Cautionary Tale",
-      "link": "https://hackaday.com/2026/12/02/railway-mania-as-a-cautionary-tale/",
-      "date": "2026-12-02T18:00:18Z",
+      "title": "NEW PRODUCT – Adafruit VL53L7CX Time-of-Flight Distance 8×8 Pixel Camera – STEMMA QT / Qwiic",
+      "link": "https://blog.adafruit.com/2026/12/03/new-product-adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera-stemma-qt-qwiic/",
+      "date": "2026-12-03T21:10:19Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Robot Dog For The Rest Of Us",
+      "link": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
+      "date": "2026-12-03T21:07:18Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "Naughty NAS Nets Noteworthy Noodling",
-      "link": "https://hackaday.com/2026/12/02/naughty-nas-nets-noteworthy-noodling/",
-      "date": "2026-12-02T16:30:50Z",
+      "title": "Linux Fu: The Wayland Submission",
+      "link": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
+      "date": "2026-12-03T18:00:00Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "The Underwhelming Supersonic Cargo Service That Died In The 20th Century",
-      "link": "https://hackaday.com/2026/12/02/the-underwhelming-supersonic-cargo-service-died-in-the-20th-century/",
-      "date": "2026-12-02T15:00:02Z",
+      "title": "Stabilizing Z-Pinch Nuclear Fusion With Sheared Flow",
+      "link": "https://hackaday.com/2026/12/03/stabilizing-z-pinch-nuclear-fusion-with-sheared-flow/",
+      "date": "2026-12-03T16:30:14Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "With Omnidrive One Blu-Ray Drive Can Backup Them All",
-      "link": "https://hackaday.com/2026/12/02/with-omnidrive-one-blu-ray-drive-can-backup-them-all/",
-      "date": "2026-12-02T12:00:38Z",
+      "title": "Some Renaissance Men Were… Women",
+      "link": "https://hackaday.com/2026/12/03/some-renaissance-men-were-women/",
+      "date": "2026-12-03T15:00:42Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "$10 Microcontroller Board Emulates Over 15 Classic Systems",
-      "link": "https://hackaday.com/2026/12/02/10-microcontroller-board-emulates-over-15-classic-systems/",
-      "date": "2026-12-02T09:00:27Z",
+      "title": "The Terminal Browser You Always Wanted, But For The Wrong Reason",
+      "link": "https://hackaday.com/2026/12/03/the-terminal-browser-you-always-wanted-but-for-the-wrong-reason/",
+      "date": "2026-12-03T12:00:31Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "A Frequency Generator for Not a Lot",
-      "link": "https://hackaday.com/2026/12/01/a-frequency-generator-for-not-a-lot/",
-      "date": "2026-12-02T06:00:59Z",
+      "title": "Looking at the Revised Switch 2 the EU Forced on Nintendo",
+      "link": "https://hackaday.com/2026/12/03/looking-at-the-revised-switch-2-the-eu-forced-on-nintendo/",
+      "date": "2026-12-03T09:00:59Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
