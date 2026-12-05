@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-05T01:00:37Z",
+  "updated": "2026-12-05T15:42:26Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Don’t Forget the Test Points",
+      "link": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
+      "date": "2026-12-05T15:00:27Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "FreeBSD Removes i386. Will Anyone Notice?",
+      "link": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/",
+      "date": "2026-12-05T12:00:17Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
+      "link": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
+      "date": "2026-12-05T09:00:20Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Magnetic Core Memory as a USB Drive",
+      "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
+      "date": "2026-12-05T06:00:04Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
+      "link": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
+      "date": "2026-12-05T03:00:27Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "A Better Spice",
       "link": "https://hackaday.com/2026/12/04/a-better-spice/",
@@ -76,14 +116,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Optimizing an ePaper-based Device’s Software",
-      "link": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
-      "date": "2026-12-04T19:30:48Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "John Park’s CircuitPython Parsec: Display Shapes: Hidden Arc Wedges",
       "link": "https://blog.adafruit.com/2026/12/04/john-parks-circuitpython-parsec-display-shapes-hidden-arc-wedges/",
       "date": "2026-12-04T18:56:01Z",
@@ -100,43 +132,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches",
-      "link": "https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/",
-      "date": "2026-12-04T17:45:37Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Look at the TMC2208 Stepper Driver Die",
-      "link": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
-      "date": "2026-12-04T16:30:40Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "A pocket-sized AI voice assistant on the ESP32-C3",
       "link": "https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/",
       "date": "2026-12-04T16:20:47Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells",
-      "link": "https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
-      "date": "2026-12-04T15:00:15Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Examining Counterfeit Micro SD Cards in Linux",
-      "link": "https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/",
-      "date": "2026-12-04T12:00:21Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
