@@ -1,30 +1,134 @@
 {
-  "updated": "2026-12-04T14:55:44Z",
+  "updated": "2026-12-05T01:00:37Z",
   "count": 57,
   "errors": [],
   "items": [
     {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/04/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-4-2/",
-      "date": "2026-12-04T14:38:45Z",
+      "title": "A Better Spice",
+      "link": "https://hackaday.com/2026/12/04/a-better-spice/",
+      "date": "2026-12-05T00:00:06Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An interactive reading of the leaked Windows XP code",
+      "link": "https://blog.adafruit.com/2026/12/04/an-interactive-reading-of-the-leaked-windows-xp-code/",
+      "date": "2026-12-04T22:31:50Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "NEW GUIDE: Adafruit Fruit Jam Touch Deck #AdafruitLearningSystem @Adafruit",
-      "link": "https://blog.adafruit.com/2026/12/04/new-guide-adafruit-fruit-jam-touch-deck-adafruitlearningsystem-adafruit/",
-      "date": "2026-12-04T14:35:17Z",
+      "title": "What animal is Krampus supposed to be? Scientists and scholars weigh in",
+      "link": "https://blog.adafruit.com/2026/12/04/what-animal-is-krampus-supposed-to-be-scientists-and-scholars-weigh-in/",
+      "date": "2026-12-04T22:27:50Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "NEW PRODUCT – CircuitPython 11 Poster – Turbo Blinka!",
-      "link": "https://blog.adafruit.com/2026/12/04/new-product-circuitpython-11-poster-turbo-blinka/",
-      "date": "2026-12-04T14:30:42Z",
+      "title": "GitHub commit history exposes 80,409 espionage commands from hackers",
+      "link": "https://blog.adafruit.com/2026/12/04/github-commit-history-exposes-80409-espionage-commands-from-hackers/",
+      "date": "2026-12-04T22:19:41Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Project Gutenberg is back online",
+      "link": "https://blog.adafruit.com/2026/12/04/project-gutenberg-is-back-online/",
+      "date": "2026-12-04T22:16:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Rex terminal app is now available to everyone",
+      "link": "https://blog.adafruit.com/2026/12/04/the-rex-terminal-app-is-now-available-to-everyone/",
+      "date": "2026-12-04T22:12:58Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "GitHub – tinybrowser-dev/tinybrowser: a small headless browser for AI agents in a single binary",
+      "link": "https://blog.adafruit.com/2026/12/04/github-tinybrowser-dev-tinybrowser-a-small-headless-browser-for-ai-agents-in-a-single-binary/",
+      "date": "2026-12-04T22:01:17Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Running OS/2 PowerPC Edition on QEMU",
+      "link": "https://blog.adafruit.com/2026/12/04/running-os-2-powerpc-edition-on-qemu/",
+      "date": "2026-12-04T21:56:53Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
+      "link": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
+      "date": "2026-12-04T21:00:03Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Optimizing an ePaper-based Device’s Software",
+      "link": "https://hackaday.com/2026/12/04/optimizing-an-epaper-based-devices-software/",
+      "date": "2026-12-04T19:30:48Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "John Park’s CircuitPython Parsec: Display Shapes: Hidden Arc Wedges",
+      "link": "https://blog.adafruit.com/2026/12/04/john-parks-circuitpython-parsec-display-shapes-hidden-arc-wedges/",
+      "date": "2026-12-04T18:56:01Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Combining LLM Agents and Edge AI on Raspberry Pi #piday #raspberrypi",
+      "link": "https://blog.adafruit.com/2026/12/04/combining-llm-agents-and-edge-ai-on-raspberry-pi-piday-raspberrypi/",
+      "date": "2026-12-04T18:00:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches",
+      "link": "https://hackaday.com/2026/12/04/hackaday-podcast-episode-397-polymaths-packets-and-pocketwatches/",
+      "date": "2026-12-04T17:45:37Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Look at the TMC2208 Stepper Driver Die",
+      "link": "https://hackaday.com/2026/12/04/a-look-at-the-tmc2208-stepper-driver-die/",
+      "date": "2026-12-04T16:30:40Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A pocket-sized AI voice assistant on the ESP32-C3",
+      "link": "https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/",
+      "date": "2026-12-04T16:20:47Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "This Week In Security: Air Force Cloud Breach, 1Password Hacked, usb2shell, Crypto Bombshells",
+      "link": "https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
+      "date": "2026-12-04T15:00:15Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -36,116 +140,12 @@
       "tag": "electronics"
     },
     {
-      "title": "Magic Cards Head to the Bottom of the Ocean",
-      "link": "https://hackaday.com/2026/12/04/magic-cards-head-to-the-bottom-of-the-ocean/",
-      "date": "2026-12-04T09:00:49Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Rocket Boiler With An Extra Heat Exchanger",
-      "link": "https://hackaday.com/2026/12/03/a-rocket-boiler-with-an-extra-heat-exchanger/",
-      "date": "2026-12-04T06:00:55Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Mainline Linux on a Mac Plus",
-      "link": "https://hackaday.com/2026/12/03/mainline-linux-on-a-mac-plus/",
-      "date": "2026-12-04T03:00:36Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW GUIDE: Adafruit VL53L5CX Time-of-Flight Distance 8×8 Pixel Camera #AdafruitLearningSystem @Adafruit",
-      "link": "https://blog.adafruit.com/2026/12/03/new-guide-adafruit-vl53l5cx-time-of-flight-distance-8x8-pixel-camera-adafruitlearningsystem-adafruit/",
-      "date": "2026-12-04T01:15:01Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Rockstar made GTA 6. The players are making GTA 7",
-      "link": "https://blog.adafruit.com/2026/12/03/rockstar-made-gta-6-the-players-are-making-gta-7/",
-      "date": "2026-12-04T01:02:32Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Vintage VFDs Meet Vintage ICs in Modern Clock Build",
-      "link": "https://hackaday.com/2026/12/03/vintage-vfds-meet-vintage-ics-in-modern-clock-build/",
-      "date": "2026-12-04T00:00:36Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Articulated Christmas Tree Charm – Flexi Fidget, Keychain, Earrings, Ornaments #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/03/articulated-christmas-tree-charm-flexi-fidget-keychain-earrings-ornaments-3dthursday-3dprinting/",
-      "date": "2026-12-04T00:00:20Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "This Week in Rails: December 4, 2026",
       "link": "https://rubyonrails.org/2026/12/4/this-week-in-rails",
       "date": "2026-12-04T00:00:00Z",
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
       "tag": "rails"
-    },
-    {
-      "title": "Christmas Tree Gnome #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/03/christmas-tree-gnome-3dthursday-3dprinting/",
-      "date": "2026-12-03T23:00:20Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A microcontroller board emulates over 15 classic systems",
-      "link": "https://blog.adafruit.com/2026/12/03/a-microcontroller-board-emulates-over-15-classic-systems/",
-      "date": "2026-12-03T22:33:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Tiny Hat Linux puts old PCs back in the game",
-      "link": "https://blog.adafruit.com/2026/12/03/tiny-hat-linux-puts-old-pcs-back-in-the-game/",
-      "date": "2026-12-03T22:25:56Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Build a Rust WiFi server on the ESP32-C6-DevKit-C1",
-      "link": "https://blog.adafruit.com/2026/12/03/build-a-rust-wifi-server-on-the-esp32-c6-devkit-c1/",
-      "date": "2026-12-03T22:21:48Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Robot Dog For The Rest Of Us",
-      "link": "https://hackaday.com/2026/12/03/a-robot-dog-for-the-rest-of-us/",
-      "date": "2026-12-03T21:07:18Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Linux Fu: The Wayland Submission",
-      "link": "https://hackaday.com/2026/12/03/linux-fu-the-wayland-submission/",
-      "date": "2026-12-03T18:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
     },
     {
       "title": "Precision Driving To Your Telltales",
