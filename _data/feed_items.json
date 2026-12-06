@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-06T00:10:13Z",
+  "updated": "2026-12-06T07:40:25Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Fixing a Memory Bug in Linux, for Faster Networking",
+      "link": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
+      "date": "2026-12-06T06:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
+      "link": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
+      "date": "2026-12-06T03:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Adafruit New Products 12/4/2026 – Adafruit Newxie & more!",
+      "link": "https://blog.adafruit.com/2026/12/05/adafruit-new-products-12-4-2026-adafruit-newxie-more/",
+      "date": "2026-12-06T01:00:02Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "You Need Nitrous Oxide, But All You Have Is Urine",
+      "link": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/",
+      "date": "2026-12-06T00:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Homemade Turbopump Keeps Itself from Melting",
       "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
@@ -60,30 +92,6 @@
       "tag": "electronics"
     },
     {
-      "title": "It’s a Loom! It’s a Knitting Machine! It’s a Braider! No, it’s Kneadix!",
-      "link": "https://hackaday.com/2026/12/05/its-a-loom-its-a-knitting-machine-its-a-braider-no-its-kneadix/",
-      "date": "2026-12-05T09:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Magnetic Core Memory as a USB Drive",
-      "link": "https://hackaday.com/2026/12/04/magnetic-core-memory-as-a-usb-drive/",
-      "date": "2026-12-05T06:00:04Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
-      "link": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
-      "date": "2026-12-05T03:00:27Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "An interactive reading of the leaked Windows XP code",
       "link": "https://blog.adafruit.com/2026/12/04/an-interactive-reading-of-the-leaked-windows-xp-code/",
       "date": "2026-12-04T22:31:50Z",
@@ -127,14 +135,6 @@
       "title": "GitHub – tinybrowser-dev/tinybrowser: a small headless browser for AI agents in a single binary",
       "link": "https://blog.adafruit.com/2026/12/04/github-tinybrowser-dev-tinybrowser-a-small-headless-browser-for-ai-agents-in-a-single-binary/",
       "date": "2026-12-04T22:01:17Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Running OS/2 PowerPC Edition on QEMU",
-      "link": "https://blog.adafruit.com/2026/12/04/running-os-2-powerpc-edition-on-qemu/",
-      "date": "2026-12-04T21:56:53Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
