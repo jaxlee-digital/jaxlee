@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-05T15:42:26Z",
+  "updated": "2026-12-06T00:10:13Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Homemade Turbopump Keeps Itself from Melting",
+      "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
+      "date": "2026-12-05T21:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Artport: A History of Internet Art at The Whitney",
+      "link": "https://blog.adafruit.com/2026/12/05/artport-a-history-of-internet-art-at-the-whitney/",
+      "date": "2026-12-05T19:31:22Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems: adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support",
+      "link": "https://blog.adafruit.com/2026/12/05/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support/",
+      "date": "2026-12-05T19:23:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "That’s Not My Forearm, It’s My Trackpad",
+      "link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
+      "date": "2026-12-05T18:00:58Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Audio Prank Gift Box #AdafruitLearnSystem",
+      "link": "https://blog.adafruit.com/2026/12/05/audio-prank-gift-box-adafruitlearnsystem-2/",
+      "date": "2026-12-05T17:00:55Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Don’t Forget the Test Points",
       "link": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
@@ -39,14 +79,6 @@
       "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
       "link": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb/",
       "date": "2026-12-05T03:00:27Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Better Spice",
-      "link": "https://hackaday.com/2026/12/04/a-better-spice/",
-      "date": "2026-12-05T00:00:06Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -103,38 +135,6 @@
       "title": "Running OS/2 PowerPC Edition on QEMU",
       "link": "https://blog.adafruit.com/2026/12/04/running-os-2-powerpc-edition-on-qemu/",
       "date": "2026-12-04T21:56:53Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
-      "link": "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
-      "date": "2026-12-04T21:00:03Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "John Park’s CircuitPython Parsec: Display Shapes: Hidden Arc Wedges",
-      "link": "https://blog.adafruit.com/2026/12/04/john-parks-circuitpython-parsec-display-shapes-hidden-arc-wedges/",
-      "date": "2026-12-04T18:56:01Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Combining LLM Agents and Edge AI on Raspberry Pi #piday #raspberrypi",
-      "link": "https://blog.adafruit.com/2026/12/04/combining-llm-agents-and-edge-ai-on-raspberry-pi-piday-raspberrypi/",
-      "date": "2026-12-04T18:00:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A pocket-sized AI voice assistant on the ESP32-C3",
-      "link": "https://blog.adafruit.com/2026/12/04/a-pocket-sized-ai-voice-assistant-on-the-esp32-c3/",
-      "date": "2026-12-04T16:20:47Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
