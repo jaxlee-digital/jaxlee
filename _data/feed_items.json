@@ -1,8 +1,72 @@
 {
-  "updated": "2026-12-06T07:40:25Z",
+  "updated": "2026-12-06T20:36:48Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "FAA is Ditching the Floppy Disk",
+      "link": "https://blog.adafruit.com/2026/12/06/faa-is-ditching-the-floppy-disk/",
+      "date": "2026-12-06T20:18:51Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Adafruit Weekly Editorial Round-Up: Metro ESP32-P4 Winamp Music Player & more!",
+      "link": "https://blog.adafruit.com/2026/12/06/672685/",
+      "date": "2026-12-06T20:00:30Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open Firmware for Miniware Soldering Gear",
+      "link": "https://hackaday.com/2026/12/06/open-firmware-for-miniware-soldering-gear/",
+      "date": "2026-12-06T18:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "If amateur radio was a Neo Geo video game…",
+      "link": "https://blog.adafruit.com/2026/12/06/if-amateur-radio-was-a-neo-geo-video-game/",
+      "date": "2026-12-06T15:00:44Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D Print a Glowing 12-Point Star",
+      "link": "https://blog.adafruit.com/2026/12/06/3d-print-a-glowing-12-point-star/",
+      "date": "2026-12-06T15:00:23Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D Puzzle Game for C64 Uses Every Optimization There Is",
+      "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+      "date": "2026-12-06T15:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Stop Motion and Modern 3D Printing",
+      "link": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+      "date": "2026-12-06T12:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Freaking Metal Bending Lasers",
+      "link": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/",
+      "date": "2026-12-06T09:00:39Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Fixing a Memory Bug in Linux, for Faster Networking",
       "link": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
@@ -36,14 +100,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Homemade Turbopump Keeps Itself from Melting",
-      "link": "https://hackaday.com/2026/12/05/homemade-turbopump-keeps-itself-from-melting/",
-      "date": "2026-12-05T21:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Artport: A History of Internet Art at The Whitney",
       "link": "https://blog.adafruit.com/2026/12/05/artport-a-history-of-internet-art-at-the-whitney/",
       "date": "2026-12-05T19:31:22Z",
@@ -60,35 +116,11 @@
       "tag": "electronics"
     },
     {
-      "title": "That’s Not My Forearm, It’s My Trackpad",
-      "link": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad/",
-      "date": "2026-12-05T18:00:58Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Audio Prank Gift Box #AdafruitLearnSystem",
       "link": "https://blog.adafruit.com/2026/12/05/audio-prank-gift-box-adafruitlearnsystem-2/",
       "date": "2026-12-05T17:00:55Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Don’t Forget the Test Points",
-      "link": "https://hackaday.com/2026/12/05/dont-forget-the-test-points/",
-      "date": "2026-12-05T15:00:27Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "FreeBSD Removes i386. Will Anyone Notice?",
-      "link": "https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/",
-      "date": "2026-12-05T12:00:17Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -103,38 +135,6 @@
       "title": "What animal is Krampus supposed to be? Scientists and scholars weigh in",
       "link": "https://blog.adafruit.com/2026/12/04/what-animal-is-krampus-supposed-to-be-scientists-and-scholars-weigh-in/",
       "date": "2026-12-04T22:27:50Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "GitHub commit history exposes 80,409 espionage commands from hackers",
-      "link": "https://blog.adafruit.com/2026/12/04/github-commit-history-exposes-80409-espionage-commands-from-hackers/",
-      "date": "2026-12-04T22:19:41Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Project Gutenberg is back online",
-      "link": "https://blog.adafruit.com/2026/12/04/project-gutenberg-is-back-online/",
-      "date": "2026-12-04T22:16:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Rex terminal app is now available to everyone",
-      "link": "https://blog.adafruit.com/2026/12/04/the-rex-terminal-app-is-now-available-to-everyone/",
-      "date": "2026-12-04T22:12:58Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "GitHub – tinybrowser-dev/tinybrowser: a small headless browser for AI agents in a single binary",
-      "link": "https://blog.adafruit.com/2026/12/04/github-tinybrowser-dev-tinybrowser-a-small-headless-browser-for-ai-agents-in-a-single-binary/",
-      "date": "2026-12-04T22:01:17Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
