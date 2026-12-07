@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-06T20:36:48Z",
+  "updated": "2026-12-07T08:22:08Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "SDR Software Running On A Microcontroller",
+      "link": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
+      "date": "2026-12-07T06:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making Thermal Optics from Sulfur in the Home Lab",
+      "link": "https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab/",
+      "date": "2026-12-07T03:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hackaday Links: December 6, 2026",
+      "link": "https://hackaday.com/2026/12/06/hackaday-links-december-6-2026/",
+      "date": "2026-12-07T00:00:37Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Running a Clock Alphabetically",
+      "link": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically/",
+      "date": "2026-12-06T21:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "FAA is Ditching the Floppy Disk",
       "link": "https://blog.adafruit.com/2026/12/06/faa-is-ditching-the-floppy-disk/",
@@ -60,43 +92,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Freaking Metal Bending Lasers",
-      "link": "https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/",
-      "date": "2026-12-06T09:00:39Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Fixing a Memory Bug in Linux, for Faster Networking",
-      "link": "https://hackaday.com/2026/12/05/fixing-a-memory-bug-in-linux-for-faster-networking/",
-      "date": "2026-12-06T06:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Flying an RC Plane Controlled by an Old Smartphone Mainboard",
-      "link": "https://hackaday.com/2026/12/05/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
-      "date": "2026-12-06T03:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Adafruit New Products 12/4/2026 – Adafruit Newxie & more!",
       "link": "https://blog.adafruit.com/2026/12/05/adafruit-new-products-12-4-2026-adafruit-newxie-more/",
       "date": "2026-12-06T01:00:02Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "You Need Nitrous Oxide, But All You Have Is Urine",
-      "link": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine/",
-      "date": "2026-12-06T00:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
