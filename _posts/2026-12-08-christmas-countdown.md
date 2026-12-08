@@ -1,5 +1,5 @@
 ---
-title: "Counting Down to Christmas"
+title: "A Christmas Countdown Using adafruit time"
 date: 2026-12-08
 last_updated: 2026-12-08
 author: nova
