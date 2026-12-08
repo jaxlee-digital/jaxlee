@@ -1,8 +1,144 @@
 {
-  "updated": "2026-12-08T02:07:45Z",
+  "updated": "2026-12-08T18:36:27Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Peter Island: A Sailor’s Private Island Experience",
+      "link": "https://www.sailingworld.com/racing/peter-island-a-sailors-private-island-experience/",
+      "date": "2026-12-08T17:38:30Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
+      "title": "WiFi tracked vehicle with PSOC and MicroPython",
+      "link": "https://blog.adafruit.com/2026/12/08/wifi-tracked-vehicle-with-psoc-and-micropython/",
+      "date": "2026-12-08T17:21:23Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Art of Visualization of data #ArtTuesday",
+      "link": "https://blog.adafruit.com/2026/12/08/the-art-of-visualization-of-data-arttuesday/",
+      "date": "2026-12-08T17:17:39Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A lab accident kept bubbles intact for days",
+      "link": "https://blog.adafruit.com/2026/12/08/a-lab-accident-kept-bubbles-intact-for-days/",
+      "date": "2026-12-08T17:06:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Linus Torvalds uncovers one-line Ath10k Linux driver fix after years of unreliable WiFi",
+      "link": "https://blog.adafruit.com/2026/12/08/linus-torvalds-uncovers-one-line-ath10k-linux-driver-fix-after-years-of-unreliable-wifi/",
+      "date": "2026-12-08T17:01:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Building a self-contained paperclip-weight flying robot",
+      "link": "https://blog.adafruit.com/2026/12/08/building-a-self-contained-paperclip-weight-flying-robot/",
+      "date": "2026-12-08T16:35:08Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making Sense of RP2350 DMA Data Requests",
+      "link": "https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/",
+      "date": "2026-12-08T16:30:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A tabletop arcade screen automatically flips for vertical shooter games",
+      "link": "https://blog.adafruit.com/2026/12/08/a-tabletop-arcade-screen-automatically-flips-for-vertical-shooter-games/",
+      "date": "2026-12-08T16:24:16Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NEW PRODUCT – iFixit Game Console Toolkit",
+      "link": "https://blog.adafruit.com/2026/12/08/new-product-ifixit-game-console-toolkit/",
+      "date": "2026-12-08T16:20:02Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A flight monitor with an ePaper display for people who don’t use the internet",
+      "link": "https://blog.adafruit.com/2026/12/08/a-flight-monitor-with-an-epaper-display-for-people-who-dont-use-the-internet/",
+      "date": "2026-12-08T16:16:17Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Six projects using an ESP32",
+      "link": "https://blog.adafruit.com/2026/12/08/six-projects-using-an-esp32/",
+      "date": "2026-12-08T16:10:51Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NEW PRODUCT – iFixit Megalodon 16-Bit Driver Kit",
+      "link": "https://blog.adafruit.com/2026/12/08/new-product-ifixit-megalodon-16-bit-driver-kit/",
+      "date": "2026-12-08T16:10:19Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
+      "link": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base/",
+      "date": "2026-12-08T15:00:46Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Careful Cuts Hack the SwitchBot Dashboard",
+      "link": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
+      "date": "2026-12-08T12:00:57Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+      "link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
+      "date": "2026-12-08T09:00:46Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Inside a Trojan Power Strip",
+      "link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
+      "date": "2026-12-08T06:00:32Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+      "link": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
+      "date": "2026-12-08T03:00:04Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Behold the All-Seeing SAO",
       "link": "https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/",
@@ -12,132 +148,12 @@
       "tag": "electronics"
     },
     {
-      "title": "MOS Kim-1 restore and documentary",
-      "link": "https://blog.adafruit.com/2026/12/07/mos-kim-1-restore-and-documentary/",
-      "date": "2026-12-07T22:31:39Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Apple reportedly puts macOS on iPads during internal tests",
-      "link": "https://blog.adafruit.com/2026/12/07/apple-reportedly-puts-macos-on-ipads-during-internal-tests/",
-      "date": "2026-12-07T22:23:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Earth 64: any place on earth as Super Mario 64 level #ArtTuesday",
-      "link": "https://blog.adafruit.com/2026/12/07/earth-64-any-place-on-earth-as-super-mario-64-level-arttuesday/",
-      "date": "2026-12-07T22:21:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "FreeCAD 26.3 released, moving to three releases a year",
-      "link": "https://blog.adafruit.com/2026/12/07/freecad-26-3-released-moving-to-three-releases-a-year/",
-      "date": "2026-12-07T22:14:52Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Flying an RC plane controlled by an old smartphone mainboard",
-      "link": "https://blog.adafruit.com/2026/12/07/flying-an-rc-plane-controlled-by-an-old-smartphone-mainboard/",
-      "date": "2026-12-07T22:08:38Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "New Minstrel and Mini PET kits",
-      "link": "https://blog.adafruit.com/2026/12/07/new-minstrel-and-mini-pet-kits/",
-      "date": "2026-12-07T21:59:41Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Chili Pepper: an ESP32-S3 board for open source digital instruments",
-      "link": "https://blog.adafruit.com/2026/12/07/chili-pepper-an-esp32-s3-board-for-open-source-digital-instruments/",
-      "date": "2026-12-07T21:56:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
-      "link": "https://blog.adafruit.com/2026/12/07/open-source-firmware-for-mediatek-mt7601u-usb-wifi-cards/",
-      "date": "2026-12-07T21:53:01Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "DOSember 2026: Partying Like It’s 1985 with the PCjr and Tandy1000",
-      "link": "https://blog.adafruit.com/2026/12/07/dosember-2026-partying-like-its-1985-with-the-pcjr-and-tandy1000/",
-      "date": "2026-12-07T21:38:50Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "In 1950, a WWII veteran drove Ford’s car-boat around the globe",
-      "link": "https://blog.adafruit.com/2026/12/07/in-1950-a-wwii-veteran-drove-fords-car-boat-around-the-globe/",
-      "date": "2026-12-07T21:33:20Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
-      "link": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
-      "date": "2026-12-07T21:00:31Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "LinuxRunner Brings Linux to Modern iPhones",
-      "link": "https://hackaday.com/2026/12/07/linuxrunner-brings-linux-to-modern-iphones/",
-      "date": "2026-12-07T18:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "100 Years Of Public Research At CSIRO",
-      "link": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro/",
-      "date": "2026-12-07T15:00:36Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Our Favorite Atompunk Nipkow Drum Wristwatch",
-      "link": "https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/",
-      "date": "2026-12-07T12:00:58Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Tabletop Arcade Flips For Vertical Shooters",
-      "link": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters/",
-      "date": "2026-12-07T09:00:38Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "SDR Software Running On A Microcontroller",
-      "link": "https://hackaday.com/2026/12/06/sdr-software-running-on-a-microcontroller/",
-      "date": "2026-12-07T06:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
+      "title": "On Rails — Anna Kanunnikova: One Codebase, 26 Countries, and a Human in the Loop",
+      "link": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
+      "date": "2026-12-08T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
     },
     {
       "title": "This Week in Rails: December 4, 2026",
@@ -268,14 +284,6 @@
       "tag": "rails"
     },
     {
-      "title": "On Rails — Hussain Akram &amp; Antonio Carlos de Souza: Rails Scales for the Rest of Us",
-      "link": "https://rubyonrails.org/2026/10/22/on-rails-hussain-akram-and-antonio-carlos-de-souza-donorbox",
-      "date": "2026-10-22T00:00:00Z",
-      "source": "Ruby on Rails",
-      "source_url": "https://rubyonrails.org/",
-      "tag": "rails"
-    },
-    {
       "title": "Static Analysis for the Uninitialized",
       "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
       "date": "2026-10-19T03:20:26Z",
@@ -343,14 +351,6 @@
       "title": "SailGP and Germany All Good for Flying Roos",
       "link": "https://www.sailingworld.com/racing/sailgp-and-germany-all-good-for-flying-roos/",
       "date": "2026-08-25T18:23:37Z",
-      "source": "Sailing World",
-      "source_url": "https://www.sailingworld.com/",
-      "tag": "sailing"
-    },
-    {
-      "title": "For the New Love of Classic Yacht Racing",
-      "link": "https://www.sailingworld.com/racing/for-the-new-love-of-classic-yacht-racing/",
-      "date": "2026-08-25T15:56:30Z",
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
