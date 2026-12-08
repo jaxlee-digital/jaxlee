@@ -1,51 +1,53 @@
 ---
 layout: default
-title: Zoe
+title: Countdown
 section: apps
-permalink: /apps/zoe/
+permalink: /apps/countdown/
+redirect_from:
+  - /apps/zoe/
 description: Countdown to Christmas.
 ---
 
-<article class="appslet zoe-app">
+<article class="appslet countdown-app">
   <header class="appslet__header">
     <p class="appslet__eyebrow"><a href="{{ '/apps/' | relative_url }}">← Apps</a></p>
-    <h1>Zoe</h1>
+    <h1>Countdown</h1>
     <p class="appslet__description">Counting down to Christmas.</p>
   </header>
 
   <div class="appslet__body">
-    <div class="zoe-countdown" id="zoe-countdown" aria-live="polite" aria-atomic="true">
-      <div class="zoe-unit">
-        <span class="zoe-num" id="zoe-days">--</span>
-        <span class="zoe-label">days</span>
+    <div class="countdown-countdown" id="countdown-countdown" aria-live="polite" aria-atomic="true">
+      <div class="countdown-unit">
+        <span class="countdown-num" id="countdown-days">--</span>
+        <span class="countdown-label">days</span>
       </div>
-      <div class="zoe-sep" aria-hidden="true">:</div>
-      <div class="zoe-unit">
-        <span class="zoe-num" id="zoe-hours">--</span>
-        <span class="zoe-label">hours</span>
+      <div class="countdown-sep" aria-hidden="true">:</div>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="countdown-hours">--</span>
+        <span class="countdown-label">hours</span>
       </div>
-      <div class="zoe-sep" aria-hidden="true">:</div>
-      <div class="zoe-unit">
-        <span class="zoe-num" id="zoe-mins">--</span>
-        <span class="zoe-label">min</span>
+      <div class="countdown-sep" aria-hidden="true">:</div>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="countdown-mins">--</span>
+        <span class="countdown-label">min</span>
       </div>
-      <div class="zoe-sep" aria-hidden="true">:</div>
-      <div class="zoe-unit">
-        <span class="zoe-num" id="zoe-secs">--</span>
-        <span class="zoe-label">sec</span>
+      <div class="countdown-sep" aria-hidden="true">:</div>
+      <div class="countdown-unit">
+        <span class="countdown-num" id="countdown-secs">--</span>
+        <span class="countdown-label">sec</span>
       </div>
     </div>
-    <p class="zoe-target" id="zoe-target-label">December 25, 2026, 12:00 AM ET</p>
-    <p class="zoe-done" id="zoe-done" hidden>🎄 Merry Christmas!</p>
+    <p class="countdown-target" id="countdown-target-label">December 25, 2026, 12:00 AM ET</p>
+    <p class="countdown-done" id="countdown-done" hidden>🎄 Merry Christmas!</p>
   </div>
 
-  <footer class="zoe-footnote">
-    <p><sup>*</sup> Clock synced with the <a href="https://io.adafruit.com/api/docs/#time">Adafruit IO time API</a>, so the countdown stays honest even if your device clock drifts. Thanks, <a href="https://www.adafruit.com/">Adafruit</a>! <span id="zoe-sync-status"></span></p>
+  <footer class="countdown-footnote">
+    <p><sup>*</sup> Clock synced with the <a href="https://io.adafruit.com/api/docs/#time">Adafruit IO time API</a>, so the countdown stays honest even if your device clock drifts. Thanks, <a href="https://www.adafruit.com/">Adafruit</a>! <span id="countdown-sync-status"></span></p>
   </footer>
 </article>
 
 <style>
-.zoe-app .appslet__body {
+.countdown-app .appslet__body {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -53,7 +55,7 @@ description: Countdown to Christmas.
   padding-top: 2rem;
 }
 
-.zoe-countdown {
+.countdown-countdown {
   display: flex;
   align-items: flex-start;
   gap: 0.5rem;
@@ -61,14 +63,14 @@ description: Countdown to Christmas.
   justify-content: center;
 }
 
-.zoe-unit {
+.countdown-unit {
   display: flex;
   flex-direction: column;
   align-items: center;
   min-width: 4rem;
 }
 
-.zoe-num {
+.countdown-num {
   font-size: clamp(2.5rem, 10vw, 5rem);
   font-weight: 700;
   line-height: 1;
@@ -76,7 +78,7 @@ description: Countdown to Christmas.
   letter-spacing: -0.02em;
 }
 
-.zoe-label {
+.countdown-label {
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -84,7 +86,7 @@ description: Countdown to Christmas.
   margin-top: 0.25rem;
 }
 
-.zoe-sep {
+.countdown-sep {
   font-size: clamp(2rem, 8vw, 4rem);
   font-weight: 300;
   line-height: 1;
@@ -92,20 +94,20 @@ description: Countdown to Christmas.
   padding-top: 0.05em;
 }
 
-.zoe-target {
+.countdown-target {
   font-size: 0.875rem;
   opacity: 0.55;
   margin: 0;
 }
 
-.zoe-footnote {
+.countdown-footnote {
   margin-top: 3rem;
   text-align: center;
   font-size: 0.8125rem;
   opacity: 0.7;
 }
 
-.zoe-done {
+.countdown-done {
   font-size: 1.5rem;
   font-weight: 600;
 }
@@ -122,7 +124,7 @@ description: Countdown to Christmas.
   // Clock offset from Adafruit IO time API (server seconds - local).
   // Falls back to the local clock if the request fails.
   var offsetMs = 0;
-  var syncEl = document.getElementById('zoe-sync-status');
+  var syncEl = document.getElementById('countdown-sync-status');
   var t0 = Date.now();
   fetch('https://io.adafruit.com/api/v2/time/seconds', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -138,12 +140,12 @@ description: Countdown to Christmas.
       if (syncEl) syncEl.textContent = '(Sync unavailable, using your device clock.)';
     });
 
-  var daysEl  = document.getElementById('zoe-days');
-  var hoursEl = document.getElementById('zoe-hours');
-  var minsEl  = document.getElementById('zoe-mins');
-  var secsEl  = document.getElementById('zoe-secs');
-  var doneEl  = document.getElementById('zoe-done');
-  var cdEl    = document.getElementById('zoe-countdown');
+  var daysEl  = document.getElementById('countdown-days');
+  var hoursEl = document.getElementById('countdown-hours');
+  var minsEl  = document.getElementById('countdown-mins');
+  var secsEl  = document.getElementById('countdown-secs');
+  var doneEl  = document.getElementById('countdown-done');
+  var cdEl    = document.getElementById('countdown-countdown');
 
   function pad(n) {
     return n < 10 ? '0' + n : '' + n;

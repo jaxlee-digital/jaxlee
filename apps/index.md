@@ -36,8 +36,8 @@ Small, single-purpose appslets. Each one does exactly one thing.
     </a>
   </li>
   <li class="appslet-list__item">
-    <a href="{{ '/apps/zoe/' | relative_url }}">
-      <h2>Zoe</h2>
+    <a href="{{ '/apps/countdown/' | relative_url }}">
+      <h2>Countdown</h2>
       <p>Countdown to Christmas.</p>
     </a>
   </li>

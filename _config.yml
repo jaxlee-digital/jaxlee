@@ -33,6 +33,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-paginate
+  - jekyll-redirect-from
 
 # Feed configuration (jekyll-feed)
 # Main feed: /feed.xml
