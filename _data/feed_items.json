@@ -1,8 +1,136 @@
 {
-  "updated": "2026-12-08T18:36:27Z",
+  "updated": "2026-12-09T11:32:24Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "USB Password Manager is Offline By Design",
+      "link": "https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
+      "date": "2026-12-09T09:00:32Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Proper ESP32 OS From Scratch",
+      "link": "https://hackaday.com/2026/12/08/a-proper-esp32-os-from-scratch/",
+      "date": "2026-12-09T06:00:21Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Shop the 2026 Holiday Gift Guide Sale",
+      "link": "https://blog.adafruit.com/2026/12/09/littletree15/",
+      "date": "2026-12-09T05:01:18Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Snooping LED States to Keep a Wayward Robot on Task",
+      "link": "https://hackaday.com/2026/12/08/snooping-led-states-to-keep-a-wayward-robot-on-task/",
+      "date": "2026-12-09T03:00:08Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Mars Odyssey Orbiter Mission Ends while Perseverance Returns to Science",
+      "link": "https://hackaday.com/2026/12/08/the-mars-odyssey-orbiter-mission-ends-while-perseverance-returns-to-science/",
+      "date": "2026-12-09T00:00:06Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An SSB Transceiver Using Polar Modulation",
+      "link": "https://hackaday.com/2026/12/08/an-ssb-transceiver-using-polar-modulation/",
+      "date": "2026-12-08T21:00:29Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Winter Art Making at MFA Boston #ArtTuesday",
+      "link": "https://blog.adafruit.com/2026/12/08/winter-art-making-at-mfa-boston-arttuesday/",
+      "date": "2026-12-08T21:00:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Arcade Buttons in the Adafruit Shop!",
+      "link": "https://blog.adafruit.com/2026/12/08/arcade-buttons-in-the-adafruit-shop/",
+      "date": "2026-12-08T19:56:48Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making sense of RP2350 DMA data requests",
+      "link": "https://blog.adafruit.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/",
+      "date": "2026-12-08T19:53:51Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI? @MIT",
+      "link": "https://blog.adafruit.com/2026/12/08/what-does-it-mean-to-be-a-scientist-in-a-world-with-ai-mit/",
+      "date": "2026-12-08T19:46:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Compose retro game music for 14 emulated sound chips (NES, Game Boy, C64, Genesis, SNES, OPL3)",
+      "link": "https://blog.adafruit.com/2026/12/08/compose-retro-game-music-for-14-emulated-sound-chips-nes-game-boy-c64-genesis-snes-opl3/",
+      "date": "2026-12-08T19:36:32Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Run mainline Linux on $5 dollars of hardware",
+      "link": "https://blog.adafruit.com/2026/12/08/run-mainline-linux-on-5-dollars-of-hardware/",
+      "date": "2026-12-08T19:31:37Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "JP’s Product Pick of the Week — 3pm Eastern TODAY 12/8/26 @adafruit #adafruit #newproductpick",
+      "link": "https://blog.adafruit.com/2026/12/08/jps-product-pick-of-the-week-3pm-eastern-today-12-8-26-adafruit-adafruit-newproductpick/",
+      "date": "2026-12-08T19:30:47Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Observation of Time Reflection at Optical Frequencies",
+      "link": "https://hackaday.com/2026/12/08/observation-of-time-reflection-at-optical-frequencies/",
+      "date": "2026-12-08T19:30:17Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming",
+      "link": "https://blog.adafruit.com/2026/12/08/on-donald-knuths-lecture-claude-and-the-art-of-computer-programming/",
+      "date": "2026-12-08T19:21:39Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An open-source ESP32-S3 camera sends alerts to Telegram",
+      "link": "https://blog.adafruit.com/2026/12/08/an-open-source-esp32-s3-camera-sends-alerts-to-telegram/",
+      "date": "2026-12-08T19:16:34Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Peter Island: A Sailor’s Private Island Experience",
       "link": "https://www.sailingworld.com/racing/peter-island-a-sailors-private-island-experience/",
@@ -12,137 +140,9 @@
       "tag": "sailing"
     },
     {
-      "title": "WiFi tracked vehicle with PSOC and MicroPython",
-      "link": "https://blog.adafruit.com/2026/12/08/wifi-tracked-vehicle-with-psoc-and-micropython/",
-      "date": "2026-12-08T17:21:23Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Art of Visualization of data #ArtTuesday",
-      "link": "https://blog.adafruit.com/2026/12/08/the-art-of-visualization-of-data-arttuesday/",
-      "date": "2026-12-08T17:17:39Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A lab accident kept bubbles intact for days",
-      "link": "https://blog.adafruit.com/2026/12/08/a-lab-accident-kept-bubbles-intact-for-days/",
-      "date": "2026-12-08T17:06:11Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Linus Torvalds uncovers one-line Ath10k Linux driver fix after years of unreliable WiFi",
-      "link": "https://blog.adafruit.com/2026/12/08/linus-torvalds-uncovers-one-line-ath10k-linux-driver-fix-after-years-of-unreliable-wifi/",
-      "date": "2026-12-08T17:01:11Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building a self-contained paperclip-weight flying robot",
-      "link": "https://blog.adafruit.com/2026/12/08/building-a-self-contained-paperclip-weight-flying-robot/",
-      "date": "2026-12-08T16:35:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Making Sense of RP2350 DMA Data Requests",
       "link": "https://hackaday.com/2026/12/08/making-sense-of-rp2350-dma-data-requests/",
       "date": "2026-12-08T16:30:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A tabletop arcade screen automatically flips for vertical shooter games",
-      "link": "https://blog.adafruit.com/2026/12/08/a-tabletop-arcade-screen-automatically-flips-for-vertical-shooter-games/",
-      "date": "2026-12-08T16:24:16Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW PRODUCT – iFixit Game Console Toolkit",
-      "link": "https://blog.adafruit.com/2026/12/08/new-product-ifixit-game-console-toolkit/",
-      "date": "2026-12-08T16:20:02Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A flight monitor with an ePaper display for people who don’t use the internet",
-      "link": "https://blog.adafruit.com/2026/12/08/a-flight-monitor-with-an-epaper-display-for-people-who-dont-use-the-internet/",
-      "date": "2026-12-08T16:16:17Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Six projects using an ESP32",
-      "link": "https://blog.adafruit.com/2026/12/08/six-projects-using-an-esp32/",
-      "date": "2026-12-08T16:10:51Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW PRODUCT – iFixit Megalodon 16-Bit Driver Kit",
-      "link": "https://blog.adafruit.com/2026/12/08/new-product-ifixit-megalodon-16-bit-driver-kit/",
-      "date": "2026-12-08T16:10:19Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Fictional Moon: Heinlein’s Accidental Moon Base",
-      "link": "https://hackaday.com/2026/12/08/fictional-moon-heinleins-accidental-moon-base/",
-      "date": "2026-12-08T15:00:46Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Careful Cuts Hack the SwitchBot Dashboard",
-      "link": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/",
-      "date": "2026-12-08T12:00:57Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
-      "link": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector/",
-      "date": "2026-12-08T09:00:46Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Inside a Trojan Power Strip",
-      "link": "https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
-      "date": "2026-12-08T06:00:32Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
-      "link": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe/",
-      "date": "2026-12-08T03:00:04Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Behold the All-Seeing SAO",
-      "link": "https://hackaday.com/2026/12/07/behold-the-all-seeing-sao/",
-      "date": "2026-12-08T00:00:40Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
