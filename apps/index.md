@@ -47,4 +47,10 @@ Small, single-purpose appslets. Each one does exactly one thing.
       <p>Latest posts from feeds I follow.</p>
     </a>
   </li>
+  <li class="appslet-list__item">
+    <a href="{{ '/apps/sail/' | relative_url }}">
+      <h2>Sail Estero Bay</h2>
+      <p>A sailing game on a real chart, with local wind and swell.</p>
+    </a>
+  </li>
 </ul>

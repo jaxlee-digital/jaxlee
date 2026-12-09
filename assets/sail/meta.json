@@ -1,0 +1,42 @@
+{
+ "w": 400,
+ "h": 490,
+ "cellX": 49.86,
+ "cellY": 49.814,
+ "bbox": [
+  -81.98,
+  26.28,
+  -81.78,
+  26.5
+ ],
+ "landCode": 255,
+ "depthUnit": 0.1,
+ "spots": [
+  {
+   "name": "Off Big Carlos Pass (Gulf)",
+   "x": 7503.875101389022,
+   "y": 11631.635714285654
+  },
+  {
+   "name": "Estero Bay near Mound Key",
+   "x": 12041.10190688006,
+   "y": 9091.107142857096
+  },
+  {
+   "name": "Off Wiggins Pass (Gulf)",
+   "x": 12988.434976158407,
+   "y": 22740.22142857131
+  },
+  {
+   "name": "Off Lovers Key (Gulf)",
+   "x": 8501.067805892546,
+   "y": 13873.278571428498
+  },
+  {
+   "name": "Matanzas Pass, Fort Myers Beach",
+   "x": 2517.9115788713993,
+   "y": 5454.664285714257
+  }
+ ],
+ "source": "NOAA NCEI DEM mosaic (CUDEM), elevations relative to NAVD88"
+}

@@ -1,0 +1,101 @@
+---
+layout: default
+title: Sail Estero Bay
+section: apps
+permalink: /apps/sail/
+description: A small sailing game on a real chart of Estero Bay, with real local wind and swell.
+---
+
+<link rel="stylesheet" href="{{ '/assets/sail/sail.css' | relative_url }}">
+
+<article class="appslet sail-app" id="sail-app" data-base="{{ '/assets/sail/' | relative_url }}">
+  <header class="appslet__header">
+    <p class="appslet__eyebrow"><a href="{{ '/apps/' | relative_url }}">← Apps</a></p>
+    <h1>Sail Estero Bay</h1>
+    <p class="appslet__description">A real chart of Estero Bay and the Gulf from Wiggins Pass to Fort Myers Beach. Wind and swell come from local history or live conditions. Watch the depth: the flats are shallow.</p>
+  </header>
+
+  <div class="sail-layout">
+    <div class="sail-main">
+      <div class="sail-stage" id="sail-stage" tabindex="0" aria-describedby="sail-keys">
+        <canvas id="sail-canvas" class="sail-canvas" role="img" aria-label="Chart view centered on your boat, showing water depth, land, wind and swell."></canvas>
+        <p class="sail-status" id="sail-status" role="status" aria-live="polite">Loading chart...</p>
+      </div>
+
+      <div class="sail-controls" aria-label="Boat controls">
+        <button type="button" class="sail-btn" data-hold="left" aria-pressed="false">← Steer</button>
+        <button type="button" class="sail-btn" data-hold="trimIn" aria-pressed="false">Trim in</button>
+        <button type="button" class="sail-btn" data-hold="easeOut" aria-pressed="false">Ease out</button>
+        <button type="button" class="sail-btn" data-hold="right" aria-pressed="false">Steer →</button>
+      </div>
+      <div class="sail-controls sail-controls--small">
+        <button type="button" class="sail-btn sail-btn--ghost" id="sail-board">Raise board</button>
+        <button type="button" class="sail-btn sail-btn--ghost" id="sail-pause">Pause</button>
+        <button type="button" class="sail-btn sail-btn--ghost" id="sail-zout" aria-label="Zoom out">−</button>
+        <button type="button" class="sail-btn sail-btn--ghost" id="sail-zin" aria-label="Zoom in">+</button>
+      </div>
+      <p class="sail-keys" id="sail-keys">Keyboard: click the chart, then use arrow keys (or WASD). Left and right steer, up trims the sail in, down eases it out. B raises or lowers the centerboard, T toggles auto-trim, P pauses, + and − zoom.</p>
+    </div>
+
+    <aside class="sail-panel">
+      <dl class="sail-hud">
+        <div><dt>Speed</dt><dd id="h-speed">--</dd></div>
+        <div><dt>Heading</dt><dd id="h-heading">--</dd></div>
+        <div><dt>Wind</dt><dd id="h-wind">--</dd></div>
+        <div><dt>Depth</dt><dd id="h-depth">--</dd></div>
+        <div class="sail-hud__wide"><dt>Point of sail</dt><dd id="h-pos">--</dd></div>
+        <div class="sail-hud__wide"><dt>Sail</dt><dd id="h-trim">--</dd></div>
+        <div class="sail-hud__wide"><dt>Centerboard</dt><dd id="h-board">--</dd></div>
+      </dl>
+
+      <div class="sail-field">
+        <label for="h-sheet">Mainsheet (in to out)</label>
+        <input type="range" id="h-sheet" min="0" max="100" value="40">
+        <label class="sail-check"><input type="checkbox" id="sail-auto" checked> Auto-trim the sail</label>
+      </div>
+
+      <canvas class="sail-mini" id="sail-mini" role="img" aria-label="Overview map of the whole area with your position."></canvas>
+
+      <h2 class="sail-h2">Conditions</h2>
+      <div class="sail-field">
+        <label for="sail-month">Typical wind for</label>
+        <select id="sail-month"></select>
+      </div>
+      <div class="sail-row">
+        <button type="button" class="sail-btn sail-btn--ghost" id="sail-reroll">New wind</button>
+        <button type="button" class="sail-btn sail-btn--ghost" id="sail-live">Live conditions</button>
+      </div>
+      <canvas class="sail-rose" id="sail-rose" role="img" aria-label="Wind rose"></canvas>
+      <p class="sail-cond" id="sail-cond-label"></p>
+
+      <div class="sail-field">
+        <label for="sail-spot">Start from</label>
+        <select id="sail-spot"></select>
+      </div>
+      <div class="sail-field">
+        <label for="sail-warp">Time speed</label>
+        <select id="sail-warp">
+          <option value="1">Real time</option>
+          <option value="3" selected>3×</option>
+          <option value="6">6×</option>
+          <option value="12">12×</option>
+        </select>
+      </div>
+    </aside>
+  </div>
+
+  <details class="sail-help">
+    <summary>How to sail it</summary>
+    <ul>
+      <li>You can't sail straight into the wind. Within about 35° of it the sail flaps and the boat stops ("in irons"). Steer hard to one side to get going again.</li>
+      <li>To go upwind, zigzag: sail close-hauled about 45° off the wind, then tack across.</li>
+      <li>Trim in when the sail flaps (luffing). Ease out when it's pulled in too tight for your angle. Auto-trim handles this for you.</li>
+      <li>The boat draws 0.6 m with the centerboard down. Raise it (B) to cross the flats, at the cost of going sideways upwind.</li>
+      <li>Swell fades as the water gets shallow, so the bay stays calm while the Gulf rolls.</li>
+    </ul>
+  </details>
+
+  <p class="appslet-note">A game, not a navigation aid. Depths are approximate and ignore tide. Depth: NOAA NCEI coastal elevation models. Wind and swell history: ERA5 reanalysis via Open-Meteo (2022 to 2024). Live conditions: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0).</p>
+</article>
+
+<script src="{{ '/assets/sail/sail.js' | relative_url }}" defer></script>

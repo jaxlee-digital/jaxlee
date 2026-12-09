@@ -1,0 +1,50 @@
+/* Sail Estero Bay appslet */
+.sail-app { max-width: 1200px; }
+.sail-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 1.25rem; align-items: start; }
+.sail-main { min-width: 0; }
+.sail-stage { position: relative; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: #e7ddc0; outline: none; }
+.sail-stage:focus-visible { box-shadow: 0 0 0 3px var(--ink); }
+.sail-canvas { display: block; width: 100%; height: min(68vh, 640px); touch-action: none; cursor: crosshair; }
+.sail-status { position: absolute; left: 10px; top: 10px; right: 110px; margin: 0; padding: .35rem .6rem; background: rgba(252,242,232,.92); color: var(--ink); border-radius: 6px; font: 600 .85rem/1.3 var(--font-display); width: fit-content; max-width: calc(100% - 120px); }
+.sail-controls { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; margin-top: .6rem; }
+.sail-controls--small { margin-top: .4rem; }
+.sail-btn { font: 600 .95rem/1 var(--font-display); color: var(--ink); background: var(--paper-alt); border: 1px solid #b9a88f; border-radius: 8px; padding: .8rem .5rem; min-height: 44px; cursor: pointer; user-select: none; -webkit-user-select: none; touch-action: none; }
+.sail-btn:hover { background: var(--accent-soft); }
+.sail-btn[aria-pressed="true"] { background: var(--accent); color: var(--ink); }
+.sail-btn:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.sail-btn--ghost { background: transparent; padding: .55rem .5rem; min-height: 44px; font-size: .85rem; }
+.sail-keys { font-size: .85rem; color: var(--ink-muted); margin: .6rem 0 0; }
+.sail-panel { display: flex; flex-direction: column; gap: .8rem; font-size: .92rem; }
+.sail-hud { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem .8rem; margin: 0; padding: .8rem; background: var(--paper-alt); border-radius: 10px; }
+.sail-hud div { min-width: 0; }
+.sail-hud__wide { grid-column: 1 / -1; }
+.sail-hud dt { font: 600 .68rem/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-muted); }
+.sail-hud dd { margin: .1rem 0 0; font: 600 1.02rem/1.25 var(--font-display); color: var(--ink); font-variant-numeric: tabular-nums; }
+.sail-field { display: flex; flex-direction: column; gap: .3rem; }
+.sail-field label { font: 600 .8rem/1.2 var(--font-display); color: var(--ink-soft); }
+.sail-field select, .sail-field input[type=range] { width: 100%; }
+.sail-field select { font: inherit; padding: .5rem; min-height: 44px; border: 1px solid #b9a88f; border-radius: 8px; background: #fff; color: var(--ink); }
+.sail-field input[type=range] { accent-color: #b5674a; min-height: 32px; }
+.sail-check { display: flex; align-items: center; gap: .45rem; font-weight: 500 !important; min-height: 32px; }
+.sail-check input { width: 20px; height: 20px; accent-color: #b5674a; }
+.sail-row { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.sail-mini { width: 100%; border: 1px solid var(--rule); border-radius: 8px; display: block; }
+.sail-rose { display: block; margin: 0 auto; }
+.sail-cond { margin: 0; font-size: .85rem; color: var(--ink-soft); min-height: 2.6em; }
+.sail-h2 { font: 600 .75rem/1.2 var(--font-display); text-transform: uppercase; letter-spacing: .1em; color: var(--ink-muted); border-top: 2px solid var(--rule); padding-top: .7rem; margin: .2rem 0 0; }
+.sail-help { margin-top: 1.5rem; }
+.sail-help summary { font: 600 1rem/1.3 var(--font-display); cursor: pointer; min-height: 32px; }
+.sail-help li { margin: .3rem 0; }
+.sail-app .appslet-note { margin-top: 1.25rem; font-size: .82rem; }
+
+@media (max-width: 900px) {
+  .sail-layout { grid-template-columns: 1fr; }
+  .sail-canvas { height: 58vh; }
+  .sail-panel { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+  .sail-hud, .sail-h2, .sail-cond { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .sail-panel { grid-template-columns: 1fr; }
+  .sail-btn { font-size: .88rem; padding: .7rem .3rem; }
+  .sail-status { font-size: .78rem; right: 96px; max-width: calc(100% - 106px); }
+}
