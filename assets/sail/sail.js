@@ -324,7 +324,7 @@
       }
     } else {
       var belly = 0.18 * len * (st.eff > 0 ? 1 : 0);
-      c.quadraticCurveTo(ex / 2 + Math.cos(ang) * belly * -side, mastY + (ey - mastY) / 2 - Math.sin(ang) * belly * -side, ex, ey);
+      c.quadraticCurveTo(ex / 2 + Math.cos(ang) * belly * side, mastY + (ey - mastY) / 2 - Math.sin(ang) * belly * side, ex, ey); // belly bulges to leeward
     }
     c.stroke();
     c.fillStyle = '#25262c'; c.beginPath(); c.arc(0, mastY, 2.2, 0, Math.PI * 2); c.fill();
