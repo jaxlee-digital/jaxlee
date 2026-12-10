@@ -217,24 +217,28 @@ def aio_publish(values):
 
 ## A house for the FunHouse
 
-The FunHouse is shaped like a house, so its enclosure is one too. I designed it with Nova in plain Python, straight from Adafruit's CAD model of the board, and it prints on a Bambu A1 mini with no supports:
+The FunHouse is shaped like a house, so its enclosure is one too: a Florida-coastal cottage. I designed it with Nova in plain Python, straight from Adafruit's CAD model of the board, sketching changes on paper and iterating on renders until it looked right. It prints on a Bambu A1 mini with no supports:
 
-- **A 0.6 mm roof over the five LEDs**, so they glow through the plastic. Print the front in white or translucent filament.
-- **Open windows** for the screen, the three buttons, the light sensor and buzzer ("front door"), and the USB-C port ("garage").
-- **An open "yard" below the house** for the PMSA003I and SCD-30, so they read room air instead of the board's heat.
-- **A chimney**, because it's a house.
+- **The FunHouse is the main house.** The screen sits flush in the wall like a recessed front door, and the five roof LEDs shine through round attic windows.
+- **The PM2.5 sensor lives in a one-story wing** with a 45 degree hip roof, behind two big shuttered windows that let room air in.
+- **The CO2 sensor hides behind the FunHouse,** facing out a window in the back wall, so the whole house is only about 23 mm deep.
+- **The front yard is engraved:** a paver sidewalk whose open paver is the reset button, a mailbox, grass and shrubs.
+- **The USB-C cable** runs straight in through a long window on the wing's side.
 
-![The enclosure front: display window, buttons, door, garage and chimney](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-shell.png)
+![The house from the front: FunHouse screen as the front door, wing with shuttered windows, engraved yard](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front.png)
 
-![The back frame: FunHouse mounts at the top, sensor yard below](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-frame.png)
+![From the front right: hip roof on the wing, side windows and Bahama shutters](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front-right.png)
+
+![The back wall: open grid for airflow, sensor mounts and captive-nut screw bosses](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-back.png)
 
 Download the STL files:
 
-- [funhouse-shell.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shell.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-shell.stl)): print face down, as exported
-- [funhouse-frame.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-frame.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-frame.stl)): print flat
-- [funhouse-base.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-base.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-base.stl)): desk stand
+- [funhouse-shell.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shell.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-shell.stl)): front, walls and roofs. Print face down, as exported
+- [funhouse-back.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-back.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-back.stl)): back wall and sensor mounts. Print flat, pads up
+- [funhouse-roof-caps.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl)): glue-on roof caps for a small front overhang. White or a roof color
+- [funhouse-shutters.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shutters.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-shutters.stl)): five Bahama shutters. Print in a second color and glue one above each window
 
-Hardware comes from a standard M2.5 nylon standoff kit: four 10+6 mm male-female standoffs, nuts and M2.5 x 12 mm screws for the FunHouse, and eight 6+6 mm standoffs with M2.5 x 6 mm screws for the sensors.
+Hardware comes from a standard M2.5 nylon standoff kit: M2.5 x 8 mm screws and nuts for the FunHouse, four 6+6 mm male-female standoffs for the SCD-30, M2.5 x 12 mm screws and nuts for the PMSA003I, and four M2.5 x 8 mm screws into nuts dropped in hex pockets for the back wall. Nylon screws won't bite into printed plastic, so nothing relies on that. The design files and the scripts that generate them are in the [enclosure folder](https://github.com/jaxlee-digital/maker-projects/tree/main/aio-weather-lights/enclosure). I haven't test-printed this version yet.
 
 ## Bumps along the way
 
@@ -261,7 +265,7 @@ Not everything was plug-and-play. If you're building something similar (or you'r
 **Sensors and LEDs**
 
 - **The SCD-30 likes a slower I2C clock.** It uses clock stretching, so we run the bus at 50 kHz.
-- **Keep the temperature sensor away from the board.** Next to the FunHouse, the SCD-30 read 84°F with 78°F outside. The enclosure's sensor yard sits below the board for that reason.
+- **Keep the temperature sensor away from the board.** Next to the FunHouse, the SCD-30 read 84°F with 78°F outside. In the enclosure the CO2 sensor faces out the back wall, away from the board's heat.
 - **Wire the strip's input end.** Data flows one way: the arrows printed on the strip should point away from your wires.
 - **Budget power before you plug in.** The first run off a PC USB port was capped at 0.5 A and lit only the first 30 LEDs so we could see them.
 
