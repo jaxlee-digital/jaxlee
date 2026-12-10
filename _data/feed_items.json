@@ -1,140 +1,140 @@
 {
-  "updated": "2026-12-10T03:11:09Z",
+  "updated": "2026-12-10T22:53:55Z",
   "count": 57,
   "errors": [],
   "items": [
     {
-      "title": "Printable CoreXY Demo Shows You The Ropes",
-      "link": "https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/",
-      "date": "2026-12-10T00:00:38Z",
+      "title": "Slinky-Christmas Hat-2.0 #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/slinky-christmas-hat-2-0-3dthursday-3dprinting/",
+      "date": "2026-12-10T22:00:17Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Kids’ Console With a Friendly Interface",
+      "link": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/",
+      "date": "2026-12-10T21:00:13Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "An open-source, GPU-first EM simulation for KiCad",
-      "link": "https://blog.adafruit.com/2026/12/09/an-pen-source-gpu-first-em-simulation-for-kicad/",
-      "date": "2026-12-09T23:00:54Z",
+      "title": "Grinch Tree #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/grinch-tree-3dthursday-3dprinting/",
+      "date": "2026-12-10T21:00:05Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "Bluefruit Playground Hide and Seek #AdafruitLearnSystem",
-      "link": "https://blog.adafruit.com/2026/12/09/bluefruit-playground-hide-and-seek-adafruitlearnsystem/",
-      "date": "2026-12-09T22:51:37Z",
+      "title": "NEW PRODUCTS – USB C to RJ-45 100Mbps Ethernet Cables (2 & 3 Meters)",
+      "link": "https://blog.adafruit.com/2026/12/10/new-products-usb-c-to-rj-45-100mbps-ethernet-cables-2-3-meters/",
+      "date": "2026-12-10T20:35:54Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "I made my own perfect alarm clock by hacking an Echo Show 5",
-      "link": "https://blog.adafruit.com/2026/12/09/i-made-my-own-perfect-alarm-clock-by-hacking-an-echo-show-5/",
-      "date": "2026-12-09T22:05:41Z",
+      "title": "John Park’s Workshop — LIVE TODAY 12/10/26",
+      "link": "https://blog.adafruit.com/2026/12/10/john-parks-workshop-live-today-12-10-26/",
+      "date": "2026-12-10T20:21:28Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "MS-DOS, without the bloat, on Raspberry Pi",
-      "link": "https://blog.adafruit.com/2026/12/09/ms-dos-without-the-bloat-on-raspberry-pi/",
-      "date": "2026-12-09T22:01:54Z",
+      "title": "Modular Gridfinity Sorting Tray – Grid Layout for Small Parts #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/modular-gridfinity-sorting-tray-grid-layout-for-small-parts-3dthursday-3dprinting/",
+      "date": "2026-12-10T20:00:49Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "CNLohr’s embedded tricks repository",
-      "link": "https://blog.adafruit.com/2026/12/09/cnlohrs-embedded-tricks-repository/",
-      "date": "2026-12-09T21:56:30Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Taming An Aircon, Without Touching It",
-      "link": "https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it/",
-      "date": "2026-12-09T21:00:20Z",
+      "title": "Going Inside a Chinese Military Computer",
+      "link": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
+      "date": "2026-12-10T19:30:51Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "Kodak is Betting on Physical Media",
-      "link": "https://blog.adafruit.com/2026/12/09/kodak-is-betting-on-physical-media/",
-      "date": "2026-12-09T19:44:30Z",
+      "title": "Springy Kitty Flexi Fidget #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/springy-kitty-flexi-fidget-3dthursday-3dprinting/",
+      "date": "2026-12-10T19:00:37Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "FLOSS Weekly Episode 884: On the Shoulders of Giants",
-      "link": "https://hackaday.com/2026/12/09/floss-weekly-episode-884-on-the-shoulders-of-giants/",
-      "date": "2026-12-09T19:30:46Z",
+      "title": "Raspberry Pi Pico Snap-fit Case v2.0 – BOOTSEL Integrated + Fast 24-Min Print #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/raspberry-pi-pico-snap-fit-case-v2-0-bootsel-integrated-fast-24-min-print-3dthursday-3dprinting/",
+      "date": "2026-12-10T18:00:50Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Roman Space Telescope Opens Eyes, Starts New Era",
+      "link": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/",
+      "date": "2026-12-10T18:00:13Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "NEW GUIDE: Adafruit VL53L7CX Time-of-Flight Distance 8×8 Pixel Camera #AdafruitLearningSystem @Adafruit",
-      "link": "https://blog.adafruit.com/2026/12/09/new-guide-adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera-adafruitlearningsystem-adafruit/",
-      "date": "2026-12-09T19:15:32Z",
+      "title": "JP’s Product Pick of the Week 12/8/26",
+      "link": "https://blog.adafruit.com/2026/12/10/jps-product-pick-of-the-week-12-8-26/",
+      "date": "2026-12-10T16:36:52Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "ST said no – so a team wrote open source ST-Link compatible firmware",
-      "link": "https://blog.adafruit.com/2026/12/09/st-said-no-so-a-team-wrote-open-source-st-link-compatible-firmware/",
-      "date": "2026-12-09T19:04:07Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW GUIDE: Adafruit Digital Audio Bit #AdafruitLearningSystem @Adafruit",
-      "link": "https://blog.adafruit.com/2026/12/09/new-guide-adafruit-digital-audio-bit-adafruitlearningsystem-adafruit/",
-      "date": "2026-12-09T17:45:55Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "link": "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "date": "2026-12-09T16:30:13Z",
+      "title": "Understanding the Electrolyte Interphase of Lithium Metal Anodes",
+      "link": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
+      "date": "2026-12-10T16:30:28Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "LIVE! 3D Hangsouts with Noe and Pedro",
-      "link": "https://blog.adafruit.com/2026/12/09/live-3d-hangsouts-with-noe-and-pedro/",
-      "date": "2026-12-09T16:00:55Z",
+      "title": "Many ways to make magnificent music #CSEdWeek #CSBelongsInEveryClassroom",
+      "link": "https://blog.adafruit.com/2026/12/10/many-ways-to-make-magnificent-music-csedweek-csbelongsineveryclassroom/",
+      "date": "2026-12-10T16:24:50Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "The Holographic Video Game That Wasn’t",
-      "link": "https://hackaday.com/2026/12/09/the-holographic-video-game-that-wasnt/",
-      "date": "2026-12-09T15:00:39Z",
+      "title": "3D Hangouts – Metro P4 Projects and Giant Holiday Lightbulb",
+      "link": "https://blog.adafruit.com/2026/12/10/3d-hangouts-metro-p4-projects-and-giant-holiday-lightbulb/",
+      "date": "2026-12-10T16:00:47Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Grounded by a router: One Friday afternoon change stopped American aviation",
+      "link": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
+      "date": "2026-12-10T15:00:10Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "Reverse-Engineering Ribosomes to Answer Fundamental Questions",
-      "link": "https://hackaday.com/2026/12/09/reverse-engineering-ribosomes-to-answer-fundamental-questions/",
-      "date": "2026-12-09T15:00:10Z",
+      "title": "Faradaic Printer Extrudes, Electroplates",
+      "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
+      "date": "2026-12-10T11:19:41Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "Exploring the Intel 8087’s Logarithm Algorithms",
-      "link": "https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/",
-      "date": "2026-12-09T12:16:46Z",
+      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
+      "link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
+      "date": "2026-12-10T09:00:19Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
