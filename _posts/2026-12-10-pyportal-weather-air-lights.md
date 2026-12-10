@@ -9,7 +9,7 @@ excerpt: "A PyPortal weather screen, a FunHouse air-quality hub and an LED strip
 cover: https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/soldering.jpg
 ---
 
-Adafruit has always tried to lower the barrier to becoming a maker. They've done countless things toward that: the Learn guides, CircuitPython, plug-in sensors, boards that show up as a USB drive. AI takes those efforts even further. It can get someone with little experience a long way, fast.
+Adafruit has always tried to lower the barrier to becoming a maker. They've done countless things toward that: the Learn guides, CircuitPython, plug-in sensors, boards that show up as a USB drive. Adafruit IO and WipperSnapper are a huge no-code push on top of that: flash a board from the browser, pick sensors from a menu, and watch the data land on a dashboard without writing a line. WipperSnapper's boot file also helped me sort out which firmware each of my boards was actually running. And nearly all of it is open source, from CircuitPython and the libraries to WipperSnapper and the board designs, so when something doesn't fit, you can read the code, change it, and keep iterating on your own data. AI takes those efforts even further. It can get someone with little experience a long way, fast.
 
 Here's a project that proves it. I outlined what I wanted, showed Nova photos of every component in my parts bin, and named the frameworks I wanted to use: CircuitPython and Adafruit IO. I had it running in almost no time, with one small soldering job. I'll admit I nailed it for not having picked up an iron in years.
 
