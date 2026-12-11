@@ -1,8 +1,101 @@
 {
-  "updated": "2026-12-10T22:53:55Z",
-  "count": 57,
-  "errors": [],
+  "updated": "2026-12-11T15:14:48Z",
+  "count": 47,
+  "errors": [
+    {
+      "name": "Aaron Patterson",
+      "error": "URLError"
+    }
+  ],
   "items": [
+    {
+      "title": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
+      "link": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+      "date": "2026-12-11T15:00:06Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
+      "link": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/",
+      "date": "2026-12-11T12:00:48Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/11/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-11-2/",
+      "date": "2026-12-11T10:50:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Who Says a Raspberry Pi Can’t Run DOS!",
+      "link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
+      "date": "2026-12-11T09:00:11Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Drink Carton Clock Shows Everyone a Trashy Time",
+      "link": "https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/",
+      "date": "2026-12-11T06:00:33Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Interfacing with Neurons Using an Artificial Post-Synaptic Neuron",
+      "link": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
+      "date": "2026-12-11T03:00:25Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Christmas Snowman Tea Light #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/christmas-snowman-tea-light-3dthursday-3dprinting/",
+      "date": "2026-12-11T01:00:20Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Jumbo Christmas Tree Light Hanging Bulb Vase Mode #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/jumbo-christmas-tree-light-hanging-bulb-vase-mode-3dthursday-3dprinting/",
+      "date": "2026-12-11T00:00:43Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Cheap Yellow Display Becomes A Frequency Generator",
+      "link": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
+      "date": "2026-12-11T00:00:05Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "PostgreSQL distinct_on, assert_true/false and more",
+      "link": "https://rubyonrails.org/2026/12/11/this-week-in-rails",
+      "date": "2026-12-11T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
+    },
+    {
+      "title": "Minecraft Snowball Maker #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/10/minecraft-snowball-maker-3dthursday-3dprinting-2/",
+      "date": "2026-12-10T23:00:57Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Slinky-Christmas Hat-2.0 #3DThursday #3DPrinting",
       "link": "https://blog.adafruit.com/2026/12/10/slinky-christmas-hat-2-0-3dthursday-3dprinting/",
@@ -52,91 +145,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Going Inside a Chinese Military Computer",
-      "link": "https://hackaday.com/2026/12/10/going-inside-a-chinese-military-computer/",
-      "date": "2026-12-10T19:30:51Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Springy Kitty Flexi Fidget #3DThursday #3DPrinting",
       "link": "https://blog.adafruit.com/2026/12/10/springy-kitty-flexi-fidget-3dthursday-3dprinting/",
       "date": "2026-12-10T19:00:37Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Raspberry Pi Pico Snap-fit Case v2.0 – BOOTSEL Integrated + Fast 24-Min Print #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/10/raspberry-pi-pico-snap-fit-case-v2-0-bootsel-integrated-fast-24-min-print-3dthursday-3dprinting/",
-      "date": "2026-12-10T18:00:50Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Roman Space Telescope Opens Eyes, Starts New Era",
-      "link": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era/",
-      "date": "2026-12-10T18:00:13Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "JP’s Product Pick of the Week 12/8/26",
-      "link": "https://blog.adafruit.com/2026/12/10/jps-product-pick-of-the-week-12-8-26/",
-      "date": "2026-12-10T16:36:52Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Understanding the Electrolyte Interphase of Lithium Metal Anodes",
-      "link": "https://hackaday.com/2026/12/10/understanding-the-electrolyte-interphase-of-lithium-metal-anodes/",
-      "date": "2026-12-10T16:30:28Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Many ways to make magnificent music #CSEdWeek #CSBelongsInEveryClassroom",
-      "link": "https://blog.adafruit.com/2026/12/10/many-ways-to-make-magnificent-music-csedweek-csbelongsineveryclassroom/",
-      "date": "2026-12-10T16:24:50Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "3D Hangouts – Metro P4 Projects and Giant Holiday Lightbulb",
-      "link": "https://blog.adafruit.com/2026/12/10/3d-hangouts-metro-p4-projects-and-giant-holiday-lightbulb/",
-      "date": "2026-12-10T16:00:47Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Grounded by a router: One Friday afternoon change stopped American aviation",
-      "link": "https://hackaday.com/2026/12/10/grounded-by-a-router-one-friday-afternoon-change-stopped-american-aviation/",
-      "date": "2026-12-10T15:00:10Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Faradaic Printer Extrudes, Electroplates",
-      "link": "https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/",
-      "date": "2026-12-10T11:19:41Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
-      "link": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket/",
-      "date": "2026-12-10T09:00:19Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -276,22 +289,6 @@
       "tag": "rails"
     },
     {
-      "title": "Safer secrets, ZJIT, and more!",
-      "link": "https://rubyonrails.org/2026/10/23/this-week-in-rails",
-      "date": "2026-10-23T00:00:00Z",
-      "source": "Ruby on Rails",
-      "source_url": "https://rubyonrails.org/",
-      "tag": "rails"
-    },
-    {
-      "title": "Static Analysis for the Uninitialized",
-      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
-      "date": "2026-10-19T03:20:26Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
       "title": "Redundancy is the engine of progress",
       "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
       "date": "2026-10-07T08:01:15Z",
@@ -330,14 +327,6 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
-    },
-    {
-      "title": "What a time to be alive",
-      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
-      "date": "2026-09-12T00:02:11Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
     },
     {
       "title": "US SailGP Victorious in Valencia For Second Season Win",
@@ -393,70 +382,6 @@
       "date": "2026-07-16T19:15:59Z",
       "source": "DHH",
       "source_url": "https://world.hey.com/dhh",
-      "tag": "rails"
-    },
-    {
-      "title": "Detecting Full Table Scans With SQLite",
-      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
-      "date": "2026-07-15T15:26:22Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Rails Security, AI, and IBB",
-      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
-      "date": "2026-05-06T17:31:54Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Bainbridge Island Mochi Tsuki",
-      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
-      "date": "2026-01-19T23:18:23Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Pixoo64 Ruby Client",
-      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
-      "date": "2026-01-02T03:17:26Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Cat Pics",
-      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
-      "date": "2025-12-31T02:00:58Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Can Bundler Be as Fast as uv?",
-      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
-      "date": "2025-12-29T20:26:00Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Happy Holidays",
-      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
-      "date": "2025-12-23T00:01:02Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Seattle Waterfront",
-      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
-      "date": "2025-12-17T00:49:54Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
     }
   ]
