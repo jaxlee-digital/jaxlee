@@ -1,27 +1,110 @@
 {
-  "updated": "2026-12-11T15:14:48Z",
-  "count": 47,
-  "errors": [
-    {
-      "name": "Aaron Patterson",
-      "error": "URLError"
-    }
-  ],
+  "updated": "2026-12-12T09:40:01Z",
+  "count": 57,
+  "errors": [],
   "items": [
     {
-      "title": "This Week In Security: Shaky Curves, NemesIIS, HashiCorp Keys, Malicious Slicers",
-      "link": "https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
-      "date": "2026-12-11T15:00:06Z",
+      "title": "Scanning Film Negatives Starts With Tight Color Control",
+      "link": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
+      "date": "2026-12-12T09:00:21Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
-      "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
-      "link": "https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/",
-      "date": "2026-12-11T12:00:48Z",
+      "title": "Baofeng DM-32 Radio Hacked Over-the-Air",
+      "link": "https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/",
+      "date": "2026-12-12T06:00:08Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An App Store for a Phone that Doesn’t Exist",
+      "link": "https://hackaday.com/2026/12/11/an-app-store-for-a-phone-that-doesnt-exist/",
+      "date": "2026-12-12T03:00:38Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/11/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-11-3/",
+      "date": "2026-12-12T01:00:55Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Mostly Reviving Ancient 22-Seg Bubble Displays",
+      "link": "https://hackaday.com/2026/12/11/mostly-reviving-ancient-22-seg-bubble-displays/",
+      "date": "2026-12-12T00:00:26Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The MCA Card You Always Wanted",
+      "link": "https://hackaday.com/2026/12/11/the-mca-card-you-always-wanted/",
+      "date": "2026-12-11T21:00:12Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Retro Game Console with NFC Games #piday #raspberrypi",
+      "link": "https://blog.adafruit.com/2026/12/11/retro-game-console-with-nfc-games-piday-raspberrypi/",
+      "date": "2026-12-11T19:02:33Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Adafruit Holiday Shipping 2026 – DEADLINES APPROACHING – UPS 3 Day, 2 Day and Next Day",
+      "link": "https://blog.adafruit.com/2026/12/11/adafruit-holiday-shipping-2026-deadlines-approaching-ups-3-day-2-day-and-next-day/",
+      "date": "2026-12-11T18:00:51Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hackaday Podcast Episode 398: Nipkow Drum Wristwatch, Snooping on Status LEDs, and Praise for Test Points",
+      "link": "https://hackaday.com/2026/12/11/hackaday-podcast-episode-398-nipkow-drum-wristwatch-snooping-on-status-leds-and-praise-for-test-points/",
+      "date": "2026-12-11T18:00:06Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Sparkle Motion Dance Shoes #AdafruitLearnSystem",
+      "link": "https://blog.adafruit.com/2026/12/11/sparkle-motion-dance-shoes-adafruitlearnsystem/",
+      "date": "2026-12-11T17:00:18Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Surface-Mounting a Nuclear Magnetic Resonance Sensing Qubit Sensor",
+      "link": "https://hackaday.com/2026/12/11/surface-mounting-a-nuclear-magnetic-resonance-sensing-qubit-sensor/",
+      "date": "2026-12-11T16:30:48Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "CS Heroes #CSEdWeek #CSBelongsInEveryClassroom",
+      "link": "https://blog.adafruit.com/2026/12/11/cs-heroes-csedweek-csbelongsineveryclassroom/",
+      "date": "2026-12-11T16:30:31Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Add a Touch More DIY to Your Holiday Setup This Year",
+      "link": "https://blog.adafruit.com/2026/12/11/add-a-touch-more-diy-to-your-holiday-setup-this-year/",
+      "date": "2026-12-11T15:00:14Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
@@ -30,30 +113,6 @@
       "date": "2026-12-11T10:50:00Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Who Says a Raspberry Pi Can’t Run DOS!",
-      "link": "https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/",
-      "date": "2026-12-11T09:00:11Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Drink Carton Clock Shows Everyone a Trashy Time",
-      "link": "https://hackaday.com/2026/12/10/drink-carton-clock-shows-everyone-a-trashy-time/",
-      "date": "2026-12-11T06:00:33Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Interfacing with Neurons Using an Artificial Post-Synaptic Neuron",
-      "link": "https://hackaday.com/2026/12/10/interfacing-with-neurons-using-an-artificial-post-synaptic-neuron/",
-      "date": "2026-12-11T03:00:25Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -73,14 +132,6 @@
       "tag": "electronics"
     },
     {
-      "title": "The Cheap Yellow Display Becomes A Frequency Generator",
-      "link": "https://hackaday.com/2026/12/10/the-cheap-yellow-display-becomes-a-frequency-generator/",
-      "date": "2026-12-11T00:00:05Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "PostgreSQL distinct_on, assert_true/false and more",
       "link": "https://rubyonrails.org/2026/12/11/this-week-in-rails",
       "date": "2026-12-11T00:00:00Z",
@@ -92,62 +143,6 @@
       "title": "Minecraft Snowball Maker #3DThursday #3DPrinting",
       "link": "https://blog.adafruit.com/2026/12/10/minecraft-snowball-maker-3dthursday-3dprinting-2/",
       "date": "2026-12-10T23:00:57Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Slinky-Christmas Hat-2.0 #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/10/slinky-christmas-hat-2-0-3dthursday-3dprinting/",
-      "date": "2026-12-10T22:00:17Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Kids’ Console With a Friendly Interface",
-      "link": "https://hackaday.com/2026/12/10/a-kids-console-with-a-friendly-interface/",
-      "date": "2026-12-10T21:00:13Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Grinch Tree #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/10/grinch-tree-3dthursday-3dprinting/",
-      "date": "2026-12-10T21:00:05Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW PRODUCTS – USB C to RJ-45 100Mbps Ethernet Cables (2 & 3 Meters)",
-      "link": "https://blog.adafruit.com/2026/12/10/new-products-usb-c-to-rj-45-100mbps-ethernet-cables-2-3-meters/",
-      "date": "2026-12-10T20:35:54Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "John Park’s Workshop — LIVE TODAY 12/10/26",
-      "link": "https://blog.adafruit.com/2026/12/10/john-parks-workshop-live-today-12-10-26/",
-      "date": "2026-12-10T20:21:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Modular Gridfinity Sorting Tray – Grid Layout for Small Parts #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/10/modular-gridfinity-sorting-tray-grid-layout-for-small-parts-3dthursday-3dprinting/",
-      "date": "2026-12-10T20:00:49Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Springy Kitty Flexi Fidget #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/10/springy-kitty-flexi-fidget-3dthursday-3dprinting/",
-      "date": "2026-12-10T19:00:37Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
@@ -289,6 +284,14 @@
       "tag": "rails"
     },
     {
+      "title": "Static Analysis for the Uninitialized",
+      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
+      "date": "2026-10-19T03:20:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
       "title": "Redundancy is the engine of progress",
       "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
       "date": "2026-10-07T08:01:15Z",
@@ -327,6 +330,14 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
+    },
+    {
+      "title": "What a time to be alive",
+      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+      "date": "2026-09-12T00:02:11Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
     },
     {
       "title": "US SailGP Victorious in Valencia For Second Season Win",
@@ -382,6 +393,70 @@
       "date": "2026-07-16T19:15:59Z",
       "source": "DHH",
       "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Detecting Full Table Scans With SQLite",
+      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
+      "date": "2026-07-15T15:26:22Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Rails Security, AI, and IBB",
+      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
+      "date": "2026-05-06T17:31:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Bainbridge Island Mochi Tsuki",
+      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
+      "date": "2026-01-19T23:18:23Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Pixoo64 Ruby Client",
+      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
+      "date": "2026-01-02T03:17:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Cat Pics",
+      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
+      "date": "2025-12-31T02:00:58Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Can Bundler Be as Fast as uv?",
+      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
+      "date": "2025-12-29T20:26:00Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Happy Holidays",
+      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
+      "date": "2025-12-23T00:01:02Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Seattle Waterfront",
+      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
+      "date": "2025-12-17T00:49:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
     }
   ]
