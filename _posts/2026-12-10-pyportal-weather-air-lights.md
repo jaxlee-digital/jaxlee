@@ -223,13 +223,13 @@ The FunHouse is shaped like a house, so its enclosure is one too: a Florida-coas
 - **The PM2.5 sensor lives in a one-story wing** with a 45 degree hip roof, behind two big shuttered windows that let room air in.
 - **The CO2 sensor hides behind the FunHouse,** facing out a window in the back wall, so the whole house is only about 23 mm deep.
 - **The front yard is engraved:** a paver sidewalk whose open paver is the reset button, a mailbox, grass and shrubs.
-- **The USB-C cable** runs straight in through a long window on the wing's side.
+- **The USB-C cable** runs straight in through a long window on the main house's right side.
 
-![The house from the front: FunHouse screen as the front door, wing with shuttered windows, engraved yard](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front.png)
+![The house from the front: FunHouse screen as the front door, wing with shuttered windows, engraved yard](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front.png?v=2)
 
-![From the front right: hip roof on the wing, side windows and Bahama shutters](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front-right.png)
+![From the front right: wing on the left with its hip roof, shuttered windows, and back-wall screw tabs on the right wall](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front-right.png?v=2)
 
-![The back wall: open grid for airflow, sensor mounts and captive-nut screw bosses](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-back.png)
+![The back wall: open grid for airflow, sensor mounts and captive-nut screw bosses](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-back.png?v=2)
 
 Download the STL files:
 
@@ -238,7 +238,7 @@ Download the STL files:
 - [funhouse-roof-caps.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl)): glue-on roof caps for a small front overhang. White or a roof color
 - [funhouse-shutters.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shutters.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-shutters.stl)): five Bahama shutters. Print in a second color and glue one above each window
 
-Hardware comes from a standard M2.5 nylon standoff kit: M2.5 x 8 mm screws and nuts for the FunHouse, four 6+6 mm male-female standoffs for the SCD-30, M2.5 x 12 mm screws and nuts for the PMSA003I, and four M2.5 x 8 mm screws into nuts dropped in hex pockets for the back wall. Nylon screws won't bite into printed plastic, so nothing relies on that. The design files and the scripts that generate them are in the [enclosure folder](https://github.com/jaxlee-digital/maker-projects/tree/main/aio-weather-lights/enclosure). I haven't test-printed this version yet.
+Hardware comes from a standard M2.5 nylon standoff kit: M2.5 x 8 mm screws and nuts for the FunHouse, four 6+6 mm male-female standoffs for the SCD-30, M2.5 x 12 mm screws and nuts for the PMSA003I, and four M2.5 x 8 mm screws into nuts dropped in hex pockets for the back wall. Those pockets sit in the wing's bottom corners and in two small tabs on the right wall, outside the board's outline. Nylon screws won't bite into printed plastic, so nothing relies on that. The design files and the scripts that generate them are in the [enclosure folder](https://github.com/jaxlee-digital/maker-projects/tree/main/aio-weather-lights/enclosure). The first test print taught me something: the original screw posts sat right where the FunHouse has to slide in from the back, so the board wouldn't go in. They're moved now, and the design script refuses to build if anything blocks the board again. The wing moved to the left in the same round.
 
 ## Bumps along the way
 
