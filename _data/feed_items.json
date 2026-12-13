@@ -1,13 +1,64 @@
 {
-  "updated": "2026-12-13T04:33:23Z",
-  "count": 47,
-  "errors": [
-    {
-      "name": "Aaron Patterson",
-      "error": "URLError"
-    }
-  ],
+  "updated": "2026-12-13T21:45:44Z",
+  "count": 57,
+  "errors": [],
   "items": [
+    {
+      "title": "Restoring a Philips PM 4422 Microcomputer Development System",
+      "link": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
+      "date": "2026-12-13T21:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, 2026 Holiday Gift Guide & More!",
+      "link": "https://blog.adafruit.com/2026/12/13/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-2026-holiday-gift-guide-more/",
+      "date": "2026-12-13T20:00:33Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "OpenSCAD Generates a Printable Pet Palace",
+      "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
+      "date": "2026-12-13T18:00:37Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
+      "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
+      "date": "2026-12-13T15:00:17Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Commodore 128 Ship Tracker Learns ADS-B",
+      "link": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
+      "date": "2026-12-13T12:00:28Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Reviving a Mini Laptop with a Custom SSD",
+      "link": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
+      "date": "2026-12-13T09:00:18Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Solid State Pump can Pump Air and Some Iron",
+      "link": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
+      "date": "2026-12-13T06:00:39Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Flipper Zero as a GPU Status Display",
       "link": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
@@ -25,22 +76,6 @@
       "tag": "electronics"
     },
     {
-      "title": "A Watch That Runs on the Power of Suck",
-      "link": "https://hackaday.com/2026/12/12/a-watch-that-runs-on-the-power-of-suck/",
-      "date": "2026-12-13T00:00:44Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
-      "link": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
-      "date": "2026-12-12T21:00:50Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "NASA’s Guide to Aerodynamics",
       "link": "https://blog.adafruit.com/2026/12/12/nasas-guide-to-aerodynamics/",
       "date": "2026-12-12T18:32:07Z",
@@ -49,43 +84,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Building an RC 1:12 Scale SR.N4 Hovercraft to Carry RC Cars",
-      "link": "https://hackaday.com/2026/12/12/building-an-rc-112-scale-sr-n4-hovercraft-to-carry-rc-cars/",
-      "date": "2026-12-12T18:00:32Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Raspberry Pi Zero W Now Speaks ESPNow",
-      "link": "https://hackaday.com/2026/12/12/raspberry-pi-zero-w-now-speaks-espnow/",
-      "date": "2026-12-12T15:00:13Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/12/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-12-3/",
       "date": "2026-12-12T14:30:38Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Dreamy Underwater World, in a 97 kB HTML File",
-      "link": "https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/",
-      "date": "2026-12-12T12:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Scanning Film Negatives Starts With Tight Color Control",
-      "link": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
-      "date": "2026-12-12T09:00:21Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -132,14 +135,6 @@
       "title": "Add a Touch More DIY to Your Holiday Setup This Year",
       "link": "https://blog.adafruit.com/2026/12/11/add-a-touch-more-diy-to-your-holiday-setup-this-year/",
       "date": "2026-12-11T15:00:14Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/11/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-11-2/",
-      "date": "2026-12-11T10:50:00Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
@@ -289,6 +284,14 @@
       "tag": "rails"
     },
     {
+      "title": "Static Analysis for the Uninitialized",
+      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
+      "date": "2026-10-19T03:20:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
       "title": "Redundancy is the engine of progress",
       "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
       "date": "2026-10-07T08:01:15Z",
@@ -327,6 +330,14 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
+    },
+    {
+      "title": "What a time to be alive",
+      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+      "date": "2026-09-12T00:02:11Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
     },
     {
       "title": "US SailGP Victorious in Valencia For Second Season Win",
@@ -382,6 +393,70 @@
       "date": "2026-07-16T19:15:59Z",
       "source": "DHH",
       "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Detecting Full Table Scans With SQLite",
+      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
+      "date": "2026-07-15T15:26:22Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Rails Security, AI, and IBB",
+      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
+      "date": "2026-05-06T17:31:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Bainbridge Island Mochi Tsuki",
+      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
+      "date": "2026-01-19T23:18:23Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Pixoo64 Ruby Client",
+      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
+      "date": "2026-01-02T03:17:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Cat Pics",
+      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
+      "date": "2025-12-31T02:00:58Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Can Bundler Be as Fast as uv?",
+      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
+      "date": "2025-12-29T20:26:00Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Happy Holidays",
+      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
+      "date": "2025-12-23T00:01:02Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Seattle Waterfront",
+      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
+      "date": "2025-12-17T00:49:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
     }
   ]
