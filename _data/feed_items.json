@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-13T21:45:44Z",
+  "updated": "2026-12-14T14:17:04Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Adafruit’s Top Blog Posts of 2026 #AdafruitRewind",
+      "link": "https://blog.adafruit.com/2026/12/14/adafruits-top-blog-posts-of-2026-adafruitrewind/",
+      "date": "2026-12-14T13:16:02Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
+      "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
+      "date": "2026-12-14T12:00:58Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "RP2040 Fills in For Webcam",
+      "link": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
+      "date": "2026-12-14T09:00:49Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Goodreads’ Reader’s Favorite Science Fiction of 2026 #SciFiSunday",
+      "link": "https://blog.adafruit.com/2026/12/14/goodreads-readers-favorite-science-fiction-of-2026-scifisunday/",
+      "date": "2026-12-14T06:39:26Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+      "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
+      "date": "2026-12-14T06:00:11Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Close Approach Shines Light on Nearby Asteroids",
+      "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
+      "date": "2026-12-14T03:00:11Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hackaday Links: December 13, 2026",
+      "link": "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/",
+      "date": "2026-12-14T00:00:33Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Restoring a Philips PM 4422 Microcomputer Development System",
       "link": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
@@ -23,46 +79,6 @@
       "title": "OpenSCAD Generates a Printable Pet Palace",
       "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
       "date": "2026-12-13T18:00:37Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Radio Direction Finding with RTL-SDR and GPS Timing",
-      "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
-      "date": "2026-12-13T15:00:17Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Commodore 128 Ship Tracker Learns ADS-B",
-      "link": "https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/",
-      "date": "2026-12-13T12:00:28Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Reviving a Mini Laptop with a Custom SSD",
-      "link": "https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/",
-      "date": "2026-12-13T09:00:18Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Solid State Pump can Pump Air and Some Iron",
-      "link": "https://hackaday.com/2026/12/12/solid-state-pump-can-pump-air-and-some-iron/",
-      "date": "2026-12-13T06:00:39Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Flipper Zero as a GPU Status Display",
-      "link": "https://hackaday.com/2026/12/12/flipper-zero-as-a-gpu-status-display/",
-      "date": "2026-12-13T03:00:34Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -119,22 +135,6 @@
       "title": "Sparkle Motion Dance Shoes #AdafruitLearnSystem",
       "link": "https://blog.adafruit.com/2026/12/11/sparkle-motion-dance-shoes-adafruitlearnsystem/",
       "date": "2026-12-11T17:00:18Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "CS Heroes #CSEdWeek #CSBelongsInEveryClassroom",
-      "link": "https://blog.adafruit.com/2026/12/11/cs-heroes-csedweek-csbelongsineveryclassroom/",
-      "date": "2026-12-11T16:30:31Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Add a Touch More DIY to Your Holiday Setup This Year",
-      "link": "https://blog.adafruit.com/2026/12/11/add-a-touch-more-diy-to-your-holiday-setup-this-year/",
-      "date": "2026-12-11T15:00:14Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
