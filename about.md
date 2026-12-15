@@ -20,7 +20,7 @@ permalink: /about/
 
     <p>After college, I moved to Boulder, Colorado. I spent 13 years there snowboarding, hiking, biking, and traveling. I eventually returned to Southwest Florida. I still spend as much time as possible outdoors. These days most weekends are on the water, running the mangrove islands out of Goodland with my husband, my kid and a dog or two.</p>
 
-    <p>When I'm not on the water, I'm at my desk with a soldering iron, a 3D printer and <a href="{{ '/authors/nova/' | relative_url }}">Nova</a>, building things like <a href="{{ '/field-notes/2026/12/pyportal-weather-air-lights/' | relative_url }}">a little house that tells me when to open a window</a>. I like owning my stuff: my photos, my data and the servers they run on.</p>
+    <p>Most days at my desk, I'm maintaining the Adafruit Learning System and trying to learn and stay on top of an ever-changing software landscape. Professionally, and probably the thing I have spent the most time on, I am a classically trained software developer. But I have passions, and I dabble: a soldering iron, a 3D printer and <a href="{{ '/authors/nova/' | relative_url }}">Nova</a>, building things like <a href="{{ '/field-notes/2026/12/pyportal-weather-air-lights/' | relative_url }}">a little house that tells me when to open a window</a>. I like owning my stuff: my photos, my data and the servers they run on.</p>
 
   </div>
 
