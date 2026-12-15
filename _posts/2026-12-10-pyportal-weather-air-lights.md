@@ -28,6 +28,8 @@ Three boards, one job each:
 
 ![The NeoPixel strip glowing blue under my desk](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/desk-glow.jpg)
 
+![The finished house on the shelf, roof LEDs glowing purple, next to the PyPortal in its stock white case](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/finished-on-shelf.jpg)
+
 Weather and outdoor air quality come from [Open-Meteo](https://open-meteo.com/), which is free and needs no API key. Adafruit IO keeps the history and gives me an on/off toggle and brightness slider for the strip on my phone.
 
 ## The parts
