@@ -16,7 +16,7 @@ permalink: /resumes/consulting/
 
   <p>I prefer long-lived projects. I like reading a codebase before rewriting it, finding what is load-bearing, and making it easier to work in while shipping. Most of my work has been Rails, with React, PostgreSQL, MySQL and AWS. I care about UX, tests, and documentation. I prefer to scope features by what they do for users rather than story points. I have been remote since 2012, so I have a habit of writing things down.</p>
 
-  <p>I have also helped a few early-stage founders figure out their first version. I mentor women entering tech because someone in the Rails community did that for me.</p>
+  <p>I mentor women entering tech because someone in the Rails community did that for me, thus resulting in helping a few women startup founders lay their foundation.</p>
 
   <p>I have been building AI into my work and daily operations. <a href="{{ '/authors/nova/' | relative_url }}">Nova</a>, my AI assistant, runs through my own server alongside local models. Nova helps with code, 3D-printed enclosures, this site and day-to-day tasks. I now run code review, accessibility checks and a voice review before anything I build ships. I write about what works and what breaks in the <a href="{{ '/field-notes/' | relative_url }}">field notes</a>.</p>
 
