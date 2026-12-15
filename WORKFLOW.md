@@ -10,7 +10,7 @@ publishing or deploying anything to this repo.
 - **Local path:** `~/.openclaw/workspace/jaxlee-site/` — its **own
   git repo**, nested inside the workspace. Use
   `git -C /home/sheehan/.openclaw/workspace/jaxlee-site …` for
-  every git command (see `skills/git-safe-commit/`).
+  every git command (see `agent-kit/skills/git-safe-commit/`).
 - **Live:** https://jaxleedigital.com
 - **Engine:** Jekyll via `github-pages` gem, default-branch build
 - **Theme:** custom (in-repo)
@@ -31,8 +31,8 @@ Full background: `infra/jaxlee-site/README.md`.
 | Edit a layout, asset, or `_config.yml` | edit → preview → screenshot → approve → push (`skills/jekyll-deploy/`) |
 | Add resume / log entry / project | Draft → review → promote → push, same as posts |
 | Update `llms.txt` | `skills/agentic-browsing/` (not shipped yet here) |
-| Audit accessibility | `skills/a11y-audit/` |
-| Shoot preview screenshots | `skills/jekyll-screenshot-preview/` |
+| Audit accessibility | `agent-kit/skills/accessibility-review/` |
+| Shoot preview screenshots | `agent-kit/skills/screenshot-preview/` |
 
 This site has collections beyond `_posts/`: `_resumes`, `_log`,
 and a `_drafts/`. Same approval flow as posts — draft, review,
@@ -40,7 +40,7 @@ promote, push.
 
 ## Local preview
 
-See `skills/jekyll-podman-preview/` for the full recipe. Variables
+See `agent-kit/skills/jekyll-preview/` for the full recipe. Variables
 for this site:
 
 ```bash
@@ -62,7 +62,7 @@ time, either port works.
 **WCAG 2.2 AA on everything user-facing.** Full checklist:
 `jaxlee-site/AGENT.md` "Accessibility & standards" — that file is
 the canonical reference for *both* sites. Audit tool:
-`skills/a11y-audit/`.
+`agent-kit/skills/accessibility-review/`.
 
 Run the audit before any deploy that touches templates, layouts,
 or new pages. Skip for routine posts that reuse existing
@@ -141,7 +141,7 @@ For multi-year/recurring places, use inline `<h2 id="YYYY">` headings in the bod
 
 - Drafts only until approved. Finished work only.
 - **Send desktop + tablet + mobile screenshots** with every visual
-  change. Helper + viewports: `skills/jekyll-screenshot-preview/`
+  change. Helper + viewports: `agent-kit/skills/screenshot-preview/`
   (set `SITE_SLUG="jaxlee"` and `URL_BASE="http://localhost:4000/jaxlee"`).
 - Acceptable approval phrases: "publish it", "ship it",
   "promote to post", "looks good, push". Ambiguous → ask.
@@ -177,7 +177,7 @@ curl -s https://jaxlee-digital.github.io/jaxlee/sitemap.xml | grep -m1 lastmod
 - `AGENT.md` — accessibility checklist, palette, layout/include conventions
 - `skills/jekyll-publish-post/SKILL.md`
 - `skills/jekyll-deploy/SKILL.md`
-- `skills/git-safe-commit/SKILL.md`
-- `skills/jekyll-screenshot-preview/SKILL.md`
-- `skills/a11y-audit/SKILL.md`
+- `agent-kit/skills/git-safe-commit/SKILL.md`
+- `agent-kit/skills/screenshot-preview/SKILL.md`
+- `agent-kit/skills/accessibility-review/SKILL.md`
 - `skills/agentic-browsing/SKILL.md`
