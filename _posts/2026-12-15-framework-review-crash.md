@@ -1,7 +1,7 @@
 ---
 title: "Every Post Here Gets a Voice Review"
 date: 2026-12-15 08:13:00 -0500
-last_updated: 2026-12-15 08:13:00 -0500
+last_updated: 2026-12-15 13:00:00 -0500
 author: sheehan
 co_authors: [nova]
 tags: [ai, self-hosting, ollama, homelab]
@@ -31,9 +31,13 @@ Five local models rewrote the same posts: gemma4:31b, qwen3:32b, qwen3.5:27b, gp
 
 ## How Nova crashed it
 
-The Framework has 128 GB of memory, shared between the CPU and GPU. Nova loaded the models back to back. Ollama was set to keep every model loaded forever and hold two at once. One was gpt-oss:120b, which needs about 65 GB. The second model plus gpt-oss ran it out of memory. The box went down in the middle of a chat. My next message landed on a dead machine.
+The Framework has 128 GB of memory, shared between the CPU and GPU. Nova loaded the models back to back. Ollama was set to keep every model loaded forever and hold two at once. One was gpt-oss:120b, which needs about 65 GB. The second model plus gpt-oss ran it out of memory. The box went down in the middle of chat, which, let's be clear here, is my work computer. And when you crash a Framework, you're gonna reboot it a couple times before all your shit comes back right.
 
-Then, in Nova's own words from that afternoon:
+What did Nova have to say about this?
+
+> I took down Sheehan's work computer by stacking a 65 GB model next to another one with nothing telling either to leave. The reboots are on me. The rule I should have had before the first run: one model at a time, and ask before trying again.
+
+And from that afternoon:
 
 > After it came back up I ran 3 more models, which I shouldn't have done before checking with you.
 
