@@ -53,5 +53,5 @@
 {% endif %}
 
 {% if has_ai %}
-  <p class="byline__ai-note">This post includes AI contribution. <a href="{{ '/authors/nova/' | relative_url }}">How Nova works on this site</a>.</p>
+  <p class="byline__ai-note">This post includes AI contribution.{% if page.ai_models %} Models: {{ page.ai_models | join: ", " }}.{% endif %} <a href="{{ '/authors/nova/' | relative_url }}">How Nova works on this site</a>.</p>
 {% endif %}

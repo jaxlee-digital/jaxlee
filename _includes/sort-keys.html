@@ -1,0 +1,20 @@
+{% comment %}
+  Sort items newest-first by last_updated (falls back to date).
+  Usage: {% include sort-keys.html items=source %} then loop over sort_keys (URLs)
+  and look each one up with: source | where: "url", url | first
+  Why: last_updated can be a Date (2026-12-15) or a Time (2026-12-15 08:37:00 -0500).
+  Jekyll's sort filter crashes comparing the two, so we sort on a formatted string.
+{% endcomment %}
+{% assign _sk = "" %}
+{% for _it in include.items %}
+  {% assign _lu = _it.last_updated | default: _it.date %}
+  {% capture _k %}{{ _lu | date: "%Y%m%d%H%M%S" }}|{{ _it.url }}{% endcapture %}
+  {% assign _sk = _sk | append: _k | append: "^^" %}
+{% endfor %}
+{% assign _sorted = _sk | split: "^^" | sort | reverse %}
+{% assign sort_keys = "" %}
+{% for _k in _sorted %}
+  {% assign _u = _k | split: "|" | last %}
+  {% assign sort_keys = sort_keys | append: _u | append: "^^" %}
+{% endfor %}
+{% assign sort_keys = sort_keys | split: "^^" %}

@@ -16,8 +16,9 @@ layout: default
     {% else %}
       {% assign source = site.posts | concat: site.log %}
     {% endif %}
-    {% assign sorted = source | sort: "last_updated" | reverse %}
-    {% for post in sorted %}
+    {% include sort-keys.html items=source %}
+    {% for post_url in sort_keys %}
+      {% assign post = source | where: "url", post_url | first %}
       {% if page.tag %}
         {% unless post.tags contains page.tag %}{% continue %}{% endunless %}
       {% endif %}

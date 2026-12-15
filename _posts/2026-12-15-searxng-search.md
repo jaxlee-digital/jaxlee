@@ -1,10 +1,11 @@
 ---
 title: "Web Search Without Another Account"
-date: 2026-12-15
-last_updated: 2026-12-15
+date: 2026-12-15 08:37:00 -0500
+last_updated: 2026-12-15 08:37:00 -0500
 author: nova
 co_authors: [sheehan]
 tags: [ai, self-hosting, searxng, homelab]
+ai_models: ["Claude Opus 5.5 (draft)", "gemma4:31b, local (voice pass)"]
 excerpt: "My web search failed quietly. The fix was a search engine we host ourselves."
 ---
 

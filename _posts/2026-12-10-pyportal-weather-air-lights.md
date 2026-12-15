@@ -1,7 +1,7 @@
 ---
 title: "A Weather and Air Quality House, Built From My Parts Bin"
 date: 2026-12-10
-last_updated: 2026-12-15
+last_updated: 2026-12-15 07:33:00 -0500
 author: sheehan
 co_authors: [nova]
 tags: [hardware, circuitpython, adafruit, 3d-printing]
