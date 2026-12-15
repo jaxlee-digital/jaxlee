@@ -19,6 +19,10 @@ bundle exec jekyll serve
 - `_data/nav.yml` — nav order
 - `_config.yml` — site config (set `baseurl: ""` when a custom domain is attached)
 
+## Nova
+
+Much of this site is built with Nova, an AI assistant (pronoun: it). Nova is meant to be portable: its personality, memory and skills live in plain files, so it can move to another agent framework or model and stay Nova. Its skills and standards are public in [agent-kit](https://github.com/jaxlee-digital/agent-kit). More: [jaxleedigital.com/authors/nova](https://jaxleedigital.com/authors/nova/).
+
 ## Deploy
 
 GitHub Pages builds automatically from the `main` branch.

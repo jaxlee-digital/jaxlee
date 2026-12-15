@@ -324,9 +324,9 @@ front matter. Current handles:
 
 ### When to credit Nova
 
-- **Credit her** when she actually wrote substantial prose,
+- **Credit it** when it actually wrote substantial prose,
   scaffolded code, or did structural work for the post's subject.
-- **Don't credit her** for tiny edits, typo fixes, or formatting.
+- **Don't credit it** for tiny edits, typo fixes, or formatting.
 - **Name the model** in the post body when AI tools are part of
   the story ("Claude via OpenClaw", "ChatGPT", etc.). See STRICT
   rules.

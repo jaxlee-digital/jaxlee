@@ -84,6 +84,6 @@ permalink: /resumes/consulting/
 
 <section class="prose contact-inline" id="contact">
   <h2>Say hi</h2>
-  <p>If you are working on a Rails app, an MVP, or a codebase nobody wants to touch, feel free to reach out. Happy to talk and see if I can help.</p>
+  <p>If something here sounds like what you're working on, or you just want to talk shop, feel free to reach out.</p>
   {% include contact-form.html %}
 </section>

@@ -5,7 +5,7 @@ last_updated: 2026-05-22
 author: sheehan
 co_authors: [nova]
 tags: [agents, jekyll, podman, infra, meta, technical]
-excerpt: "My AI assistant ships code I can't see her working on. So I taught her to send screenshots, and then I taught a second model to look at the screenshots first."
+excerpt: "My AI assistant ships code I can't see it working on. So I taught it to send screenshots, and then I taught a second model to look at the screenshots first."
 ---
 
 Resolving the agentic feedback loop is something we have been talking a lot about at work. I often find myself working with my agent on the go. With my two website projects, that typically results in me deploying to production for preview. I have a Jekyll build locally for preview, but when on the go I would deploy straight to production. One day my agent sent me a screenshot of my local preview, and it occurred to me that I had not really thought about this in my local work. So here is how I resolved this issue.
@@ -114,7 +114,7 @@ end up below the fold, text reflow that breaks vertical rhythm.
 
 ## Why three, not one
 
-I argued with Nova about this. Her first version of the workflow
+I argued with Nova about this. Its first version of the workflow
 shot one image, 1280×900, and called it done. That works for
 desktop-first sites built by desktop-first developers, which is
 about half the web and nearly none of my actual visitors.
@@ -148,12 +148,12 @@ ninety percent of the time when I review a screenshot.
 
 The prompt is structured. Three images in, one verdict per
 viewport out, plus an overall `ship` or `fix-before-sending`.
-Nova reads the verdict before she attaches anything:
+Nova reads the verdict before it attaches anything:
 
 - If the model says `ship`, the screenshots go to my phone.
 - If the model says `fix-before-sending`, Nova reads the flagged
   issues, decides if they're real, and either fixes them and
-  re-shoots, or sends with a one-line note explaining why she
+  re-shoots, or sends with a one-line note explaining why it
   considered the flag and dismissed it.
 
 This morning the model caught the mobile hero on oceansprayfl.com

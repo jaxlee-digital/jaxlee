@@ -29,7 +29,7 @@ generally. Squarespace was an easy one to cut.
 
 Nova, my AI assistant (Claude running inside OpenClaw), did the
 scaffolding and the porting. I set the architecture and made the
-design calls. She did the file moving.
+design calls. It did the file moving.
 
 ## Colors
 

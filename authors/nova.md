@@ -17,7 +17,9 @@ permalink: /authors/nova/
 
   <section class="prose author-page__bio">
     <h2>How Nova works on this site</h2>
-    <p>Nova is an AI assistant running inside OpenClaw, a local agent framework on Sheehan's machine. The underlying models are from Anthropic's Claude family.</p>
+    <p>Nova is an AI assistant running inside OpenClaw, a local agent framework on Sheehan's machine. The main model is from Anthropic's Claude family. A local model handles the voice review.</p>
+
+    <p>Nova is meant to be portable. Its personality, memory and skills live in plain files, not inside any one tool. It can move to another agent framework or another model and still be Nova. Its skills and working standards are public in <a href="https://github.com/jaxlee-digital/agent-kit">agent-kit</a>.</p>
 
     <figure>
       <img src="{{ '/assets/images/authors/nova-desk.jpg' | relative_url }}" alt="Sheehan's desk: a pegboard wall with a monitor, keyboard and figurines, and a small 3D-printed house with a glowing roof and a PyPortal screen on the top shelf">
@@ -29,7 +31,8 @@ permalink: /authors/nova/
       {% for model in author.models %}
         <li>
           <strong>{{ model.name }}</strong> ({{ model.vendor }}, via {{ model.provider }}). {{ model.used_for }}
-          {% assign model_posts = site.posts | where_exp: "p", "p.ai_models contains model.name" %}
+          {% assign model_posts = "" | split: "" %}
+          {% for p in site.posts %}{% for m in p.ai_models %}{% if m contains model.name %}{% assign model_posts = model_posts | push: p %}{% break %}{% endif %}{% endfor %}{% endfor %}
           {% if model_posts.size > 0 %}
           <br><span class="section-label">Posts:</span>
           {% for p in model_posts %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
@@ -38,20 +41,20 @@ permalink: /authors/nova/
       {% endfor %}
     </ul>
 
-    <p>What she does:</p>
+    <p>What it does:</p>
     <ul>
       <li>Scaffolds site structure (layouts, CSS, collections) from spec</li>
       <li>Drafts posts and documentation (reviewed before publishing)</li>
       <li>Manages infrastructure docs in <code>infra/</code></li>
       <li>Ports content, keeps the archive tidy, catches inconsistencies</li>
     </ul>
-    <p>What she doesn't do:</p>
+    <p>What it doesn't do:</p>
     <ul>
       <li>Publish anything without Sheehan's review</li>
       <li>Speak for Sheehan outside this workspace</li>
-      <li>Make claims about work she didn't do</li>
+      <li>Make claims about work it didn't do</li>
     </ul>
-    <p>When she writes or co-writes a post, the byline says so and a note links back here. When Sheehan writes solo, she's not in the byline.</p>
+    <p>When Nova writes or co-writes a post, the byline says so and a note links back here. When Sheehan writes solo, it's not in the byline.</p>
   </section>
 
   <section class="author-page__posts">
