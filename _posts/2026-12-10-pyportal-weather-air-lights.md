@@ -1,10 +1,11 @@
 ---
 title: "A Weather and Air Quality House, Built From My Parts Bin"
 date: 2026-12-10
-last_updated: 2026-12-15 07:33:00 -0500
+last_updated: 2026-12-15 13:15:00 -0500
 author: sheehan
 co_authors: [nova]
 tags: [hardware, circuitpython, adafruit, 3d-printing]
+ai_models: ["Claude Opus 5.5 (draft, code, enclosure design)"]
 excerpt: "A PyPortal weather screen, a FunHouse air-quality hub and an LED strip that glows with the weather, built in an afternoon from parts I already had. With a printable house to put it in."
 cover: https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/soldering.jpg
 ---
@@ -24,6 +25,8 @@ Three boards, one job each:
 - **A PyPortal** on my desk shows the weather with a little drawn weather picture, outdoor air quality, indoor air, and a garden page with today's rain and a "skip watering" hint. Tap the screen to switch pages.
 - **A FunHouse** is the air hub. It reads particulates (PM2.5), CO2, temperature and humidity, logs everything to Adafruit IO, and shows it all on its screen. Its five roof LEDs each light up for one reading.
 - **A Sparkle Motion Mini** drives a 4 m NeoPixel strip with one steady color: the weather, unless any air reading is bad. Then it turns pink. Time to open a window.
+
+![The NeoPixel strip glowing blue under my desk](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/desk-glow.jpg)
 
 Weather and outdoor air quality come from [Open-Meteo](https://open-meteo.com/), which is free and needs no API key. Adafruit IO keeps the history and gives me an on/off toggle and brightness slider for the strip on my phone.
 
@@ -229,6 +232,12 @@ The FunHouse is shaped like a house, so its enclosure is one too: a Florida-coas
 - **The front yard is engraved:** a paver sidewalk whose open paver is the reset button, a mailbox, grass and shrubs.
 - **The USB-C cable** runs straight in through a long window on the main house's right side.
 
+Iterating was the easy part. I'd sketch a change on paper, snap a picture, rant into the microphone, send it to Nova, and walk out the door. By the time I was back there was a new render to look at. The shutters came straight from the front of my house.
+
+![My pencil sketch of the house: main house with round attic windows, a wing with two windows, a sidewalk and a mailbox](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/sketch.jpg)
+
+![The real thing: blue Bahama shutters and roof brackets on the front of my house](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/shutters-inspiration.jpg)
+
 ![The house from the front: FunHouse screen as the front door, wing with shuttered windows, engraved yard](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front.png?v=2)
 
 ![From the front right: wing on the left with its hip roof, shuttered windows, and back-wall screw tabs on the right wall](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/enclosure-front-right.png?v=2)
@@ -242,7 +251,13 @@ Download the STL files:
 - [funhouse-roof-caps.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl)): glue-on roof caps for a small front overhang. White or a roof color
 - [funhouse-shutters.stl](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shutters.stl) ([3D preview](https://github.com/jaxlee-digital/maker-projects/blob/main/aio-weather-lights/enclosure/funhouse-shutters.stl)): five Bahama shutters. Print in a second color and glue one above each window
 
-Hardware comes from a standard M2.5 nylon standoff kit: M2.5 x 8 mm screws and nuts for the FunHouse, four 6+6 mm male-female standoffs for the SCD-30, M2.5 x 12 mm screws and nuts for the PMSA003I, and four M2.5 x 8 mm screws into nuts dropped in hex pockets for the back wall. Those pockets sit in the wing's bottom corners and in two small tabs on the right wall, outside the board's outline. Nylon screws won't bite into printed plastic, so nothing relies on that. The design files and the scripts that generate them are in the [enclosure folder](https://github.com/jaxlee-digital/maker-projects/tree/main/aio-weather-lights/enclosure). The first test print taught me something: the original screw posts sat right where the FunHouse has to slide in from the back, so the board wouldn't go in. They're moved now, and the design script refuses to build if anything blocks the board again. The wing moved to the left in the same round.
+Hardware comes from a standard M2.5 nylon standoff kit: M2.5 x 8 mm screws and nuts for the FunHouse, four 6+6 mm male-female standoffs for the SCD-30, M2.5 x 12 mm screws and nuts for the PMSA003I, and four M2.5 x 8 mm screws into nuts dropped in hex pockets for the back wall. Those pockets sit in the wing's bottom corners and in two small tabs on the right wall, outside the board's outline. Nylon screws won't bite into printed plastic, so nothing relies on that. The design files and the scripts that generate them are in the [enclosure folder](https://github.com/jaxlee-digital/maker-projects/tree/main/aio-weather-lights/enclosure).
+
+The first test print was off. The original screw posts sat right where the FunHouse has to slide in from the back, so the board wouldn't go in. Snap a picture, rant into the microphone, send it, walk out the door: that was all it took to get it right. The posts moved, the wing moved to the left in the same round, and the design script now refuses to build if anything blocks the board again.
+
+![First test print from above: FunHouse and both sensors fitted in the original white shell](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/test-print-top.jpg)
+
+![First test print from the side: the PM2.5 sensor in the wing next to the FunHouse](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/test-print-side.jpg)
 
 ## Bumps along the way
 
