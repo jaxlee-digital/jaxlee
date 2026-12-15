@@ -16,7 +16,7 @@ permalink: /about/
 
     <p>I majored in Computer Science at Eckerd College in St. Petersburg and minored in sociology. I started a career in technology as a Ruby on Rails full-stack web developer. I am most interested in software for teaching and learning. Since 2016, I have worked remotely for Adafruit. I develop educational content management tools with a focus on accessibility, usability, and sustainability.</p>
 
-    <p>I also mentor women entering the tech industry. A leader in the Rails community helped me excel in technical interviews when I was a recent graduate, and I wanted to do the same for others. Outside of Adafruit, I collaborate with women-owned startups to turn early-stage ideas into functional, web-based MVPs.</p>
+    <p>I also mentor women entering the tech industry. A leader in the Rails community helped me excel in technical interviews when I was a recent graduate, and I wanted to do the same for others. Outside of Adafruit, I have helped a few early-stage founders turn ideas into working web MVPs.</p>
 
     <p>After college, I moved to Boulder, Colorado. I spent 13 years there snowboarding, hiking, biking, and traveling. I eventually returned to Southwest Florida. I still spend as much time as possible outdoors.</p>
 
