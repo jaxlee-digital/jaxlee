@@ -1,8 +1,104 @@
 {
-  "updated": "2026-12-14T14:17:04Z",
+  "updated": "2026-12-15T13:59:55Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Skip Waiting for Toasted Bread with a 12 kW Toaster",
+      "link": "https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/",
+      "date": "2026-12-15T12:00:42Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Graphics on a 16×2 LCD",
+      "link": "https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/",
+      "date": "2026-12-15T09:00:50Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Telly Boy Makes Color TV On Any Microcontroller",
+      "link": "https://hackaday.com/2026/12/14/telly-boy-makes-color-tv-on-any-microcontroller/",
+      "date": "2026-12-15T06:00:49Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Voyager 1 Lives Once More",
+      "link": "https://hackaday.com/2026/12/14/voyager-1-lives-once-more/",
+      "date": "2026-12-15T03:00:35Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
+      "link": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images/",
+      "date": "2026-12-15T00:00:32Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "AI Agents Get Sidetracked by Tetris",
+      "link": "https://blog.adafruit.com/2026/12/14/ai-agents-get-sidetracked-by-tetris/",
+      "date": "2026-12-14T21:11:55Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Your Atari ST Can Now Speak MeshCore",
+      "link": "https://hackaday.com/2026/12/14/your-atari-st-can-now-speak-meshcore/",
+      "date": "2026-12-14T21:00:57Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "ICYMI – Adafruit IoT Monthly: 2026 Recap Edition",
+      "link": "https://blog.adafruit.com/2026/12/14/icymi-adafruit-iot-monthly-2026-recap-edition/",
+      "date": "2026-12-14T21:00:47Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An RCA DR2010 Numitron Clock",
+      "link": "https://hackaday.com/2026/12/14/an-rca-dr2010-numitron-clock/",
+      "date": "2026-12-14T18:15:43Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/14/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-14-2/",
+      "date": "2026-12-14T16:20:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Cyberdeck in a Polly Pocket Shell",
+      "link": "https://blog.adafruit.com/2026/12/14/cyberdeck-in-a-polly-pocket-shell/",
+      "date": "2026-12-14T16:14:30Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Sulphon’s 7 Segment Clock is Constantly Being Built",
+      "link": "https://blog.adafruit.com/2026/12/14/sulphons-7-segment-clock-is-constantly-being-built/",
+      "date": "2026-12-14T15:02:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Adafruit’s Top Blog Posts of 2026 #AdafruitRewind",
       "link": "https://blog.adafruit.com/2026/12/14/adafruits-top-blog-posts-of-2026-adafruitrewind/",
@@ -12,59 +108,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
-      "link": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/",
-      "date": "2026-12-14T12:00:58Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "RP2040 Fills in For Webcam",
-      "link": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/",
-      "date": "2026-12-14T09:00:49Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Goodreads’ Reader’s Favorite Science Fiction of 2026 #SciFiSunday",
+      "title": "Goodreads Readers’ Favorite Science Fiction of 2026 #SciFiSunday",
       "link": "https://blog.adafruit.com/2026/12/14/goodreads-readers-favorite-science-fiction-of-2026-scifisunday/",
       "date": "2026-12-14T06:39:26Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
-      "link": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track/",
-      "date": "2026-12-14T06:00:11Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Close Approach Shines Light on Nearby Asteroids",
-      "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
-      "date": "2026-12-14T03:00:11Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Hackaday Links: December 13, 2026",
-      "link": "https://hackaday.com/2026/12/13/hackaday-links-december-13-2026/",
-      "date": "2026-12-14T00:00:33Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Restoring a Philips PM 4422 Microcomputer Development System",
-      "link": "https://hackaday.com/2026/12/13/restoring-a-philips-pm-4422-microcomputer-development-system/",
-      "date": "2026-12-13T21:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -73,14 +121,6 @@
       "date": "2026-12-13T20:00:33Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "OpenSCAD Generates a Printable Pet Palace",
-      "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
-      "date": "2026-12-13T18:00:37Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -95,46 +135,6 @@
       "title": "NASA’s Guide to Aerodynamics",
       "link": "https://blog.adafruit.com/2026/12/12/nasas-guide-to-aerodynamics/",
       "date": "2026-12-12T18:32:07Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/12/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-12-3/",
-      "date": "2026-12-12T14:30:38Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/11/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-11-3/",
-      "date": "2026-12-12T01:00:55Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Retro Game Console with NFC Games #piday #raspberrypi",
-      "link": "https://blog.adafruit.com/2026/12/11/retro-game-console-with-nfc-games-piday-raspberrypi/",
-      "date": "2026-12-11T19:02:33Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Adafruit Holiday Shipping 2026 – DEADLINES APPROACHING – UPS 3 Day, 2 Day and Next Day",
-      "link": "https://blog.adafruit.com/2026/12/11/adafruit-holiday-shipping-2026-deadlines-approaching-ups-3-day-2-day-and-next-day/",
-      "date": "2026-12-11T18:00:51Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Sparkle Motion Dance Shoes #AdafruitLearnSystem",
-      "link": "https://blog.adafruit.com/2026/12/11/sparkle-motion-dance-shoes-adafruitlearnsystem/",
-      "date": "2026-12-11T17:00:18Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
