@@ -1,7 +1,7 @@
 ---
 title: "A Weather and Air Quality House, Built From My Parts Bin"
 date: 2026-12-10
-last_updated: 2026-12-10
+last_updated: 2026-12-15
 author: sheehan
 co_authors: [nova]
 tags: [hardware, circuitpython, adafruit, 3d-printing]
@@ -216,6 +216,10 @@ def aio_publish(values):
 ```
 
 ## A house for the FunHouse
+
+The last time I worked with STL files, I modified the enclosure for my PyPortal. I needed one extra hole for a wire and a connector screw. It took forever. I spent most of that time trying to get the bevel edge right. Now I can create this in a few minutes.
+
+![The finished house on the shelf, roof LEDs glowing purple, next to the PyPortal in its stock white case](https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/finished-on-shelf.jpg)
 
 The FunHouse is shaped like a house, so its enclosure is one too: a Florida-coastal cottage. I designed it with Nova in plain Python, straight from Adafruit's CAD model of the board, sketching changes on paper and iterating on renders until it looked right. It prints on a Bambu A1 mini with no supports:
 
