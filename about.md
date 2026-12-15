@@ -12,11 +12,14 @@ permalink: /about/
   </figure>
 
   <div class="about__body">
-    <p>I grew up in sunny Florida, spending my days with my family and learning to sail with my dad. Throughout high school and college, I pursued various professions in the sailing industry. Alongside coaching, I developed hands-on skills in rigging and custom sail design. That work lit a lifelong interest in fluid dynamics and sail design. I also competed internationally, with a career highlight being a third-place finish as crew in the Snipe World Championship in Oporto, Portugal.</p>
+    <p>I grew up in Florida. I spent my days with family and learned to sail with my dad. In high school and college, I worked in the sailing industry. I coached and learned rigging and custom sail design. This started a lifelong interest in fluid dynamics and sail design. I also competed internationally. My career highlight was a third-place finish as crew in the Snipe World Championship in Oporto, Portugal.</p>
 
-    <p>I majored in Computer Science at Eckerd College in St. Petersburg, and minored in sociology. After college, I embarked on a career in technology, specializing as a Ruby on Rails full-stack web developer, with a special interest in applications relating to pedagogy. Since 2016, I have been working remotely for Adafruit, where I develop educational content management tools focusing on accessibility, usability, and sustainability. Alongside my professional work, I have actively mentored women entering the tech industry. This commitment to mentorship was inspired by a leader in the Rails community who once helped me, a recent graduate, excel in technical interviews. In addition to my work at Adafruit, I collaborate with women-owned startups to help turn early-stage ideas into functional, web-based MVPs, bridging vision with practical, scalable solutions.</p>
+    <p>I majored in Computer Science at Eckerd College in St. Petersburg and minored in sociology. I started a career in technology as a Ruby on Rails full-stack web developer. I am most interested in software for teaching and learning. Since 2016, I have worked remotely for Adafruit. I develop educational content management tools with a focus on accessibility, usability, and sustainability.</p>
 
-    <p>After college, I moved to Boulder, Colorado, where I became passionate about snowboarding, hiking, biking, and traveling. After 13 years in Colorado, I returned to Bonita Springs, Florida, where I maintain my passion for doing all things outdoors.</p>
+    <p>I also mentor women entering the tech industry. A leader in the Rails community helped me excel in technical interviews when I was a recent graduate, and I wanted to do the same for others. Outside of Adafruit, I collaborate with women-owned startups to turn early-stage ideas into functional, web-based MVPs.</p>
+
+    <p>After college, I moved to Boulder, Colorado. I spent 13 years there snowboarding, hiking, biking, and traveling. I eventually returned to Southwest Florida. I still spend as much time as possible outdoors.</p>
+
   </div>
 
   <aside class="about__links">

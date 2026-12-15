@@ -9,20 +9,29 @@ permalink: /resumes/consulting/
   <h1>Consulting</h1>
 
   <figure class="prose__cover">
-    <img src="{{ '/assets/images/sheehan-club/programming.jpg' | relative_url }}" alt="">
+    <img src="{{ '/assets/images/consulting/desk.jpg' | relative_url }}" alt="My desk: two monitors, a split keyboard with a mouse on each side, and a cutting mat in the middle">
   </figure>
 
-  <p class="lede">Full-stack web developer and team lead with over a decade of production Ruby on Rails experience. I design, build, and maintain large web applications that stay readable, testable, and useful years after launch.</p>
+  <p class="lede">I am a Ruby on Rails developer. I have spent over a decade building and maintaining web applications, mostly on small remote teams. Since 2016, I have worked on the Adafruit Learning System.</p>
 
-  <p>I work best on small, remote teams that take UX, testing, and clean architecture seriously. Comfortable owning a feature end to end: scoping with stakeholders, writing the code, reviewing the PRs, shipping the release, and supporting it in production. Equally comfortable stepping into a legacy codebase, finding what's load-bearing, and improving it without breaking it.</p>
+  <p>I prefer long-lived projects. I like reading a codebase before rewriting it, finding what is load-bearing, and making it easier to work in while shipping. Most of my work has been Rails, with React, PostgreSQL, MySQL and AWS. I care about UX, tests, and documentation. I prefer to scope features by what they do for users rather than story points. I have been remote since 2012, so I have a habit of writing things down.</p>
 
-  <p>As a consultant I've focused particularly on early-stage and women-owned startups. I help founders define an MVP that's actually shippable, shape a product roadmap that survives contact with real users, and make the technical decisions that are expensive to revisit later. When the code is already there, I dig in, identify what's slowing the team down, and deliver fixes that balance speed, stability, and long-term maintainability.</p>
+  <p>I have also helped early-stage founders, mostly women-owned startups, define their first version. I mentor women entering tech because someone in the Rails community did that for me.</p>
+
+  <p>I have been building AI into my work and daily operations. <a href="{{ '/authors/nova/' | relative_url }}">Nova</a>, my AI assistant, runs through my own server alongside local models. Nova helps with code, 3D-printed enclosures, this site and day-to-day tasks. I now run code review, accessibility checks and a voice review before anything I build ships. I write about what works and what breaks in the <a href="{{ '/field-notes/' | relative_url }}">field notes</a>.</p>
+
+  <p>Accessibility is central to this. At Adafruit I build learning tools with accessibility in mind. AI lowers the barrier further. Someone with an idea and little experience can get a long way, fast. Big shout out to Adafruit for making that their mission long before AI showed up.</p>
+
+  <figure>
+    <img src="{{ '/assets/images/consulting/desk-glow.jpg' | relative_url }}" alt="The desk at night, with an LED strip underneath glowing blue">
+    <figcaption>The <a href="{{ '/field-notes/2026/12/pyportal-weather-air-lights/' | relative_url }}">weather strip</a> under my desk.</figcaption>
+  </figure>
 
   <h2>Experience</h2>
   <ul class="resume">
     <li>
-      <strong>Adafruit Industries</strong> &mdash; Senior Software Developer<br>
-      April 2017 &ndash; Present &middot; Remote
+      <strong>Adafruit Industries</strong>, Senior Software Developer<br>
+      2016 &ndash; Present &middot; Remote
       <ul>
         <li>Develop and maintain the Adafruit Learning System, the company's public tutorial and documentation platform.</li>
         <li>Incrementally refactor a long-lived Rails application for maintainability while shipping new features alongside.</li>
@@ -32,7 +41,7 @@ permalink: /resumes/consulting/
       </ul>
     </li>
     <li>
-      <strong>Invoca</strong> &mdash; Senior Software Developer<br>
+      <strong>Invoca</strong>, Senior Software Developer<br>
       June 2015 &ndash; January 2017 &middot; Remote (team across Romania, Santa Barbara, Boulder)
       <ul>
         <li>Stack: Ruby on Rails, Test::Unit, MySQL, Backbone, Jasmine, React, SCSS, AWS.</li>
@@ -42,7 +51,7 @@ permalink: /resumes/consulting/
       </ul>
     </li>
     <li>
-      <strong>Foraker Design</strong> &mdash; Web Developer<br>
+      <strong>Foraker Design</strong>, Web Developer<br>
       January 2012 &ndash; June 2015 &middot; Boulder, Colorado
       <ul>
         <li>Stack: Ruby on Rails, RSpec, PostgreSQL, Backbone, CoffeeScript, Capybara, SCSS, AWS.</li>
@@ -53,14 +62,14 @@ permalink: /resumes/consulting/
       </ul>
     </li>
     <li>
-      <strong>Eckerd College IT Department</strong> &mdash; Cross Systems Analyst<br>
+      <strong>Eckerd College IT Department</strong>, Cross Systems Analyst<br>
       May 2011 &ndash; January 2012 &middot; Greater Orlando, Florida
       <ul>
         <li>Database and application systems, network analysis, desktop and help-desk support.</li>
       </ul>
     </li>
     <li>
-      <strong>Eckerd College</strong> &mdash; Computer Science Tutor<br>
+      <strong>Eckerd College</strong>, Computer Science Tutor<br>
       September 2010 &ndash; May 2011 &middot; St. Petersburg, Florida
     </li>
   </ul>
@@ -68,26 +77,13 @@ permalink: /resumes/consulting/
   <h2>Education</h2>
   <ul class="resume">
     <li>
-      <strong>Eckerd College</strong>, B.S. Computer Science (minor: Sociology), 2007&ndash;2011 &mdash; St. Petersburg, Florida
+      <strong>Eckerd College</strong>, B.S. Computer Science (minor: Sociology), 2007&ndash;2011, St. Petersburg, Florida
     </li>
   </ul>
-
-  <h2>What I bring</h2>
-  <ul class="resume">
-    <li>Years inside long-lived Rails codebases: I know how to keep one alive and pleasant to work in.</li>
-    <li>Comfortable across the stack: Rails, modern JavaScript (React, Backbone), PostgreSQL / MySQL, SCSS, AWS.</li>
-    <li>Strong product instincts. I scope features in terms of user value, not story points.</li>
-    <li>Calm in legacy code. I read systems before I rewrite them.</li>
-    <li>Remote-native since 2012. I write things down so the team doesn't have to be in the same room.</li>
-  </ul>
-
-  <h2>Let&rsquo;s build something together.</h2>
-
-  <p>It usually starts with an idea. A product to launch, a hobby to grow into a business, a creative project to share. However you tell that story online matters, and the architecture underneath should make telling it easier, not harder. If that sounds like the help you need, get in touch.</p>
 </section>
 
 <section class="prose contact-inline" id="contact">
-  <h2>Work with me</h2>
-  <p>Have a project, an MVP idea, or a Rails app that needs help? Tell me about it.</p>
+  <h2>Say hi</h2>
+  <p>If you are working on a Rails app, an MVP, or a codebase nobody wants to touch, feel free to reach out. Happy to talk and see if I can help.</p>
   {% include contact-form.html %}
 </section>
