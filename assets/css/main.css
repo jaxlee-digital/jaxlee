@@ -2108,9 +2108,14 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: var(--rhythm) 0; }
 .site-footer__feeds a {
   color: var(--ink-muted);
   border: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.2em;
 }
-.site-footer__feeds a:hover {
+.site-footer__feeds a:hover,
+.site-footer__feeds a:focus-visible {
   color: var(--accent);
+  text-decoration-color: currentColor;
 }
 
 /* ── Exercise app ────────────────────────────────────────────────────────── */

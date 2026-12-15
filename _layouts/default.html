@@ -18,9 +18,9 @@
   {% seo %}
   {% feed_meta %}
   <!-- Per-section feeds for RSS readers -->
-  <link rel="alternate" type="application/atom+xml" title="jaxlee digital — Photography" href="{{ '/feed/photography.xml' | absolute_url }}">
-  <link rel="alternate" type="application/atom+xml" title="jaxlee digital — Software" href="{{ '/feed/software.xml' | absolute_url }}">
-  <link rel="alternate" type="application/atom+xml" title="jaxlee digital — Craft" href="{{ '/feed/craft.xml' | absolute_url }}">
+  <link rel="alternate" type="application/atom+xml" title="jaxlee digital — Photography" href="{{ '/feed/by_tag/photography.xml' | absolute_url }}">
+  <link rel="alternate" type="application/atom+xml" title="jaxlee digital — Software" href="{{ '/feed/by_tag/software.xml' | absolute_url }}">
+  <link rel="alternate" type="application/atom+xml" title="jaxlee digital — Craft" href="{{ '/feed/by_tag/craft.xml' | absolute_url }}">
 </head>
 <body class="page--{{ page.section | default: 'root' }}">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -197,12 +197,12 @@
       </li>
     </ul>
     <nav class="site-footer__feeds" aria-label="Section feeds">
-      <p class="site-footer__feeds-label">Subscribe:</p>
+      <p class="site-footer__feeds-label">Subscribe via RSS</p>
       <ul>
-        <li><a href="{{ '/feed.xml' | relative_url }}">All posts</a></li>
-        <li><a href="{{ '/feed/photography.xml' | relative_url }}">Photography</a></li>
-        <li><a href="{{ '/feed/software.xml' | relative_url }}">Software</a></li>
-        <li><a href="{{ '/feed/craft.xml' | relative_url }}">Craft</a></li>
+        <li><a href="{{ '/feed.xml' | relative_url }}" type="application/atom+xml">All posts</a></li>
+        <li><a href="{{ '/feed/by_tag/photography.xml' | relative_url }}" type="application/atom+xml">Photography</a></li>
+        <li><a href="{{ '/feed/by_tag/software.xml' | relative_url }}" type="application/atom+xml">Software</a></li>
+        <li><a href="{{ '/feed/by_tag/craft.xml' | relative_url }}" type="application/atom+xml">Craft</a></li>
       </ul>
     </nav>
     {% elsif site.flickr %}

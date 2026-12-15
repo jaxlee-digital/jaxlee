@@ -225,9 +225,9 @@ and correct on every build:
 | Feed | URL | Configured via |
 |------|-----|----------------|
 | All posts | `/feed.xml` | auto (jekyll-feed default) |
-| Photography | `/feed/photography.xml` | `feed.tags` in `_config.yml` |
-| Software | `/feed/software.xml` | `feed.tags` in `_config.yml` |
-| Craft | `/feed/craft.xml` | `feed.tags` in `_config.yml` |
+| Photography | `/feed/by_tag/photography.xml` | `feed.tags` in `_config.yml` |
+| Software | `/feed/by_tag/software.xml` | `feed.tags` in `_config.yml` |
+| Craft | `/feed/by_tag/craft.xml` | `feed.tags` in `_config.yml` |
 
 - All four feeds are linked in `<head>` via `{% feed_meta %}` (all posts)
   plus explicit `<link rel="alternate">` tags for the per-section feeds.
