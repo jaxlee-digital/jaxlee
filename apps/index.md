@@ -14,13 +14,7 @@ Small, single-purpose appslets. Each one does exactly one thing.
   <li class="appslet-list__item">
     <a href="{{ '/apps/meals/' | relative_url }}">
       <h2>Meals</h2>
-      <p>This week's dinners and Jaxon's breakfasts.</p>
-    </a>
-  </li>
-  <li class="appslet-list__item">
-    <a href="{{ '/apps/todo/' | relative_url }}">
-      <h2>Todo</h2>
-      <p>Current list, grouped by area. Static — edit in the repo to update.</p>
+      <p>This week's dinners and kid breakfasts.</p>
     </a>
   </li>
   <li class="appslet-list__item">

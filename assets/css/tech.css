@@ -116,7 +116,7 @@ time { font-size: 0.78rem; }
 }
 .post-card__link:hover .post-card__cover { outline: 3px solid var(--accent); outline-offset: -3px; }
 .log-card a, .resume-list__item a, .appslet-list__item a, .meal-card, .recipe-index__item a,
-.todo-item, .ex-card, .log-entry__facts, .recipe__original {
+.ex-card, .log-entry__facts, .recipe__original {
   border-radius: 0 !important; box-shadow: none !important; border: 1px solid var(--rule) !important; transform: none !important;
 }
 .tag, .post-card__badge, .ex-tag, .recipe-tags li {

@@ -46,7 +46,7 @@ dinners:
     leftover_lunch: "Salmon rice bowl with cucumber and soy-sesame drizzle."
     kid_mod: "Plain salmon flaked over rice. Broccolini on the side, no chili flakes."
 
-jaxon_breakfasts:
+kid_breakfasts:
   - title: "Overnight oats"
     note: "Oats + oat or almond milk + banana + maple. Make Sunday, keeps 4 days."
   - title: "PB banana toast"

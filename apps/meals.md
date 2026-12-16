@@ -3,7 +3,7 @@ layout: appslet
 title: Meals
 section: apps
 permalink: /apps/meals/
-description: This week's dinners and Jaxon's breakfasts.
+description: This week's dinners and kid breakfasts.
 ---
 
 {% assign meals = site.data.meals %}
@@ -51,11 +51,11 @@ description: This week's dinners and Jaxon's breakfasts.
   </div>
 </section>
 
-{% if meals.jaxon_breakfasts %}
+{% if meals.kid_breakfasts %}
 <section class="meals-section">
-  <h2>Jaxon breakfasts <span class="meals-section__sub">(dairy-light)</span></h2>
+  <h2>Kid breakfasts <span class="meals-section__sub">(dairy-light)</span></h2>
   <ul class="breakfast-list">
-    {% for b in meals.jaxon_breakfasts %}
+    {% for b in meals.kid_breakfasts %}
     <li>
       <strong>{{ b.title }}.</strong> {{ b.note }}
     </li>
