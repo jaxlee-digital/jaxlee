@@ -1,13 +1,128 @@
 {
-  "updated": "2026-12-16T08:38:41Z",
-  "count": 47,
-  "errors": [
-    {
-      "name": "Aaron Patterson",
-      "error": "URLError"
-    }
-  ],
+  "updated": "2026-12-16T21:07:48Z",
+  "count": 57,
+  "errors": [],
   "items": [
+    {
+      "title": "Open-source firmware for the FiiO Snowsky Disc music player",
+      "link": "https://blog.adafruit.com/2026/12/16/open-source-firmware-for-the-fiio-snowsky-disc-music-player/",
+      "date": "2026-12-16T20:03:02Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "TinyGo 0.45.0 released",
+      "link": "https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/",
+      "date": "2026-12-16T19:57:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Cumulative transistors ever made vs. personal device chips",
+      "link": "https://blog.adafruit.com/2026/12/16/cumulative-transistors-ever-made-vs-personal-device-chips/",
+      "date": "2026-12-16T19:51:09Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Battery percentage of a 1-cell LiPo from voltage only",
+      "link": "https://blog.adafruit.com/2026/12/16/battery-percentage-of-a-1-cell-lipo-from-voltage-only/",
+      "date": "2026-12-16T19:45:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Merging multiple reads of an Apple II floppy by majority vote",
+      "link": "https://blog.adafruit.com/2026/12/16/merging-multiple-reads-of-an-apple-ii-floppy-by-majority-vote/",
+      "date": "2026-12-16T19:37:39Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Rob Hubbard and the sound of the Commodore 64",
+      "link": "https://blog.adafruit.com/2026/12/16/rob-hubbard-and-the-sound-of-the-commodore-64/",
+      "date": "2026-12-16T19:30:35Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "OmniDrive, a firmware modification for optical disc drives",
+      "link": "https://blog.adafruit.com/2026/12/16/omnidrive-a-firmware-modification-for-optical-disc-drives/",
+      "date": "2026-12-16T19:19:01Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A revised Cool S badge uses nRF54LM20 and nPM1300",
+      "link": "https://blog.adafruit.com/2026/12/16/a-revised-cool-s-badge-uses-nrf54lm20-and-npm1300/",
+      "date": "2026-12-16T19:15:57Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Decompiling ones first PlayStation game",
+      "link": "https://blog.adafruit.com/2026/12/16/decompiling-ones-first-playstation-game/",
+      "date": "2026-12-16T19:11:58Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An open source linear CCD detector system for spectroscopy",
+      "link": "https://blog.adafruit.com/2026/12/16/an-open-source-linear-ccd-detector-system-for-spectroscopy/",
+      "date": "2026-12-16T19:08:16Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Cyberdeck Hides Inside Polly Pocket",
+      "link": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
+      "date": "2026-12-16T18:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making a 3D Printed Rocket Engine that does Not Melt",
+      "link": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
+      "date": "2026-12-16T16:30:34Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "USB-C Joins The Military",
+      "link": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
+      "date": "2026-12-16T15:00:24Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Modern Alternative to RTL-SDR",
+      "link": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
+      "date": "2026-12-16T12:00:27Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Pull The Chain, Stop the Train? Not So Fast",
+      "link": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
+      "date": "2026-12-16T09:00:28Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
       "link": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
@@ -22,126 +137,6 @@
       "date": "2026-12-16T03:00:59Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Tiny BASIC For Arduino Goes To ‘Hello World’ in a Flash",
-      "link": "https://hackaday.com/2026/12/15/tiny-basic-for-arduino-goes-to-hello-world-in-a-flash/",
-      "date": "2026-12-16T00:00:02Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Better Firmware For Your Chinese Scopemeter",
-      "link": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter/",
-      "date": "2026-12-15T21:00:45Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Holiday Displays at the NYPL",
-      "link": "https://blog.adafruit.com/2026/12/15/holiday-displays-at-the-nypl/",
-      "date": "2026-12-15T21:00:05Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "JP’s Product Pick of the Week — 3pm Eastern TODAY 12/15/26 @adafruit #adafruit #newproductpick",
-      "link": "https://blog.adafruit.com/2026/12/15/jps-product-pick-of-the-week-3pm-eastern-today-12-15-26-adafruit-adafruit-newproductpick-2/",
-      "date": "2026-12-15T19:59:22Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Christmascene: Quantum Physics Lights this Christmas",
-      "link": "https://blog.adafruit.com/2026/12/15/christmascene-quantum-physics-lights-this-christmas/",
-      "date": "2026-12-15T18:23:38Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "How TV Manufacturers are Detecting TV Reviewers",
-      "link": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/",
-      "date": "2026-12-15T18:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "New horse-sized dinosaur had silly short arms like ‘T. rex’",
-      "link": "https://blog.adafruit.com/2026/12/15/new-horse-sized-dinosaur-had-silly-short-arms-like-t-rex/",
-      "date": "2026-12-15T17:01:09Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "CERN releases its KiCad component libraries",
-      "link": "https://blog.adafruit.com/2026/12/15/cern-releases-its-kicad-component-libraries/",
-      "date": "2026-12-15T16:33:55Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Engine Tuning and Digital Dash on the Game Boy",
-      "link": "https://hackaday.com/2026/12/15/engine-tuning-and-digital-dash-on-the-game-boy/",
-      "date": "2026-12-15T16:30:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Say hello to the world’s lightest iOS device at just 31 grams",
-      "link": "https://blog.adafruit.com/2026/12/15/say-hello-to-the-worlds-lightest-ios-device-at-just-31-grams/",
-      "date": "2026-12-15T16:28:32Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Adafruit Rewind: Adafruit’s Favorite Learn Guides of 2026",
-      "link": "https://blog.adafruit.com/2026/12/15/adafruit-rewind-adafruits-favorite-learn-guides-of-2026/",
-      "date": "2026-12-15T16:03:30Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "ICYMI: The Python on Microcontrollers Newsletter: CircuitPython 11 is Here!",
-      "link": "https://blog.adafruit.com/2026/12/15/icymi-the-python-on-microcontrollers-newsletter-circuitpython-11-is-here/",
-      "date": "2026-12-15T15:09:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Farewell Christopher Curry, Who Planted The Acorn",
-      "link": "https://hackaday.com/2026/12/15/farewell-christopher-curry-who-planted-the-acorn/",
-      "date": "2026-12-15T15:00:50Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Holiday lights: a 4200 pixel Neomatrix with Adafruit MatrixPortal S3",
-      "link": "https://blog.adafruit.com/2026/12/15/holiday-lights-a-4200-pixel-neomatrix-with-adafruit-matrixportal-s3/",
-      "date": "2026-12-15T14:55:39Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Reading unreadable QIC backup tapes",
-      "link": "https://blog.adafruit.com/2026/12/15/reading-unreadable-qic-backup-tapes/",
-      "date": "2026-12-15T14:11:35Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
@@ -289,6 +284,14 @@
       "tag": "rails"
     },
     {
+      "title": "Static Analysis for the Uninitialized",
+      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
+      "date": "2026-10-19T03:20:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
       "title": "Redundancy is the engine of progress",
       "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
       "date": "2026-10-07T08:01:15Z",
@@ -327,6 +330,14 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
+    },
+    {
+      "title": "What a time to be alive",
+      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+      "date": "2026-09-12T00:02:11Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
     },
     {
       "title": "US SailGP Victorious in Valencia For Second Season Win",
@@ -382,6 +393,70 @@
       "date": "2026-07-16T19:15:59Z",
       "source": "DHH",
       "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Detecting Full Table Scans With SQLite",
+      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
+      "date": "2026-07-15T15:26:22Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Rails Security, AI, and IBB",
+      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
+      "date": "2026-05-06T17:31:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Bainbridge Island Mochi Tsuki",
+      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
+      "date": "2026-01-19T23:18:23Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Pixoo64 Ruby Client",
+      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
+      "date": "2026-01-02T03:17:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Cat Pics",
+      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
+      "date": "2025-12-31T02:00:58Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Can Bundler Be as Fast as uv?",
+      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
+      "date": "2025-12-29T20:26:00Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Happy Holidays",
+      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
+      "date": "2025-12-23T00:01:02Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Seattle Waterfront",
+      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
+      "date": "2025-12-17T00:49:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
     }
   ]
