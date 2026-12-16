@@ -1,5 +1,6 @@
 ---
 title: "Cabbage Key"
+image: "/assets/images/log/2026-05-16-cabbage-key/00-arrival.jpg"
 date: 2026-05-16
 last_updated: 2026-05-16
 location: "Cabbage Key, Pine Island Sound, Florida"

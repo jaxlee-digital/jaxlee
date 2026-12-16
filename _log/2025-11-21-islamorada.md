@@ -1,5 +1,6 @@
 ---
 title: "Islamorada"
+image: "/assets/images/log/2025-11-21-islamorada/02-seafox.jpg"
 date: 2025-11-21
 last_updated: 2025-11-21
 location: "Islamorada, Florida Keys"

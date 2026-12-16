@@ -1,5 +1,6 @@
 ---
 title: "Building jaxlee digital"
+image: "/assets/images/og/2026-04-22-building-jaxlee-digital.png"
 date: 2026-04-22
 last_updated: 2026-05-19
 author: sheehan

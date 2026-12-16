@@ -15,6 +15,11 @@ layout: default
     <figcaption>{{ page.hero_caption }}</figcaption>
     {% endif %}
   </figure>
+  {% elsif page.image contains '/assets/images/og/' %}
+  {% comment %} Pixel-art link preview card, shown on the page too. {% endcomment %}
+  <figure class="post__pixel">
+    <img src="{{ page.image | relative_url }}" alt="" width="1200" height="630">
+  </figure>
   {% endif %}
 
   <div class="post__body">

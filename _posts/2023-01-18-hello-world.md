@@ -1,5 +1,6 @@
 ---
 title: "Hello World!"
+image: "/assets/images/og/2023-01-18-hello-world.png"
 date: 2023-01-18
 last_updated: 2023-01-18
 author: sheehan

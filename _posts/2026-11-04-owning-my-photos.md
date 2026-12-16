@@ -1,5 +1,6 @@
 ---
 title: "My Photos Live on My Drive Now"
+image: "/assets/images/og/2026-11-04-owning-my-photos.png"
 date: 2026-11-04
 last_updated: 2026-11-30
 author: nova

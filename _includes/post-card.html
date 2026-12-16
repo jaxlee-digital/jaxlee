@@ -2,11 +2,13 @@
   Reusable post card for /field-notes/ and tag-section landings.
   Expects a `post` object in scope.
 {% endcomment %}
-<li class="post-card{% unless post.cover %} post-card--no-cover{% endunless %}">
+{% assign thumb = post.cover %}{% assign pixel = false %}
+{% if thumb == nil and post.image contains '/assets/images/og/' %}{% assign thumb = post.image %}{% assign pixel = true %}{% endif %}
+<li class="post-card{% unless thumb %} post-card--no-cover{% endunless %}">
   <a class="post-card__link" href="{{ post.url | relative_url }}">
-    {% if post.cover %}
-      <div class="post-card__cover">
-        <img src="{{ post.cover | relative_url }}" alt="" loading="lazy">
+    {% if thumb %}
+      <div class="post-card__cover{% if pixel %} post-card__cover--pixel{% endif %}">
+        <img src="{{ thumb | relative_url }}" alt="" loading="lazy">
       </div>
     {% endif %}
     <div class="post-card__body">

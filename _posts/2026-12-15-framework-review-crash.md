@@ -1,5 +1,6 @@
 ---
 title: "Every Post Here Gets a Voice Review"
+image: "/assets/images/og/2026-12-15-framework-review-crash.png"
 date: 2026-12-15 08:13:00 -0500
 last_updated: 2026-12-15 13:00:00 -0500
 author: sheehan

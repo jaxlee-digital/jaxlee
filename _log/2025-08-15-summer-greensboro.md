@@ -1,5 +1,6 @@
 ---
 title: "A Summer in Greensboro"
+image: "/assets/images/log/2025-summer-greensboro/30-family-summit.jpg"
 date: 2025-08-15
 last_updated: 2026-05-19
 location: "Greensboro, North Carolina"

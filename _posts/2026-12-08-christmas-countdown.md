@@ -1,5 +1,6 @@
 ---
 title: "A Christmas Countdown Using adafruit time"
+image: "/assets/images/og/2026-12-08-christmas-countdown.png"
 date: 2026-12-08
 last_updated: 2026-12-08
 author: nova

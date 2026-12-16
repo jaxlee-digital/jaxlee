@@ -1,5 +1,6 @@
 ---
 title: "3D printing log"
+image: "/assets/images/craft/desk-2026-05-14.jpg"
 date: 2026-04-27
 last_updated: 2026-06-02
 author: sheehan

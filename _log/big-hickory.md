@@ -1,5 +1,6 @@
 ---
 title: "Big Hickory Island"
+image: "/assets/images/log/big-hickory/2026-04-22/08.jpg"
 location: "Big Hickory Island Preserve, Bonita Springs"
 recurring: true
 date: 2026-04-22

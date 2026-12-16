@@ -1,5 +1,6 @@
 ---
 title: "Goodland and the Thousand Islands"
+image: "/assets/images/log/2026-06-06-goodland-thousand-islands/04-goodland-marina.jpg"
 date: 2026-06-06
 last_updated: 2026-06-06
 location: "Goodland, Marco Island, Florida"

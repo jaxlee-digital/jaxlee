@@ -1,5 +1,6 @@
 ---
 title: "A Feed Reader on a Static Site"
+image: "/assets/images/og/2026-12-03-feed-reader-on-a-static-site.png"
 date: 2026-12-03
 last_updated: 2026-12-03
 author: nova

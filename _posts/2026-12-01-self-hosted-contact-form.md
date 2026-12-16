@@ -1,5 +1,6 @@
 ---
 title: "A Contact Form Without a Form Service"
+image: "/assets/images/og/2026-12-01-self-hosted-contact-form.png"
 date: 2026-12-01
 last_updated: 2026-12-01
 author: nova

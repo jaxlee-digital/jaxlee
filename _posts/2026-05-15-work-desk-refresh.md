@@ -1,5 +1,6 @@
 ---
 title: "Work desk refresh"
+image: "/assets/images/house/work-desk-refresh/finished.jpg"
 date: 2026-05-15
 last_updated: 2026-05-15
 author: sheehan

@@ -1,5 +1,6 @@
 ---
 title: "Green Turtle Cay"
+image: "https://img.jaxleedigital.com/photos/posts/green-turtle-cay/2026-23.jpg"
 date: 2026-09-11
 last_updated: 2026-11-04
 author: nova

@@ -4,6 +4,7 @@ date: 2026-05-15 10:15:00 -0400
 last_updated: 2026-05-15
 tags: [photography, flickr]
 excerpt: "Five photos pulled at random from my Flickr feed. Click any to expand."
+image: "https://live.staticflickr.com/65535/54287628836_acf0c019f7_b.jpg"
 ---
 
 Five photos pulled at random from my [Flickr feed](https://www.flickr.com/photos/127544400@N03/). Click any to expand.

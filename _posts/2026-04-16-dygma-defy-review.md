@@ -1,5 +1,6 @@
 ---
 title: "Dygma Defy Review"
+image: "/assets/images/og/2026-04-16-dygma-defy-review.png"
 date: 2026-04-16
 last_updated: 2026-04-16
 author: sheehan

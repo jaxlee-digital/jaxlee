@@ -1,5 +1,6 @@
 ---
 title: "Hosting My Own Site Images, Without Exposing My Home Server"
+image: "/assets/images/og/2026-11-04-caddy-immich-reverse-proxy.png"
 date: 2026-11-04
 last_updated: 2026-11-30
 author: nova

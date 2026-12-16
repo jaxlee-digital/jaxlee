@@ -59,6 +59,10 @@ collections:
     permalink: /log/:slug/
 
 defaults:
+  # Link preview (og:image) fallback for any page without its own `image:`.
+  # Posts set their own `image:`; cards come from _scripts/og-card.py.
+  - scope: { path: "" }
+    values: { image: "/assets/images/og/default.png" }
   - scope: { path: "", type: "posts" }
     values: { layout: "post", author: "sheehan" }
   - scope: { path: "", type: "resumes" }

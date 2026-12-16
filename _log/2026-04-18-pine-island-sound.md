@@ -1,5 +1,6 @@
 ---
 title: "Pine Island Sound — signpost, shrimp fleet, lunch"
+image: "/assets/images/log/2026-04-18-sanibel/04-signpost.jpg"
 date: 2026-04-18
 last_updated: 2026-04-18
 location: "Lovers Key → Pine Island Sound"

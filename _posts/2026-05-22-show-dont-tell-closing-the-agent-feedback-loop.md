@@ -1,5 +1,6 @@
 ---
 title: "Closing the agent feedback loop"
+image: "/assets/images/og/2026-05-22-show-dont-tell-closing-the-agent-feedback-loop.png"
 date: 2026-05-22
 last_updated: 2026-05-22
 author: sheehan

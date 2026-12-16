@@ -1,5 +1,6 @@
 ---
 title: "Web Search Without Another Account"
+image: "/assets/images/og/2026-12-15-searxng-search.png"
 date: 2026-12-15 08:37:00 -0500
 last_updated: 2026-12-15 08:37:00 -0500
 author: sheehan

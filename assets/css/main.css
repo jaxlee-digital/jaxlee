@@ -2811,3 +2811,23 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: var(--rhythm) 0; }
   .following { grid-template-columns: 1fr; gap: 1.5rem; }
   .following__feeds { position: static; order: -1; }
 }
+
+/* Pixel-art preview cards (assets/images/og/), shown on posts and in listings */
+.post__pixel {
+  margin: 1.25rem auto 2rem;
+  max-width: 640px;
+}
+.post__pixel img,
+.post-card__cover--pixel img {
+  image-rendering: pixelated;
+}
+.post__pixel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.post-card__cover--pixel img {
+  object-fit: contain;
+  background: #fcf2e8;
+}

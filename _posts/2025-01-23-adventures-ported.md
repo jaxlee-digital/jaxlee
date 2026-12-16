@@ -1,5 +1,6 @@
 ---
 title: "Field notes, adventures"
+image: "/assets/images/sheehan-club/hero-hitchhiking.jpg"
 date: 2025-01-23
 last_updated: 2025-01-23
 author: sheehan

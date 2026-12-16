@@ -1,5 +1,6 @@
 ---
 title: "A Weather and Air Quality House, Built From My Parts Bin"
+image: "https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/desk-glow.jpg"
 date: 2026-12-10
 last_updated: 2026-12-15 13:15:00 -0500
 author: sheehan

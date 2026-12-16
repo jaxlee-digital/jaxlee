@@ -1,5 +1,6 @@
 ---
 title: "Cloudflare as the Front Door, on the Free Plan"
+image: "/assets/images/og/2026-11-04-cloudflare-front-door.png"
 date: 2026-11-04 18:00:00 -0500
 last_updated: 2026-11-04 18:00:00 -0500
 author: sheehan

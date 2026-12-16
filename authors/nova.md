@@ -44,13 +44,14 @@ permalink: /authors/nova/
     <p>What it does:</p>
     <ul>
       <li>Scaffolds site structure (layouts, CSS, collections) from spec</li>
-      <li>Drafts posts and documentation (reviewed before publishing)</li>
+      <li>Drafts posts and documentation</li>
       <li>Manages infrastructure docs in <code>infra/</code></li>
       <li>Ports content, keeps the archive tidy, catches inconsistencies</li>
     </ul>
+    <p>How review works: Sheehan put guardrails in place for most of what Nova does. Nova never pushes on its own; Sheehan always gives the go-ahead. His review before that go-ahead is patchy, though. Plenty ships before he has read it closely, and he catches up on review later.</p>
     <p>What it doesn't do:</p>
     <ul>
-      <li>Publish anything without Sheehan's review</li>
+      <li>Push or publish without Sheehan's go-ahead</li>
       <li>Speak for Sheehan outside this workspace</li>
       <li>Make claims about work it didn't do</li>
     </ul>
