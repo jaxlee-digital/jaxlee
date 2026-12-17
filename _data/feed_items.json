@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-16T21:07:48Z",
+  "updated": "2026-12-17T05:57:42Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "The Best Paper For Toner Transfer",
+      "link": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
+      "date": "2026-12-17T03:00:57Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "RGB Matrix Traffic Lights #piday #raspberrypi",
+      "link": "https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/",
+      "date": "2026-12-17T00:24:16Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+      "link": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
+      "date": "2026-12-17T00:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "About Unsung: Pixel-perfect",
+      "link": "https://blog.adafruit.com/2026/12/16/about-unsung-pixel-perfect/",
+      "date": "2026-12-16T22:30:43Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "WindFleet: the global wind-assisted propulsion fleet",
+      "link": "https://blog.adafruit.com/2026/12/16/windfleet-the-global-wind-assisted-propulsion-fleet/",
+      "date": "2026-12-16T22:24:03Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "HDMI audio for the LT8912B DSI to DVI Converter: Arduino, CircuitPython and Raspberry Pi",
+      "link": "https://blog.adafruit.com/2026/12/16/hdmi-audio-for-the-lt8912b-dsi-to-dvi-converter-arduino-circuitpython-and-raspberry-pi/",
+      "date": "2026-12-16T22:22:22Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "An unofficial, open-source Swift SDK and macOS CLI for Fujifilm X-series cameras",
+      "link": "https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/",
+      "date": "2026-12-16T22:17:49Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Turning Lignin into Electronic Ink for Wearable Health Sensors",
+      "link": "https://blog.adafruit.com/2026/12/16/turning-lignin-into-electronic-ink-for-wearable-health-sensors/",
+      "date": "2026-12-16T21:00:20Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
+      "link": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
+      "date": "2026-12-16T21:00:02Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Open-source firmware for the FiiO Snowsky Disc music player",
       "link": "https://blog.adafruit.com/2026/12/16/open-source-firmware-for-the-fiio-snowsky-disc-music-player/",
@@ -36,54 +108,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Merging multiple reads of an Apple II floppy by majority vote",
-      "link": "https://blog.adafruit.com/2026/12/16/merging-multiple-reads-of-an-apple-ii-floppy-by-majority-vote/",
-      "date": "2026-12-16T19:37:39Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Rob Hubbard and the sound of the Commodore 64",
-      "link": "https://blog.adafruit.com/2026/12/16/rob-hubbard-and-the-sound-of-the-commodore-64/",
-      "date": "2026-12-16T19:30:35Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "OmniDrive, a firmware modification for optical disc drives",
-      "link": "https://blog.adafruit.com/2026/12/16/omnidrive-a-firmware-modification-for-optical-disc-drives/",
-      "date": "2026-12-16T19:19:01Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A revised Cool S badge uses nRF54LM20 and nPM1300",
-      "link": "https://blog.adafruit.com/2026/12/16/a-revised-cool-s-badge-uses-nrf54lm20-and-npm1300/",
-      "date": "2026-12-16T19:15:57Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Decompiling ones first PlayStation game",
-      "link": "https://blog.adafruit.com/2026/12/16/decompiling-ones-first-playstation-game/",
-      "date": "2026-12-16T19:11:58Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "An open source linear CCD detector system for spectroscopy",
-      "link": "https://blog.adafruit.com/2026/12/16/an-open-source-linear-ccd-detector-system-for-spectroscopy/",
-      "date": "2026-12-16T19:08:16Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Cyberdeck Hides Inside Polly Pocket",
       "link": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
       "date": "2026-12-16T18:00:00Z",
@@ -111,30 +135,6 @@
       "title": "A Modern Alternative to RTL-SDR",
       "link": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
       "date": "2026-12-16T12:00:27Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Pull The Chain, Stop the Train? Not So Fast",
-      "link": "https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/",
-      "date": "2026-12-16T09:00:28Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Take a Sip Coaster Gently Reminds You to Hydrate",
-      "link": "https://hackaday.com/2026/12/15/take-a-sip-coaster-gently-reminds-you-to-hydrate/",
-      "date": "2026-12-16T06:00:42Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "RNGesus Takes The Wheel In A Surprising Number of Papers",
-      "link": "https://hackaday.com/2026/12/15/rngesus-takes-the-wheel-in-a-surprising-number-of-papers/",
-      "date": "2026-12-16T03:00:59Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
