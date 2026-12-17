@@ -1,8 +1,112 @@
 {
-  "updated": "2026-12-17T13:13:47Z",
+  "updated": "2026-12-17T22:09:44Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Forget Doom, you can run Mario Kart in Excel now",
+      "link": "https://blog.adafruit.com/2026/12/17/forget-doom-you-can-run-mario-kart-in-excel-now/",
+      "date": "2026-12-17T21:46:10Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "V OS turns an ESP32-S3 touch board into a tiny retro PC with windows, apps and a mouse",
+      "link": "https://blog.adafruit.com/2026/12/17/v-os-turns-an-esp32-s3-touch-board-into-a-tiny-retro-pc-with-windows-apps-and-a-mouse/",
+      "date": "2026-12-17T21:28:07Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Mini Flexi Christmas Tree #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/mini-flexi-christmas-tree-3dthursday-3dprinting/",
+      "date": "2026-12-17T21:00:39Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
+      "link": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
+      "date": "2026-12-17T21:00:32Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "John Park’s Workshop — LIVE TODAY 12/17/26",
+      "link": "https://blog.adafruit.com/2026/12/17/john-parks-workshop-live-today-12-17-26/",
+      "date": "2026-12-17T21:00:19Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open source hardware certifications for November 2026",
+      "link": "https://blog.adafruit.com/2026/12/17/open-source-hardware-certifications-for-november-2026/",
+      "date": "2026-12-17T20:53:23Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A $3 ESP32 acting as an AirTag-style tracker",
+      "link": "https://blog.adafruit.com/2026/12/17/a-3-esp32-acting-as-an-airtag-style-tracker/",
+      "date": "2026-12-17T20:06:10Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "LilyGo T3S3 V1 Meshtastic Case #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/lilygo-t3s3-v1-meshtastic-case-3dthursday-3dprinting-3dthursday-3dprinting/",
+      "date": "2026-12-17T19:00:10Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Useful USB Knob Built In Old Industrial Housing",
+      "link": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
+      "date": "2026-12-17T18:00:53Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Heltec V4 Meshtastic Case – MagSafe + LiPo Battery for Mobile iPhone Use #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/heltec-v4-meshtastic-case-magsafe-lipo-battery-for-mobile-iphone-use-3dthursday-3dprinting/",
+      "date": "2026-12-17T18:00:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "LILYGO T-Beam Case Meshtastic LoRa #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/lilygo-t-beam-case-meshtastic-lora-3dthursday-3dprinting-3dthursday-3dprinting/",
+      "date": "2026-12-17T17:00:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Heroes of Might and Magic II Ported to the ZX Evolution",
+      "link": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
+      "date": "2026-12-17T16:30:26Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Illuminated Fairy Wings with n00ds #Adafruit Products #AdafruitLearningSystem @Adafruit",
+      "link": "https://blog.adafruit.com/2026/12/17/illuminated-fairy-wings-with-n00ds-adafruit-products-adafruitlearningsystem-adafruit/",
+      "date": "2026-12-17T16:30:07Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Random Bits From Nuclear Decay Made Publicly Available",
       "link": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
@@ -12,83 +116,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Low Poly Tea Light Holder #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/low-poly-tea-light-holder-3dthursday-3dprinting/",
-      "date": "2026-12-17T12:00:20Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "iMac G4 Inspired Stand for XIAO ePaper #3Dprinting #3DThursday",
-      "link": "https://blog.adafruit.com/2026/12/17/imac-g4-inspired-stand-for-xiao-epaper-3dprinting-3dthursday/",
-      "date": "2026-12-17T11:00:51Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "ESP32 WLED Case #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/esp32-wled-case-3dthursday-3dprinting/",
-      "date": "2026-12-17T11:00:31Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Elf on the Shelf – Legs or Pants #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/elf-on-the-shelf-legs-or-pants-3dthursday-3dprinting/",
-      "date": "2026-12-17T10:00:41Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Articulated Christmas Candy Cane #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/articulated-christmas-candy-cane-3dthursday-3dprinting/",
-      "date": "2026-12-17T09:00:52Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "A Bluetooth Bridge For Google Stadia Controllers",
       "link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
       "date": "2026-12-17T09:00:19Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Meshtastic Case Lilygo Lora Slim Fit #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/meshtastic-case-lilygo-lora-slim-fit-3dthursday-3dprinting/",
-      "date": "2026-12-17T08:00:48Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting-2/",
-      "date": "2026-12-17T07:00:06Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "From the mail bag…",
-      "link": "https://blog.adafruit.com/2026/12/17/from-the-mail-bag-818/",
-      "date": "2026-12-17T06:30:25Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting/",
-      "date": "2026-12-17T06:00:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
@@ -108,36 +140,12 @@
       "tag": "electronics"
     },
     {
-      "title": "RGB Matrix Traffic Lights #piday #raspberrypi",
-      "link": "https://blog.adafruit.com/2026/12/16/rgb-matrix-traffic-lights-piday-raspberrypi/",
-      "date": "2026-12-17T00:24:16Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
-      "link": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device/",
+      "title": "On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines",
+      "link": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
       "date": "2026-12-17T00:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
-      "link": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
-      "date": "2026-12-16T21:00:02Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Cyberdeck Hides Inside Polly Pocket",
-      "link": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
-      "date": "2026-12-16T18:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
     },
     {
       "title": "PostgreSQL distinct_on, assert_true/false and more",
@@ -239,14 +247,6 @@
       "title": "Rails Versions 8.0.5.2 and 8.1.4.1 have been released!",
       "link": "https://rubyonrails.org/2026/11/4/Rails-8.0.5.2-and-8.1.4.1-have-been-released",
       "date": "2026-11-04T02:30:00Z",
-      "source": "Ruby on Rails",
-      "source_url": "https://rubyonrails.org/",
-      "tag": "rails"
-    },
-    {
-      "title": "No tricks, just treats",
-      "link": "https://rubyonrails.org/2026/10/30/this-week-in-rails",
-      "date": "2026-10-30T00:00:00Z",
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
       "tag": "rails"
