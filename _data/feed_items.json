@@ -1,8 +1,104 @@
 {
-  "updated": "2026-12-17T05:57:42Z",
+  "updated": "2026-12-17T13:13:47Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Random Bits From Nuclear Decay Made Publicly Available",
+      "link": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+      "date": "2026-12-17T12:00:50Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Low Poly Tea Light Holder #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/low-poly-tea-light-holder-3dthursday-3dprinting/",
+      "date": "2026-12-17T12:00:20Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "iMac G4 Inspired Stand for XIAO ePaper #3Dprinting #3DThursday",
+      "link": "https://blog.adafruit.com/2026/12/17/imac-g4-inspired-stand-for-xiao-epaper-3dprinting-3dthursday/",
+      "date": "2026-12-17T11:00:51Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "ESP32 WLED Case #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/esp32-wled-case-3dthursday-3dprinting/",
+      "date": "2026-12-17T11:00:31Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Elf on the Shelf – Legs or Pants #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/elf-on-the-shelf-legs-or-pants-3dthursday-3dprinting/",
+      "date": "2026-12-17T10:00:41Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Articulated Christmas Candy Cane #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/articulated-christmas-candy-cane-3dthursday-3dprinting/",
+      "date": "2026-12-17T09:00:52Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Bluetooth Bridge For Google Stadia Controllers",
+      "link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
+      "date": "2026-12-17T09:00:19Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Meshtastic Case Lilygo Lora Slim Fit #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/meshtastic-case-lilygo-lora-slim-fit-3dthursday-3dprinting/",
+      "date": "2026-12-17T08:00:48Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting-2/",
+      "date": "2026-12-17T07:00:06Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "From the mail bag…",
+      "link": "https://blog.adafruit.com/2026/12/17/from-the-mail-bag-818/",
+      "date": "2026-12-17T06:30:25Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Steampunk Inspired Lantern for Tea Lights #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/steampunk-inspired-lantern-for-tea-lights-3dthursday-3dprinting/",
+      "date": "2026-12-17T06:00:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "WiFi Detector Uses Vintage Analog Dial",
+      "link": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+      "date": "2026-12-17T06:00:22Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "The Best Paper For Toner Transfer",
       "link": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
@@ -28,46 +124,6 @@
       "tag": "electronics"
     },
     {
-      "title": "About Unsung: Pixel-perfect",
-      "link": "https://blog.adafruit.com/2026/12/16/about-unsung-pixel-perfect/",
-      "date": "2026-12-16T22:30:43Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "WindFleet: the global wind-assisted propulsion fleet",
-      "link": "https://blog.adafruit.com/2026/12/16/windfleet-the-global-wind-assisted-propulsion-fleet/",
-      "date": "2026-12-16T22:24:03Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "HDMI audio for the LT8912B DSI to DVI Converter: Arduino, CircuitPython and Raspberry Pi",
-      "link": "https://blog.adafruit.com/2026/12/16/hdmi-audio-for-the-lt8912b-dsi-to-dvi-converter-arduino-circuitpython-and-raspberry-pi/",
-      "date": "2026-12-16T22:22:22Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "An unofficial, open-source Swift SDK and macOS CLI for Fujifilm X-series cameras",
-      "link": "https://blog.adafruit.com/2026/12/16/an-unofficial-open-source-swift-sdk-and-macos-cli-for-fujifilm-x-series-cameras/",
-      "date": "2026-12-16T22:17:49Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Turning Lignin into Electronic Ink for Wearable Health Sensors",
-      "link": "https://blog.adafruit.com/2026/12/16/turning-lignin-into-electronic-ink-for-wearable-health-sensors/",
-      "date": "2026-12-16T21:00:20Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "FLOSS Weekly Episode 885: Doesn’t Have to be Terrible",
       "link": "https://hackaday.com/2026/12/16/floss-weekly-episode-885-doesnt-have-to-be-terrible/",
       "date": "2026-12-16T21:00:02Z",
@@ -76,65 +132,9 @@
       "tag": "electronics"
     },
     {
-      "title": "Open-source firmware for the FiiO Snowsky Disc music player",
-      "link": "https://blog.adafruit.com/2026/12/16/open-source-firmware-for-the-fiio-snowsky-disc-music-player/",
-      "date": "2026-12-16T20:03:02Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "TinyGo 0.45.0 released",
-      "link": "https://blog.adafruit.com/2026/12/16/tinygo-0-45-0-released/",
-      "date": "2026-12-16T19:57:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Cumulative transistors ever made vs. personal device chips",
-      "link": "https://blog.adafruit.com/2026/12/16/cumulative-transistors-ever-made-vs-personal-device-chips/",
-      "date": "2026-12-16T19:51:09Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Battery percentage of a 1-cell LiPo from voltage only",
-      "link": "https://blog.adafruit.com/2026/12/16/battery-percentage-of-a-1-cell-lipo-from-voltage-only/",
-      "date": "2026-12-16T19:45:40Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Cyberdeck Hides Inside Polly Pocket",
       "link": "https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/",
       "date": "2026-12-16T18:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Making a 3D Printed Rocket Engine that does Not Melt",
-      "link": "https://hackaday.com/2026/12/16/making-a-3d-printed-rocket-engine-that-does-not-melt/",
-      "date": "2026-12-16T16:30:34Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "USB-C Joins The Military",
-      "link": "https://hackaday.com/2026/12/16/usb-c-joins-the-military/",
-      "date": "2026-12-16T15:00:24Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Modern Alternative to RTL-SDR",
-      "link": "https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/",
-      "date": "2026-12-16T12:00:27Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
