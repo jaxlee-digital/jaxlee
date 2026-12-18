@@ -2,7 +2,7 @@
 title: "3D printing log"
 image: "/assets/images/craft/desk-2026-05-14.jpg"
 date: 2026-04-27
-last_updated: 2026-12-18 10:50:00 -0500
+last_updated: 2026-12-18 11:45:00 -0500
 ai_models: ["Claude Opus 5.5 (draft)", "gemma4:31b, local (voice pass)"]
 author: sheehan
 co_authors: [nova]
@@ -40,11 +40,6 @@ Running log of prints off the **Bambu Lab A1 mini**.
 This has been a great box. It has a knuckle hinge along the back and two bow-tie clips on the front that press into pockets across the seam. The clips print flat with slits in each wing, which lets them flex along the layers instead of snapping. I like these clips, just not for everything.
 
 <figure>
-  <img src="{{ '/assets/images/craft/hinged-box-clips.jpg' | relative_url }}"
-       alt="Cream 3D-printed box with two dark green bow-tie clips pressed into pockets across the lid seam.">
-</figure>
-
-<figure>
   <img src="{{ '/assets/images/craft/hinged-box-clip-closeup.jpg' | relative_url }}"
        alt="Close-up of two dark green bow-tie clips seated in raised pockets on the side of the cream box.">
 </figure>
@@ -63,6 +58,32 @@ Nova rebuilt the box from scratch to fill the A1 mini's bed: 160 x 120 mm, 60 mm
        alt="Nova's 3D render of the larger box: cream body and lid, the jaxlee digital logo in peach on the lid, two green bow-tie clips on the front.">
   <figcaption>Nova's render of the larger version, before the first print.</figcaption>
 </figure>
+
+Files, with the Python generator, are in [maker-projects/jaxlee-box](https://github.com/jaxlee-digital/maker-projects/tree/main/jaxlee-box):
+
+- [Body](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-body.stl): print upright.
+- [Lid](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-lid.stl): print top face down.
+- [Logo inlay](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-logo-inlay.stl): load with the lid as one object and give it the second color.
+- [Clips](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-clips.stl): 4 clips, 2 are spares.
+- Test pieces: [latch](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/test-latch.stl) and [hinge](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/test-hinge.stl).
+
+## 2026-12-12: FunHouse weather house enclosure
+
+The [weather and air quality house]({{ '/field-notes/2026/12/pyportal-weather-air-lights/' | relative_url }}) needed a case. Nova and I built one in plain Python using Adafruit's CAD model of the FunHouse. The screen is the front door. Roof LEDs shine through attic windows. The particle sensor sits in a side wing behind shuttered windows.
+
+The first test print showed that the back-wall screw bosses blocked the board, so they moved. The reprint is pending.
+
+Nova also made a clip version with no screws. The back wall hooks in on one side and clicks into place on the other, and the sensors press onto pegs. It hasn't been printed yet, so a 15-minute test piece comes first.
+
+<figure>
+  <img src="https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/test-print-top.jpg"
+       alt="First test print from above: FunHouse and both sensors fitted in the original white shell.">
+</figure>
+
+Files, with the generator and build notes, are in [maker-projects/aio-weather-lights](https://github.com/jaxlee-digital/maker-projects/tree/main/aio-weather-lights#enclosure):
+
+- Screw version: [shell](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shell.stl), [back](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-back.stl), [roof caps](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-roof-caps.stl), [shutters](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shutters.stl).
+- Clip version: [shell](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-shell-clip.stl), [back](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-back-clip.stl), [roof caps](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/funhouse-roof-caps-clip.stl), same shutters, and the [test piece](https://github.com/jaxlee-digital/maker-projects/raw/main/aio-weather-lights/enclosure/clip-test.stl).
 
 ## 2026-05-13: Sparkle Motion electronics holder
 
