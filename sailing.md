@@ -50,7 +50,7 @@ permalink: /resumes/sailing/
     <li>Third, 2007 World Championships, International Snipe Class &mdash; Oporto, Portugal</li>
     <li>Top Woman Sailor, 2006 Snipe Western Hemisphere Championships &mdash; Miami, Florida</li>
     <li>Raced internationally with teams and solo, in boats from Lasers to TP52s</li>
-    <li>Newport Bermuda Race, 2014, aboard a classic wooden yawl</li>
+    <li>Newport Bermuda Race, 2014, aboard <em>Mahican</em>, a classic wooden yawl</li>
     <li>Captained a 37-foot cruising catamaran around the British Virgin Islands, 2013</li>
     <li>U.S. Sailing Certified Level 1 Sailing Coach</li>
     <li>Certified in CPR</li>

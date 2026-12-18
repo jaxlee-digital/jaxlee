@@ -8,7 +8,7 @@ co_authors: [nova]
 tags: [hardware, circuitpython, adafruit, 3d-printing]
 ai_models: ["Claude Opus 5.5 (draft, code, enclosure design)"]
 excerpt: "A PyPortal weather screen, a FunHouse air-quality hub and an LED strip that glows with the weather, built in an afternoon from parts I already had. With a printable house to put it in."
-cover: https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/soldering.jpg
+cover: https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/desk-glow.jpg
 ---
 
 Adafruit has always tried to lower the barrier to becoming a maker. They've done countless things toward that: the Learn guides, CircuitPython, plug-in sensors, boards that show up as a USB drive. Adafruit IO and WipperSnapper are a huge no-code push on top of that: flash a board from the browser, pick sensors from a menu, and watch the data land on a dashboard without writing a line. WipperSnapper's boot file also helped me sort out which firmware each of my boards was actually running. And nearly all of it is open source, from CircuitPython and the libraries to WipperSnapper and the board designs, so when something doesn't fit, you can read the code, change it, and keep iterating on your own data. AI takes those efforts even further. It can get someone with little experience a long way, fast.
