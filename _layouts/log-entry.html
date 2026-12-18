@@ -34,6 +34,36 @@ layout: default
     {% endif %}
   {% endif %}
 
+  {% if page.route and page.route.size > 1 %}
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin=""/>
+    <figure class="log-entry__route">
+      <div id="log-route-map" class="log-map" role="img" aria-label="Map of the route: {% for p in page.route %}{{ p.label }}{% unless forloop.last %} to {% endunless %}{% endfor %}"></div>
+      {% if page.route_note %}<figcaption>{{ page.route_note }}</figcaption>{% endif %}
+    </figure>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script>
+      (function () {
+        var pts = {{ page.route | jsonify }};
+        var map = L.map('log-route-map', { scrollWheelZoom: false });
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+          maxZoom: 19
+        }).addTo(map);
+        var line = pts.map(function (p) { return [p.lat, p.lng]; });
+        L.polyline(line, { color: '#DB997C', weight: 3, opacity: 0.9, dashArray: '6 6' }).addTo(map);
+        pts.forEach(function (p) {
+          L.circleMarker([p.lat, p.lng], { radius: 6, weight: 2, color: '#DB997C', fillColor: '#DB997C', fillOpacity: 0.8 })
+            .bindPopup(p.label || '').addTo(map);
+        });
+        map.fitBounds(line, { padding: [30, 30] });
+      })();
+    </script>
+  {% endif %}
+
   {% if page.facts %}
     <dl class="log-entry__facts">
       {% for f in page.facts %}

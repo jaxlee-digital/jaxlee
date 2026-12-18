@@ -62,7 +62,8 @@ permalink: /log/
             cover: {{ e.cover | relative_url | jsonify }},
             recurring: {{ e.recurring | default: false | jsonify }},
             visit_count: {% if e.visits %}{{ e.visits | size }}{% else %}0{% endif %},
-            pins: {{ e.pins | default: empty | jsonify }}
+            pins: {{ e.pins | default: empty | jsonify }},
+            route: {{ e.route | default: empty | jsonify }}
           }{% unless forloop.last %},{% endunless %}
           {% endif %}
         {% endfor %}
@@ -90,6 +91,17 @@ permalink: /log/
         }
         primary.bindPopup(popup);
         bounds.push([e.lat, e.lng]);
+
+        // Optional route line (front matter: route: [{lat, lng, label}, ...]).
+        var routePts = (e.route || []).filter(function (p) {
+          return typeof p.lat === 'number' && typeof p.lng === 'number';
+        }).map(function (p) { return [p.lat, p.lng]; });
+        if (routePts.length > 1) {
+          L.polyline(routePts, { color: '#DB997C', weight: 3, opacity: 0.9, dashArray: '6 6' })
+            .bindPopup('<a href="' + e.url + '">' + e.title + '</a><br><small>Route</small>')
+            .addTo(map);
+          routePts.forEach(function (pt) { bounds.push(pt); });
+        }
 
         (e.pins || []).forEach(function (p) {
           if (typeof p.lat !== 'number' || typeof p.lng !== 'number') return;
