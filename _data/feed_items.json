@@ -1,8 +1,80 @@
 {
-  "updated": "2026-12-17T22:09:44Z",
+  "updated": "2026-12-18T05:28:57Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "An Automated Wildfire Defense System",
+      "link": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
+      "date": "2026-12-18T03:00:40Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Mimic Christmas Ornament #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/mimic-christmas-ornament-3dthursday-3dprinting/",
+      "date": "2026-12-18T01:00:09Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Designer Christmas Tea Light Ornament #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/designer-christmas-tea-light-ornament-3dthursday-3dprinting/",
+      "date": "2026-12-18T00:07:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Versatile Keyboard Firmware Written In Rust",
+      "link": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
+      "date": "2026-12-18T00:00:32Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Lilygo T-Beam Meshtastic Case #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/lilygo-t-beam-meshtastic-case-3dthursday-3dprinting/",
+      "date": "2026-12-17T23:00:52Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Bringing a Commodore C64 back to life",
+      "link": "https://blog.adafruit.com/2026/12/17/bringing-a-commodore-c64-back-to-life/",
+      "date": "2026-12-17T22:26:06Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Lamp and stool disguise pill dispenser and body monitor for people on daily medication",
+      "link": "https://blog.adafruit.com/2026/12/17/lamp-and-stool-disguise-pill-dispenser-and-body-monitor-for-people-on-daily-medication/",
+      "date": "2026-12-17T22:22:02Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
+      "link": "https://blog.adafruit.com/2026/12/17/banksys-latest-mural-sends-giant-yellow-smiley-balloon-floating-above-a-city-in-ruins/",
+      "date": "2026-12-17T22:14:47Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Slinky-Christmas Tree #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/17/slinky-christmas-tree-3dthursday-3dprinting/",
+      "date": "2026-12-17T22:00:06Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Forget Doom, you can run Mario Kart in Excel now",
       "link": "https://blog.adafruit.com/2026/12/17/forget-doom-you-can-run-mario-kart-in-excel-now/",
@@ -36,38 +108,6 @@
       "tag": "electronics"
     },
     {
-      "title": "John Park’s Workshop — LIVE TODAY 12/17/26",
-      "link": "https://blog.adafruit.com/2026/12/17/john-parks-workshop-live-today-12-17-26/",
-      "date": "2026-12-17T21:00:19Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open source hardware certifications for November 2026",
-      "link": "https://blog.adafruit.com/2026/12/17/open-source-hardware-certifications-for-november-2026/",
-      "date": "2026-12-17T20:53:23Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A $3 ESP32 acting as an AirTag-style tracker",
-      "link": "https://blog.adafruit.com/2026/12/17/a-3-esp32-acting-as-an-airtag-style-tracker/",
-      "date": "2026-12-17T20:06:10Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "LilyGo T3S3 V1 Meshtastic Case #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/lilygo-t3s3-v1-meshtastic-case-3dthursday-3dprinting-3dthursday-3dprinting/",
-      "date": "2026-12-17T19:00:10Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Useful USB Knob Built In Old Industrial Housing",
       "link": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
       "date": "2026-12-17T18:00:53Z",
@@ -76,35 +116,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Heltec V4 Meshtastic Case – MagSafe + LiPo Battery for Mobile iPhone Use #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/heltec-v4-meshtastic-case-magsafe-lipo-battery-for-mobile-iphone-use-3dthursday-3dprinting/",
-      "date": "2026-12-17T18:00:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "LILYGO T-Beam Case Meshtastic LoRa #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/lilygo-t-beam-case-meshtastic-lora-3dthursday-3dprinting-3dthursday-3dprinting/",
-      "date": "2026-12-17T17:00:40Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Heroes of Might and Magic II Ported to the ZX Evolution",
       "link": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
       "date": "2026-12-17T16:30:26Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Illuminated Fairy Wings with n00ds #Adafruit Products #AdafruitLearningSystem @Adafruit",
-      "link": "https://blog.adafruit.com/2026/12/17/illuminated-fairy-wings-with-n00ds-adafruit-products-adafruitlearningsystem-adafruit/",
-      "date": "2026-12-17T16:30:07Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
@@ -119,22 +135,6 @@
       "title": "A Bluetooth Bridge For Google Stadia Controllers",
       "link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
       "date": "2026-12-17T09:00:19Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "WiFi Detector Uses Vintage Analog Dial",
-      "link": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
-      "date": "2026-12-17T06:00:22Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Best Paper For Toner Transfer",
-      "link": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer/",
-      "date": "2026-12-17T03:00:57Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
