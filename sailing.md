@@ -56,6 +56,12 @@ permalink: /resumes/sailing/
     <li>Certified in CPR</li>
   </ul>
 
+  <figure class="prose__cover">
+    <img src="{{ '/assets/images/sailing/bvi-2013.jpg' | relative_url }}" alt="Sheehan at the helm of a cruising catamaran in the British Virgin Islands, wearing sunglasses and a green top, with green shoreline behind.">
+    <figcaption>At the helm in the British Virgin Islands, 2013.</figcaption>
+  </figure>
+
+
   <h2>Skills</h2>
   <ul class="resume">
     <li>Tuning, trimming and reading sail shape, taught from a young age</li>
