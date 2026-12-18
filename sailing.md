@@ -50,7 +50,7 @@ permalink: /resumes/sailing/
     <li>Third, 2007 World Championships, International Snipe Class &mdash; Oporto, Portugal</li>
     <li>Top Woman Sailor, 2006 Snipe Western Hemisphere Championships &mdash; Miami, Florida</li>
     <li>Raced internationally with teams and solo, in boats from Lasers to TP52s</li>
-    <li>Newport Bermuda Race, 2014, aboard <em>Mahican</em>, a classic wooden yawl</li>
+    <li>Newport Bermuda Race, 2014, aboard <em>Westray</em>, a classic wooden yawl</li>
     <li>Captained a 37-foot cruising catamaran around the British Virgin Islands, 2013</li>
     <li>U.S. Sailing Certified Level 1 Sailing Coach</li>
     <li>Certified in CPR</li>
@@ -60,6 +60,64 @@ permalink: /resumes/sailing/
     <img src="{{ '/assets/images/sailing/bvi-2013.jpg' | relative_url }}" alt="Sheehan at the helm of a cruising catamaran in the British Virgin Islands, wearing sunglasses and a green top, with green shoreline behind.">
     <figcaption>At the helm in the British Virgin Islands, 2013.</figcaption>
   </figure>
+
+  <h2>Newport Bermuda Race, 2014</h2>
+  <p class="section-label">Newport, Rhode Island to Bermuda, aboard <em>Westray</em></p>
+  <div class="photo-grid">
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/01-newport-aerial.jpg' | relative_url }}" alt="Aerial view of Newport, Rhode Island, and the coastline from a plane window" loading="lazy">
+      <figcaption>Flying into Newport, Rhode Island, May 2014</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/02-yawl-at-dock.jpg' | relative_url }}" alt="A classic wooden yawl tied up at a dock, masts against a blue sky" loading="lazy">
+      <figcaption>The yawl at the dock in Newport</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/03-the-crew.jpg' | relative_url }}" alt="Four crew members standing on the dock beside the yawl" loading="lazy">
+      <figcaption>The crew, Newport</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/04-race-start.jpg' | relative_url }}" alt="Crew on deck under sail at the start of the race" loading="lazy">
+      <figcaption>Race day, Newport, June 20</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/05-compass.jpg' | relative_url }}" alt="Close-up of the boat's brass and glass compass" loading="lazy">
+      <figcaption>The compass, at sea</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/06-on-watch.jpg' | relative_url }}" alt="Crew in orange foul-weather gear sitting on deck at sea" loading="lazy">
+      <figcaption>On watch, at sea</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/07-plaque.jpg' | relative_url }}" alt="Brass plaque mounted on varnished wood aboard the yawl" loading="lazy">
+      <figcaption>A brass plaque on board</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/08-dawn-at-sea.jpg' | relative_url }}" alt="Sun low over the ocean beneath the mainsail" loading="lazy">
+      <figcaption>Dawn at sea, June 26</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/09-under-sail.jpg' | relative_url }}" alt="View along the deck and sails on open blue water" loading="lazy">
+      <figcaption>Under sail, June 26</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/10-arrival.jpg' | relative_url }}" alt="The crew gathered on the dock after arriving in Bermuda" loading="lazy">
+      <figcaption>Arrival in Bermuda, June 26</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/11-safe-at-harbor.jpg' | relative_url }}" alt="Boats moored in a Bermuda harbor, palm fronds in the foreground" loading="lazy">
+      <figcaption>Safe at harbor, Bermuda</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/12-with-jonesy.jpg' | relative_url }}" alt="Sheehan and a crewmate smiling in sunglasses by the water" loading="lazy">
+      <figcaption>With Jonesy, Bermuda</figcaption>
+    </figure>
+    <figure>
+      <img src="{{ '/assets/images/sailing/bermuda-2014/13-bermuda-cannon.jpg' | relative_url }}" alt="An old iron cannon on a stone wall overlooking the sea" loading="lazy">
+      <figcaption>An old cannon, Bermuda</figcaption>
+    </figure>
+  </div>
+
 
 
   <h2>Skills</h2>
