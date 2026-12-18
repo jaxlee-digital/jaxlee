@@ -51,7 +51,7 @@ This has been a great box. It has a knuckle hinge along the back and two bow-tie
 
 ### Next: a bigger version
 
-Nova rebuilt the box from scratch to fill the A1 mini's bed: 160 x 120 mm, 60 mm tall plus a 25 mm lid. The jaxlee digital logo is set 0.6 mm into the lid as a two-color inlay. The hinge pin is a length of 1.75 mm filament. I haven't printed it yet. First, I'll run two 10-minute test pieces to check the clip fit and the hinge.
+Nova rebuilt the box from scratch to fill the A1 mini's bed: 160 x 120 mm, 60 mm tall plus a 25 mm lid. The jaxlee digital logo sits flush in the lid top in a second color. The hinge pin is a length of 1.75 mm filament. I haven't printed it yet. First, I'll run two 10-minute test pieces to check the clip fit and the hinge.
 
 <figure>
   <img src="{{ '/assets/images/craft/jaxlee-box-render.jpg' | relative_url }}"
@@ -62,8 +62,8 @@ Nova rebuilt the box from scratch to fill the A1 mini's bed: 160 x 120 mm, 60 mm
 Files, with the Python generator, are in [maker-projects/jaxlee-box](https://github.com/jaxlee-digital/maker-projects/tree/main/jaxlee-box):
 
 - [Body](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-body.stl): print upright.
-- [Lid](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-lid.stl): print top face down.
-- [Logo inlay](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-logo-inlay.stl): load with the lid as one object and give it the second color.
+- [Lid, two colors](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-lid-2color.3mf): print top face down. The lid and logo come in as two parts of one object; give the logo part the second color.
+- [Lid, one color](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-lid.stl): same lid, flat top, no logo.
 - [Clips](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/jaxlee-box-clips.stl): 4 clips, 2 are spares.
 - Test pieces: [latch](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/test-latch.stl) and [hinge](https://github.com/jaxlee-digital/maker-projects/raw/main/jaxlee-box/test-hinge.stl).
 
