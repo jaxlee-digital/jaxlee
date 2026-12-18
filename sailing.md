@@ -25,7 +25,7 @@ permalink: /resumes/sailing/
     </li>
     <li>
       <strong>Eckerd College</strong>, Class of 2011 &mdash; St. Petersburg, Florida<br>
-      Major: Computer Science &middot; Varsity Sailing Team
+      Major: Computer Science &middot; Varsity Sailing Team, 2007&ndash;2009
     </li>
   </ul>
 
@@ -37,7 +37,7 @@ permalink: /resumes/sailing/
     </li>
     <li>
       <strong>Colie Sails</strong> &mdash; Point Pleasant, New Jersey<br>
-      Floor worker: cutting covers, splicing lines, rigging boats, and other hand work &middot; Summer 2008
+      Floor worker: cutting covers, splicing lines, rigging, sewing, and other hand work &middot; Summer 2008
     </li>
     <li>
       <strong>San Diego Yacht Club</strong> &mdash; San Diego, California<br>
@@ -49,7 +49,9 @@ permalink: /resumes/sailing/
   <ul class="resume">
     <li>Third, 2007 World Championships, International Snipe Class &mdash; Oporto, Portugal</li>
     <li>Top Woman Sailor, 2006 Snipe Western Hemisphere Championships &mdash; Miami, Florida</li>
-    <li>Travelled internationally with teams and solo, competing in championship sailing events</li>
+    <li>Raced internationally with teams and solo, in boats from Lasers to TP52s</li>
+    <li>Newport Bermuda Race, 2014, aboard a classic wooden yawl</li>
+    <li>Captained a 37-foot cruising catamaran around the British Virgin Islands, 2013</li>
     <li>U.S. Sailing Certified Level 1 Sailing Coach</li>
     <li>Certified in CPR</li>
   </ul>
