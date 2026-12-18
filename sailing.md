@@ -54,6 +54,30 @@ permalink: /resumes/sailing/
     <li>Certified in CPR</li>
   </ul>
 
+  <h2>Skills</h2>
+  <ul class="resume">
+    <li>Tuning, trimming and reading sail shape, taught from a young age</li>
+    <li>Rigging, tuning and repairing high-performance racing sailboats</li>
+    <li>Epoxy, fiberglass and gelcoat work; line splicing; hand sewing; cutting and applying sail numbers</li>
+    <li>Building small models (Cornell Summer College architecture program)</li>
+  </ul>
+
+  <h2>Interests</h2>
+  <p>Sailing, sail-making, skateboarding, fire spinning, glass making, pottery, and woodworking.</p>
+
+  <h2>Making my mark</h2>
+  <p class="section-label">College essay, 2006: the 2003 Snipe Worlds in Landskrona, Sweden</p>
+  <div class="essay">
+    <p>After a year of hard training, I was finally on my way to Landskrona, Sweden, for the 2003 World Championships in the International Snipe Class, a high performance sailing dinghy. However, there was one problem; my sister was the one who had qualified. Still, I was determined to make my mark, but how? One day, on the way from my cabin to the showers, the revelation hit me. Well, actually, it was a water balloon. The revelation came afterwards.</p>
+    <p>Two of the U.S. team sailors from California and Hawaii had pelted me, giving me an idea. To carry out my plan I would need backup. Kelly, another older sister, became my first co-conspirator, my second in command. The last day of the regatta was approaching fast, so we would have to work quickly.</p>
+    <p>On the last day, after all the competitors had gone out to the racecourse, Kelly and I raced into action. We went over to the boys&rsquo; cabin and pulled on the front door. Locked. Then we snuck to the back sliding door. Locked. We walked around to the front of the cabin, discouraged and about to give up, when I looked back and noticed that the high-off-the-ground, little bathroom window was cracked slightly. I&rsquo;m a little bigger than Kelly, but a better climber. She helped me up and managed to push me through the window. After unlocking the door for her, we searched the cabin for what we knew would be there. A few minutes later we found them, two huge packs of water balloons.</p>
+    <p>Now, for the second half of the plan we would need some recruits. That is where our new Swedish friends would come in, Thomas and Sarah. From their house, we got three big buckets. Back at the harbor front, we filled the water balloons and lugged the buckets full of water balloons toward the end of the jetty, a long, long, physical distance away.</p>
+    <p>The jetty was a big hangout for all the Swedish people, so they could tan. This day, it was filled with teenagers out of school for the summer. As we proceeded down the jetty, we got a lot of curious stares.</p>
+    <p>Finally, after what seemed like forever, we managed to make it to the end of the jetty, the perfect spot for us to pull off the plan. For the 64 boats to get into the harbor, they would have to file in the small opening at the end of the jetty. At the end, it had a wide platform, with a small light tower in the middle that resembled a crow&rsquo;s nest. We settled down and waited. For an hour or so, we would switch out the watch from the crow&rsquo;s nest. Then, the last race of the regatta was over, and the boats started to come in.</p>
+    <p>As they came closer, we hid so as not to be seen. Looking out, I noticed that the first boat was a U.S. representative. This was perfect, considering we had decided only to target the United States&rsquo; team. As the boat rounded the end of the jetty, the battle began. Out of seemingly nowhere, we hit the sailors on the boat. By the look on their faces, we had achieved the element of surprise. As the first balloon hit the boat, many of the Swedish teenagers on the jetty joined in. Soon our army had grown, and the battle had expanded to all the competitors. Kids were jumping in the water picking up the balloons that had not popped and throwing them again. So were the competitors, returning the fire. It was all out war.</p>
+    <p>Everyone was having a great time, but during the bombardment, the police were called; it was reported that some of the local kids were throwing rocks at the competitors. The police arrived. The locals ran. I thought we were in for a big problem, but the regatta chairman cleared up the story, telling them that it was a perfect ending to the regatta. I had made my mark.</p>
+  </div>
+
   <figure class="prose__cover">
     <img src="{{ '/assets/images/sailing/eckerd-2007-2011.jpg' | relative_url }}" alt="Eckerd College sailing team, 2007–2011">
     <figcaption>Eckerd College sailing team, 2007–2011.</figcaption>
