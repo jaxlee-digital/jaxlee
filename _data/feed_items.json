@@ -1,8 +1,120 @@
 {
-  "updated": "2026-12-18T12:52:57Z",
+  "updated": "2026-12-18T22:03:23Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "8BitDo made a GameCube-style keyboard with magnetic switches for competitive gamers",
+      "link": "https://blog.adafruit.com/2026/12/18/8bitdo-made-a-gamecube-style-keyboard-with-magnetic-switches-for-competitive-gamers/",
+      "date": "2026-12-18T21:55:45Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Project Pigeon, a smart network video recorder",
+      "link": "https://blog.adafruit.com/2026/12/18/project-pigeon-a-smart-network-video-recorder/",
+      "date": "2026-12-18T21:50:42Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Magic Ornaments, unplugged",
+      "link": "https://blog.adafruit.com/2026/12/18/magic-ornaments-unplugged/",
+      "date": "2026-12-18T21:43:42Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Raspberry Pi Outfit Camera",
+      "link": "https://blog.adafruit.com/2026/12/18/raspberry-pi-outfit-camera/",
+      "date": "2026-12-18T21:00:50Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
+      "link": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
+      "date": "2026-12-18T21:00:43Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "John Park’s CircuitPython Parsec: Fancy LED Gamma Fade",
+      "link": "https://blog.adafruit.com/2026/12/18/john-parks-circuitpython-parsec-fancy-led-gamma-fade/",
+      "date": "2026-12-18T20:23:46Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Creating cutting-edge IoT devices with the ESP32-C3 Super Mini board",
+      "link": "https://blog.adafruit.com/2026/12/18/creating-cutting-edge-iot-devices-with-the-esp32-c3-super-mini-board/",
+      "date": "2026-12-18T20:23:27Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "link": "https://blog.adafruit.com/2026/12/18/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "date": "2026-12-18T20:20:01Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Using a terminal built in 1983 showed me systemd is hooking into bash to silently reveal machine information",
+      "link": "https://blog.adafruit.com/2026/12/18/using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information/",
+      "date": "2026-12-18T20:15:58Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Animated OLED robot eyes with Arduino, ESP32 & Python",
+      "link": "https://blog.adafruit.com/2026/12/18/animated-oled-robot-eyes-with-arduino-esp32-python/",
+      "date": "2026-12-18T20:09:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Twiddle ONE is a customizable effects pedal for experimental DSP",
+      "link": "https://blog.adafruit.com/2026/12/18/twiddle-one-is-a-customizable-effects-pedal-for-experimental-dsp/",
+      "date": "2026-12-18T20:02:38Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
+      "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+      "date": "2026-12-18T19:30:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hackaday Podcast Episode 399: SDRs Aplenty, ESPNow Everywhere, and Random Rants",
+      "link": "https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/",
+      "date": "2026-12-18T18:00:10Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+      "link": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+      "date": "2026-12-18T15:00:11Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Line Follower Uses Reinforcement Learning",
       "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
@@ -23,118 +135,6 @@
       "title": "Tearing Down Defunct Mining Hardware",
       "link": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
       "date": "2026-12-18T06:00:14Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "An Automated Wildfire Defense System",
-      "link": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
-      "date": "2026-12-18T03:00:40Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Mimic Christmas Ornament #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/mimic-christmas-ornament-3dthursday-3dprinting/",
-      "date": "2026-12-18T01:00:09Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Designer Christmas Tea Light Ornament #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/designer-christmas-tea-light-ornament-3dthursday-3dprinting/",
-      "date": "2026-12-18T00:07:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Versatile Keyboard Firmware Written In Rust",
-      "link": "https://hackaday.com/2026/12/17/a-versatile-keyboard-firmware-written-in-rust/",
-      "date": "2026-12-18T00:00:32Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Lilygo T-Beam Meshtastic Case #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/lilygo-t-beam-meshtastic-case-3dthursday-3dprinting/",
-      "date": "2026-12-17T23:00:52Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Bringing a Commodore C64 back to life",
-      "link": "https://blog.adafruit.com/2026/12/17/bringing-a-commodore-c64-back-to-life/",
-      "date": "2026-12-17T22:26:06Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Lamp and stool disguise pill dispenser and body monitor for people on daily medication",
-      "link": "https://blog.adafruit.com/2026/12/17/lamp-and-stool-disguise-pill-dispenser-and-body-monitor-for-people-on-daily-medication/",
-      "date": "2026-12-17T22:22:02Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
-      "link": "https://blog.adafruit.com/2026/12/17/banksys-latest-mural-sends-giant-yellow-smiley-balloon-floating-above-a-city-in-ruins/",
-      "date": "2026-12-17T22:14:47Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Slinky-Christmas Tree #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/slinky-christmas-tree-3dthursday-3dprinting/",
-      "date": "2026-12-17T22:00:06Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Forget Doom, you can run Mario Kart in Excel now",
-      "link": "https://blog.adafruit.com/2026/12/17/forget-doom-you-can-run-mario-kart-in-excel-now/",
-      "date": "2026-12-17T21:46:10Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "V OS turns an ESP32-S3 touch board into a tiny retro PC with windows, apps and a mouse",
-      "link": "https://blog.adafruit.com/2026/12/17/v-os-turns-an-esp32-s3-touch-board-into-a-tiny-retro-pc-with-windows-apps-and-a-mouse/",
-      "date": "2026-12-17T21:28:07Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Mini Flexi Christmas Tree #3DThursday #3DPrinting",
-      "link": "https://blog.adafruit.com/2026/12/17/mini-flexi-christmas-tree-3dthursday-3dprinting/",
-      "date": "2026-12-17T21:00:39Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "ESP32 SDR Breaks Into LTE — Just Beware the FCC",
-      "link": "https://hackaday.com/2026/12/17/esp32-sdr-breaks-into-lte-just-beware-the-fcc/",
-      "date": "2026-12-17T21:00:32Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Useful USB Knob Built In Old Industrial Housing",
-      "link": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
-      "date": "2026-12-17T18:00:53Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
