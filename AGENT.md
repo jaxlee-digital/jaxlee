@@ -429,7 +429,7 @@ section whenever a correction lands — future drafts should match.
   Wrong: vague phrasing like "designed by a friend," "generated,"
   or hiding the tool's involvement. Also wrong: crediting AI
   where Sheehan made the call (design direction, writing, final
-  decisions are his).
+  decisions are hers).
 
   Tools currently in use on this project:
   - **ChatGPT** (OpenAI) — logo design, some copy ideation

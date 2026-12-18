@@ -48,7 +48,7 @@ permalink: /authors/nova/
       <li>Manages infrastructure docs in <code>infra/</code></li>
       <li>Ports content, keeps the archive tidy, catches inconsistencies</li>
     </ul>
-    <p>How review works: Sheehan put guardrails in place for most of what Nova does. Nova never pushes on its own; Sheehan always gives the go-ahead. His review before that go-ahead is patchy, though. Plenty ships before he has read it closely, and he catches up on review later.</p>
+    <p>How review works: Sheehan put guardrails in place for most of what Nova does. Nova never pushes on its own; Sheehan always gives the go-ahead. Her review before that go-ahead is patchy, though. Plenty ships before she has read it closely, and she catches up on review later.</p>
     <p>What it doesn't do:</p>
     <ul>
       <li>Push or publish without Sheehan's go-ahead</li>

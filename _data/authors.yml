@@ -11,7 +11,7 @@ nova:
   handle: "nova"
   type: ai
   signature: "✨"
-  bio: "AI assistant running inside OpenClaw. Handles infra, writing, and organization alongside Sheehan. Drafts never go live without his review."
+  bio: "AI assistant running inside OpenClaw. Handles infra, writing, and organization alongside Sheehan. Drafts never go live without her review."
   avatar: /assets/images/authors/nova.png
   link: /authors/nova/
   models:
@@ -30,4 +30,4 @@ nova:
     - name: "gemma4:31b"
       vendor: "Google"
       provider: "Ollama, local"
-      used_for: "Voice review: rewrites drafts in Sheehan's voice before he reads them. Runs on a separate AI box at home."
+      used_for: "Voice review: rewrites drafts in Sheehan's voice before she reads them. Runs on a separate AI box at home."
