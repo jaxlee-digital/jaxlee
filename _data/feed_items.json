@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-18T05:28:57Z",
+  "updated": "2026-12-18T12:52:57Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Line Follower Uses Reinforcement Learning",
+      "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
+      "date": "2026-12-18T12:00:28Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Fresh Baked Apple Pi Brings Back Hackintosh",
+      "link": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/",
+      "date": "2026-12-18T09:00:01Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Tearing Down Defunct Mining Hardware",
+      "link": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
+      "date": "2026-12-18T06:00:14Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "An Automated Wildfire Defense System",
       "link": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
@@ -111,30 +135,6 @@
       "title": "Useful USB Knob Built In Old Industrial Housing",
       "link": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
       "date": "2026-12-17T18:00:53Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Heroes of Might and Magic II Ported to the ZX Evolution",
-      "link": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
-      "date": "2026-12-17T16:30:26Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Random Bits From Nuclear Decay Made Publicly Available",
-      "link": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
-      "date": "2026-12-17T12:00:50Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Bluetooth Bridge For Google Stadia Controllers",
-      "link": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers/",
-      "date": "2026-12-17T09:00:19Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
