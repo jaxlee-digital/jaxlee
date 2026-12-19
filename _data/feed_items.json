@@ -1,8 +1,53 @@
 {
-  "updated": "2026-12-18T22:03:23Z",
-  "count": 57,
-  "errors": [],
+  "updated": "2026-12-19T05:19:44Z",
+  "count": 47,
+  "errors": [
+    {
+      "name": "Aaron Patterson",
+      "error": "URLError"
+    }
+  ],
   "items": [
+    {
+      "title": "Using Crystallography to See How Light-Sensitive Proteins Work",
+      "link": "https://hackaday.com/2026/12/18/using-crystallography-to-see-how-light-sensitive-proteins-work/",
+      "date": "2026-12-19T03:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Controlling a Toy Jeep With a Real Car Can Be Educational, If You Let It",
+      "link": "https://hackaday.com/2026/12/18/controlling-a-toy-jeep-with-a-real-car-can-be-educational-if-you-let-it/",
+      "date": "2026-12-19T00:00:54Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open-source FPGA board uses Lattice iCE40UP5K",
+      "link": "https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/",
+      "date": "2026-12-18T22:30:06Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NASA leaders, Gene Kranz to discuss Moon Base mission control",
+      "link": "https://blog.adafruit.com/2026/12/18/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "date": "2026-12-18T22:24:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/18/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-18-2/",
+      "date": "2026-12-18T22:13:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "8BitDo made a GameCube-style keyboard with magnetic switches for competitive gamers",
       "link": "https://blog.adafruit.com/2026/12/18/8bitdo-made-a-gamecube-style-keyboard-with-magnetic-switches-for-competitive-gamers/",
@@ -68,30 +113,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Using a terminal built in 1983 showed me systemd is hooking into bash to silently reveal machine information",
-      "link": "https://blog.adafruit.com/2026/12/18/using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information/",
-      "date": "2026-12-18T20:15:58Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Animated OLED robot eyes with Arduino, ESP32 & Python",
-      "link": "https://blog.adafruit.com/2026/12/18/animated-oled-robot-eyes-with-arduino-esp32-python/",
-      "date": "2026-12-18T20:09:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Twiddle ONE is a customizable effects pedal for experimental DSP",
-      "link": "https://blog.adafruit.com/2026/12/18/twiddle-one-is-a-customizable-effects-pedal-for-experimental-dsp/",
-      "date": "2026-12-18T20:02:38Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
       "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
       "date": "2026-12-18T19:30:00Z",
@@ -119,22 +140,6 @@
       "title": "Line Follower Uses Reinforcement Learning",
       "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
       "date": "2026-12-18T12:00:28Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Fresh Baked Apple Pi Brings Back Hackintosh",
-      "link": "https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/",
-      "date": "2026-12-18T09:00:01Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Tearing Down Defunct Mining Hardware",
-      "link": "https://hackaday.com/2026/12/17/tearing-down-defunct-mining-hardware/",
-      "date": "2026-12-18T06:00:14Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -284,14 +289,6 @@
       "tag": "rails"
     },
     {
-      "title": "Static Analysis for the Uninitialized",
-      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
-      "date": "2026-10-19T03:20:26Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
       "title": "Redundancy is the engine of progress",
       "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
       "date": "2026-10-07T08:01:15Z",
@@ -330,14 +327,6 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
-    },
-    {
-      "title": "What a time to be alive",
-      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
-      "date": "2026-09-12T00:02:11Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
     },
     {
       "title": "US SailGP Victorious in Valencia For Second Season Win",
@@ -393,70 +382,6 @@
       "date": "2026-07-16T19:15:59Z",
       "source": "DHH",
       "source_url": "https://world.hey.com/dhh",
-      "tag": "rails"
-    },
-    {
-      "title": "Detecting Full Table Scans With SQLite",
-      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
-      "date": "2026-07-15T15:26:22Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Rails Security, AI, and IBB",
-      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
-      "date": "2026-05-06T17:31:54Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Bainbridge Island Mochi Tsuki",
-      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
-      "date": "2026-01-19T23:18:23Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Pixoo64 Ruby Client",
-      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
-      "date": "2026-01-02T03:17:26Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Cat Pics",
-      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
-      "date": "2025-12-31T02:00:58Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Can Bundler Be as Fast as uv?",
-      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
-      "date": "2025-12-29T20:26:00Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Happy Holidays",
-      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
-      "date": "2025-12-23T00:01:02Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
-      "tag": "rails"
-    },
-    {
-      "title": "Seattle Waterfront",
-      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
-      "date": "2025-12-17T00:49:54Z",
-      "source": "Aaron Patterson",
-      "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
     }
   ]
