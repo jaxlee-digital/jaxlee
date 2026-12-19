@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19T12:18:29Z",
+  "updated": "2026-12-19T21:24:37Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate",
+      "link": "https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/",
+      "date": "2026-12-19T21:00:01Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Your First Animatronics",
+      "link": "https://hackaday.com/2026/12/19/your-first-animatronics/",
+      "date": "2026-12-19T18:00:05Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Adafruit New Products this Week",
+      "link": "https://blog.adafruit.com/2026/12/19/adafruit-new-products-this-week-6/",
+      "date": "2026-12-19T16:00:59Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making an Electron Source for your DIY Electron Microscope",
+      "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
+      "date": "2026-12-19T15:00:41Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Altair 8800 kits went on sale December 19, 1974",
+      "link": "https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/",
+      "date": "2026-12-19T14:30:42Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
+      "link": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
+      "date": "2026-12-19T12:00:06Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-2/",
@@ -89,54 +137,6 @@
       "date": "2026-12-18T21:43:42Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Raspberry Pi Outfit Camera",
-      "link": "https://blog.adafruit.com/2026/12/18/raspberry-pi-outfit-camera/",
-      "date": "2026-12-18T21:00:50Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Which Is Faster, Z80 Or 6502? Answering The Ultimate 1980s Playground Question",
-      "link": "https://hackaday.com/2026/12/18/which-is-faster-z80-or-6502-answering-the-ultimate-1980s-playground-question/",
-      "date": "2026-12-18T21:00:43Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "John Park’s CircuitPython Parsec: Fancy LED Gamma Fade",
-      "link": "https://blog.adafruit.com/2026/12/18/john-parks-circuitpython-parsec-fancy-led-gamma-fade/",
-      "date": "2026-12-18T20:23:46Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Creating cutting-edge IoT devices with the ESP32-C3 Super Mini board",
-      "link": "https://blog.adafruit.com/2026/12/18/creating-cutting-edge-iot-devices-with-the-esp32-c3-super-mini-board/",
-      "date": "2026-12-18T20:23:27Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Flippin’ Awesome 50×9 Display Only Needs 9 Solenoids and a Motor",
-      "link": "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
-      "date": "2026-12-18T19:30:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Hackaday Podcast Episode 399: SDRs Aplenty, ESPNow Everywhere, and Random Rants",
-      "link": "https://hackaday.com/2026/12/18/hackaday-podcast-episode-399-sdrs-aplenty-espnow-everywhere-and-random-rants/",
-      "date": "2026-12-18T18:00:10Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
