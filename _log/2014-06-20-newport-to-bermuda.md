@@ -3,7 +3,6 @@ title: "Newport to Bermuda"
 image: "/assets/images/sailing/bermuda-2014/09-under-sail.jpg"
 location: "Newport, Rhode Island to Bermuda"
 date: 2014-06-20
-last_updated: 2026-12-18
 cover: /assets/images/sailing/bermuda-2014/09-under-sail.jpg
 lat: 32.3870
 lng: -64.6460

@@ -3,7 +3,6 @@ title: "Alaska to Boulder"
 image: "/assets/images/log/alaska-to-boulder/16-mount-robson.jpg"
 location: "Alaska to Boulder, Colorado"
 date: 2015-08-23
-last_updated: 2026-12-18
 cover: /assets/images/log/alaska-to-boulder/16-mount-robson.jpg
 lat: 40.0150
 lng: -105.2705
