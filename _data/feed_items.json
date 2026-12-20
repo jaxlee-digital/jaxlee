@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-20T05:09:02Z",
+  "updated": "2026-12-20T12:26:10Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "A DVD Player for the Sega Genesis",
+      "link": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+      "date": "2026-12-20T12:00:53Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Nothing Jingles Like Bells You Make Yourself",
+      "link": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
+      "date": "2026-12-20T09:00:26Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Reviving the N-Gage Online Experience",
+      "link": "https://hackaday.com/2026/12/19/reviving-the-n-gage-online-experience/",
+      "date": "2026-12-20T06:00:33Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Useless Box Finds Its Purpose as Xmas Decor",
       "link": "https://hackaday.com/2026/12/19/useless-box-finds-its-purpose-as-xmas-decor/",
@@ -68,14 +92,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Making an Electron Source for your DIY Electron Microscope",
-      "link": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope/",
-      "date": "2026-12-19T15:00:41Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Altair 8800 kits went on sale December 19, 1974",
       "link": "https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/",
       "date": "2026-12-19T14:30:42Z",
@@ -84,27 +100,11 @@
       "tag": "electronics"
     },
     {
-      "title": "WiiDot: Porting the Godot Engine to the Nintendo Wii",
-      "link": "https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/",
-      "date": "2026-12-19T12:00:06Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-2/",
       "date": "2026-12-19T11:00:37Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Festive Ring Accelerator for the Holidays",
-      "link": "https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/",
-      "date": "2026-12-19T09:00:50Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
