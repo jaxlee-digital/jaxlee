@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-20T12:26:10Z",
+  "updated": "2026-12-20T21:40:10Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Camera Lens Changes Shape to Adjust Focus",
+      "link": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+      "date": "2026-12-20T21:00:56Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How Dune’s Arrakis Can Help Us Understand Life on Earth #SciFiSunday",
+      "link": "https://blog.adafruit.com/2026/12/20/how-dunes-arrakis-can-help-us-understand-life-on-earth-scifisunday/",
+      "date": "2026-12-20T18:35:32Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Web Browser From Scratch, In 6000 Lines Of C",
+      "link": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
+      "date": "2026-12-20T18:00:11Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
+      "link": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
+      "date": "2026-12-20T15:00:26Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/20/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-20/",
+      "date": "2026-12-20T15:00:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A wireless smart switch built with an ESP8266 and a relay",
+      "link": "https://blog.adafruit.com/2026/12/20/a-wireless-smart-switch-built-with-an-esp8266-and-a-relay/",
+      "date": "2026-12-20T14:30:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "A DVD Player for the Sega Genesis",
       "link": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
@@ -44,14 +92,6 @@
       "tag": "electronics"
     },
     {
-      "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
-      "link": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
-      "date": "2026-12-20T00:00:30Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, & more!",
       "link": "https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/",
       "date": "2026-12-19T22:28:43Z",
@@ -60,27 +100,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Neural Net Gives Plotter Personalized Penmanship",
-      "link": "https://hackaday.com/2026/12/19/neural-net-gives-plotter-personalized-penmanship/",
-      "date": "2026-12-19T21:00:09Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate",
       "link": "https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/",
       "date": "2026-12-19T21:00:01Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Your First Animatronics",
-      "link": "https://hackaday.com/2026/12/19/your-first-animatronics/",
-      "date": "2026-12-19T18:00:05Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -111,30 +135,6 @@
       "title": "Open-source FPGA board uses Lattice iCE40UP5K",
       "link": "https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/",
       "date": "2026-12-18T22:30:06Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NASA leaders, Gene Kranz to discuss Moon Base mission control",
-      "link": "https://blog.adafruit.com/2026/12/18/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "date": "2026-12-18T22:24:40Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/18/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-18-2/",
-      "date": "2026-12-18T22:13:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "8BitDo made a GameCube-style keyboard with magnetic switches for competitive gamers",
-      "link": "https://blog.adafruit.com/2026/12/18/8bitdo-made-a-gamecube-style-keyboard-with-magnetic-switches-for-competitive-gamers/",
-      "date": "2026-12-18T21:55:45Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
