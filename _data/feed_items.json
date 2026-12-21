@@ -1,8 +1,120 @@
 {
-  "updated": "2026-12-21T05:46:31Z",
+  "updated": "2026-12-21T15:32:03Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "The smallest WLED controller ever?!",
+      "link": "https://blog.adafruit.com/2026/12/21/the-smallest-wled-controller-ever/",
+      "date": "2026-12-21T15:29:13Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A bitbanged serial port in TMS9995 assembly",
+      "link": "https://blog.adafruit.com/2026/12/21/a-bitbanged-serial-port-in-tms9995-assembly/",
+      "date": "2026-12-21T15:21:15Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Next-gen Floppy Emu hardware tests",
+      "link": "https://blog.adafruit.com/2026/12/21/next-gen-floppy-emu-hardware-tests/",
+      "date": "2026-12-21T15:15:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Tektronix TDS3000(B) rotary encoder repair",
+      "link": "https://blog.adafruit.com/2026/12/21/tektronix-tds3000b-rotary-encoder-repair/",
+      "date": "2026-12-21T15:10:55Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Disposable Bluetooth Lollipop",
+      "link": "https://hackaday.com/2026/12/21/the-disposable-bluetooth-lollipop/",
+      "date": "2026-12-21T15:00:45Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making an IKEA Speaker Smarter",
+      "link": "https://blog.adafruit.com/2026/12/21/making-an-ikea-speaker-smarter/",
+      "date": "2026-12-21T15:00:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "DIY instructions for building a Lisperati1000 computer",
+      "link": "https://blog.adafruit.com/2026/12/21/diy-instructions-for-building-a-lisperati1000-computer/",
+      "date": "2026-12-21T14:59:04Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Ambient Machine, a soundscape box",
+      "link": "https://blog.adafruit.com/2026/12/21/ambient-machine-a-soundscape-box/",
+      "date": "2026-12-21T14:50:54Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "EEVblog coded a game 35 year ago. Claude AI just made it playable again",
+      "link": "https://blog.adafruit.com/2026/12/21/eevblog-coded-a-game-35-year-ago-claude-ai-just-made-it-playable-again/",
+      "date": "2026-12-21T14:45:38Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Grinchy box",
+      "link": "https://blog.adafruit.com/2026/12/21/a-grinchy-box/",
+      "date": "2026-12-21T14:41:38Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Raspberry Pi Store in Cambridge is closing",
+      "link": "https://blog.adafruit.com/2026/12/21/the-raspberry-pi-store-in-cambridge-is-closing/",
+      "date": "2026-12-21T14:35:12Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Building the Smallest 3D-Printed Seven-Segment Display",
+      "link": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
+      "date": "2026-12-21T12:00:24Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Sharing Your Music With the World Silently",
+      "link": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
+      "date": "2026-12-21T09:00:40Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Teardown of a TDS Water Quality Meter",
+      "link": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
+      "date": "2026-12-21T06:00:30Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
       "link": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/",
@@ -25,118 +137,6 @@
       "date": "2026-12-20T21:00:56Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "How Dune’s Arrakis Can Help Us Understand Life on Earth #SciFiSunday",
-      "link": "https://blog.adafruit.com/2026/12/20/how-dunes-arrakis-can-help-us-understand-life-on-earth-scifisunday/",
-      "date": "2026-12-20T18:35:32Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Web Browser From Scratch, In 6000 Lines Of C",
-      "link": "https://hackaday.com/2026/12/20/a-web-browser-from-scratch-in-6000-lines-of-c/",
-      "date": "2026-12-20T18:00:11Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Color e-ink Pokémon: Gotta Dither ‘Em All!",
-      "link": "https://hackaday.com/2026/12/20/color-e-ink-pokemon-gotta-dither-em-all/",
-      "date": "2026-12-20T15:00:26Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/20/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-20/",
-      "date": "2026-12-20T15:00:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A wireless smart switch built with an ESP8266 and a relay",
-      "link": "https://blog.adafruit.com/2026/12/20/a-wireless-smart-switch-built-with-an-esp8266-and-a-relay/",
-      "date": "2026-12-20T14:30:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A DVD Player for the Sega Genesis",
-      "link": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
-      "date": "2026-12-20T12:00:53Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Nothing Jingles Like Bells You Make Yourself",
-      "link": "https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/",
-      "date": "2026-12-20T09:00:26Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-3/",
-      "date": "2026-12-20T02:00:13Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, & more!",
-      "link": "https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/",
-      "date": "2026-12-19T22:28:43Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate",
-      "link": "https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/",
-      "date": "2026-12-19T21:00:01Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Adafruit New Products this Week",
-      "link": "https://blog.adafruit.com/2026/12/19/adafruit-new-products-this-week-6/",
-      "date": "2026-12-19T16:00:59Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Altair 8800 kits went on sale December 19, 1974",
-      "link": "https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/",
-      "date": "2026-12-19T14:30:42Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-2/",
-      "date": "2026-12-19T11:00:37Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open-source FPGA board uses Lattice iCE40UP5K",
-      "link": "https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/",
-      "date": "2026-12-18T22:30:06Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
