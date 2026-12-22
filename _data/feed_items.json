@@ -1,14 +1,134 @@
 {
-  "updated": "2026-12-22T14:09:54Z",
+  "updated": "2026-12-22T23:12:01Z",
   "count": 57,
   "errors": [],
   "items": [
     {
-      "title": "Generative snowflakes ready for the laser cutter #ArtTuesday",
-      "link": "https://blog.adafruit.com/2026/12/22/generative-snowflakes-ready-for-the-laser-cutter-arttuesday/",
-      "date": "2026-12-22T13:30:39Z",
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/22/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-22/",
+      "date": "2026-12-22T22:14:03Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Speeding up I/O-bound Python: from sequential loops to production-ready asyncio",
+      "link": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
+      "date": "2026-12-22T21:59:08Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Farey fractions create beautiful fractal images",
+      "link": "https://blog.adafruit.com/2026/12/22/farey-fractions-create-beautiful-fractal-images/",
+      "date": "2026-12-22T21:51:31Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open City: a 2.5D open-city game on the ESP32-S3",
+      "link": "https://blog.adafruit.com/2026/12/22/open-city-a-2-5d-open-city-game-on-the-esp32-s3/",
+      "date": "2026-12-22T21:44:34Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "YouTuber leaves a Macintosh Classic on his roof for two years, and it still turns on",
+      "link": "https://blog.adafruit.com/2026/12/22/youtuber-leaves-a-macintosh-classic-on-his-roof-for-two-years-and-it-still-turns-on/",
+      "date": "2026-12-22T21:28:58Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D printing the FDM version of wax audio cylinders",
+      "link": "https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "date": "2026-12-22T21:18:53Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
+      "link": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
+      "date": "2026-12-22T21:00:43Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "osci-motion lets you ‘animate anything’ on your oscilloscope",
+      "link": "https://blog.adafruit.com/2026/12/22/osci-motion-lets-you-animate-anything-on-your-oscilloscope/",
+      "date": "2026-12-22T20:28:42Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Official Trailer for Live Action Zelda Movie",
+      "link": "https://blog.adafruit.com/2026/12/22/official-trailer-for-live-action-zelda-movie/",
+      "date": "2026-12-22T20:20:45Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D printing a proper ride-on train",
+      "link": "https://blog.adafruit.com/2026/12/22/3d-printing-a-proper-ride-on-train/",
+      "date": "2026-12-22T20:14:15Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How many floppy disks did Windows 95 come on?",
+      "link": "https://blog.adafruit.com/2026/12/22/how-many-floppy-disks-did-windows-95-come-on/",
+      "date": "2026-12-22T20:09:18Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "I Cast A Very Small Lightning Bolt",
+      "link": "https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/",
+      "date": "2026-12-22T19:30:47Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The (Fictional) Invention of the Cell Phone",
+      "link": "https://hackaday.com/2026/12/22/the-fictional-invention-of-the-cell-phone/",
+      "date": "2026-12-22T18:00:29Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D Printing a Proper Train",
+      "link": "https://hackaday.com/2026/12/22/3d-printing-a-proper-train/",
+      "date": "2026-12-22T16:30:37Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Vero’s New Sailing Gem",
+      "link": "https://www.sailingworld.com/racing/veros-new-sailing-gem/",
+      "date": "2026-12-22T15:19:31Z",
+      "source": "Sailing World",
+      "source_url": "https://www.sailingworld.com/",
+      "tag": "sailing"
+    },
+    {
+      "title": "The NES Was Almost A Home Gambling System",
+      "link": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/",
+      "date": "2026-12-22T15:00:08Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -20,121 +140,9 @@
       "tag": "electronics"
     },
     {
-      "title": "How to use heat sinks",
-      "link": "https://blog.adafruit.com/2026/12/22/how-to-use-heat-sinks/",
-      "date": "2026-12-22T11:16:56Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Bicycle Provides Power for Thresher",
       "link": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
       "date": "2026-12-22T09:00:32Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
-      "link": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
-      "date": "2026-12-22T06:00:01Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
-      "link": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
-      "date": "2026-12-22T03:00:33Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "CircuitPython 11.0.1 Released!",
-      "link": "https://blog.adafruit.com/2026/12/21/circuitpython-11-0-1-released/",
-      "date": "2026-12-22T00:35:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Sony Camera’s Security Features Lacking",
-      "link": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
-      "date": "2026-12-22T00:00:47Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Rome: Rise and Fall is a new C64 strategy game",
-      "link": "https://blog.adafruit.com/2026/12/21/rome-rise-and-fall-is-a-new-c64-strategy-game/",
-      "date": "2026-12-21T22:30:51Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China",
-      "link": "https://blog.adafruit.com/2026/12/21/nvidia-wants-to-rent-out-ai-gpus-for-5-per-hour-to-curb-chip-smuggling-to-china/",
-      "date": "2026-12-21T22:27:18Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Free the firmware",
-      "link": "https://blog.adafruit.com/2026/12/21/free-the-firmware/",
-      "date": "2026-12-21T22:09:12Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Ursid meteor shower peak and a Christmas supermoon",
-      "link": "https://blog.adafruit.com/2026/12/21/the-ursid-meteor-shower-peak-and-a-christmas-supermoon/",
-      "date": "2026-12-21T21:55:16Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Camera lens changes shape to adjust focus",
-      "link": "https://blog.adafruit.com/2026/12/21/camera-lens-changes-shape-to-adjust-focus/",
-      "date": "2026-12-21T21:50:33Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Christmas smells like cinnamon and there’s a scientific reason why",
-      "link": "https://blog.adafruit.com/2026/12/21/christmas-smells-like-cinnamon-and-theres-a-scientific-reason-why/",
-      "date": "2026-12-21T21:45:31Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Darling gets more of the older macOS games running on Linux plus MacPaint 1.0",
-      "link": "https://blog.adafruit.com/2026/12/21/darling-gets-more-of-the-older-macos-games-running-on-linux-plus-macpaint-1-0/",
-      "date": "2026-12-21T21:37:11Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "3D Printing the FDM Version of Wax Audio Cylinders",
-      "link": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
-      "date": "2026-12-21T21:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
-      "link": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/",
-      "date": "2026-12-21T19:30:26Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -343,14 +351,6 @@
       "title": "US SailGP Victorious in Valencia For Second Season Win",
       "link": "https://www.sailingworld.com/racing/us-sailgp-victorious-in-valencia-for-second-season-win/",
       "date": "2026-09-08T16:47:49Z",
-      "source": "Sailing World",
-      "source_url": "https://www.sailingworld.com/",
-      "tag": "sailing"
-    },
-    {
-      "title": "SailGP and Germany All Good for Flying Roos",
-      "link": "https://www.sailingworld.com/racing/sailgp-and-germany-all-good-for-flying-roos/",
-      "date": "2026-08-25T18:23:37Z",
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
