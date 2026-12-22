@@ -1,38 +1,126 @@
 {
-  "updated": "2026-12-21T15:32:03Z",
+  "updated": "2026-12-22T00:41:31Z",
   "count": 57,
   "errors": [],
   "items": [
     {
-      "title": "The smallest WLED controller ever?!",
-      "link": "https://blog.adafruit.com/2026/12/21/the-smallest-wled-controller-ever/",
-      "date": "2026-12-21T15:29:13Z",
+      "title": "CircuitPython 11.0.1 Released!",
+      "link": "https://blog.adafruit.com/2026/12/21/circuitpython-11-0-1-released/",
+      "date": "2026-12-22T00:35:00Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "A bitbanged serial port in TMS9995 assembly",
-      "link": "https://blog.adafruit.com/2026/12/21/a-bitbanged-serial-port-in-tms9995-assembly/",
-      "date": "2026-12-21T15:21:15Z",
+      "title": "Sony Camera’s Security Features Lacking",
+      "link": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
+      "date": "2026-12-22T00:00:47Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Rome: Rise and Fall is a new C64 strategy game",
+      "link": "https://blog.adafruit.com/2026/12/21/rome-rise-and-fall-is-a-new-c64-strategy-game/",
+      "date": "2026-12-21T22:30:51Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "Next-gen Floppy Emu hardware tests",
-      "link": "https://blog.adafruit.com/2026/12/21/next-gen-floppy-emu-hardware-tests/",
-      "date": "2026-12-21T15:15:40Z",
+      "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China",
+      "link": "https://blog.adafruit.com/2026/12/21/nvidia-wants-to-rent-out-ai-gpus-for-5-per-hour-to-curb-chip-smuggling-to-china/",
+      "date": "2026-12-21T22:27:18Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
-      "title": "Tektronix TDS3000(B) rotary encoder repair",
-      "link": "https://blog.adafruit.com/2026/12/21/tektronix-tds3000b-rotary-encoder-repair/",
-      "date": "2026-12-21T15:10:55Z",
+      "title": "Free the firmware",
+      "link": "https://blog.adafruit.com/2026/12/21/free-the-firmware/",
+      "date": "2026-12-21T22:09:12Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Ursid meteor shower peak and a Christmas supermoon",
+      "link": "https://blog.adafruit.com/2026/12/21/the-ursid-meteor-shower-peak-and-a-christmas-supermoon/",
+      "date": "2026-12-21T21:55:16Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Camera lens changes shape to adjust focus",
+      "link": "https://blog.adafruit.com/2026/12/21/camera-lens-changes-shape-to-adjust-focus/",
+      "date": "2026-12-21T21:50:33Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Christmas smells like cinnamon and there’s a scientific reason why",
+      "link": "https://blog.adafruit.com/2026/12/21/christmas-smells-like-cinnamon-and-theres-a-scientific-reason-why/",
+      "date": "2026-12-21T21:45:31Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Darling gets more of the older macOS games running on Linux plus MacPaint 1.0",
+      "link": "https://blog.adafruit.com/2026/12/21/darling-gets-more-of-the-older-macos-games-running-on-linux-plus-macpaint-1-0/",
+      "date": "2026-12-21T21:37:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Nova Raid – an 8-bit arcade shooter written in Odin with raylib",
+      "link": "https://blog.adafruit.com/2026/12/21/nova-raid-an-8-bit-arcade-shooter-written-in-odin-with-raylib/",
+      "date": "2026-12-21T21:30:53Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A web browser from scratch, in 6000 lines of C",
+      "link": "https://blog.adafruit.com/2026/12/21/a-web-browser-from-scratch-in-6000-lines-of-c/",
+      "date": "2026-12-21T21:23:44Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+      "link": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "date": "2026-12-21T21:00:20Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
+      "link": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/",
+      "date": "2026-12-21T19:30:26Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hobbyist-Level 3D Scanning and the Curse of Learning Curves",
+      "link": "https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves/",
+      "date": "2026-12-21T18:00:18Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Questioning the Food Safety Aspects of 3D Printed Objects",
+      "link": "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/",
+      "date": "2026-12-21T16:30:01Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -44,54 +132,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Making an IKEA Speaker Smarter",
-      "link": "https://blog.adafruit.com/2026/12/21/making-an-ikea-speaker-smarter/",
-      "date": "2026-12-21T15:00:11Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "DIY instructions for building a Lisperati1000 computer",
-      "link": "https://blog.adafruit.com/2026/12/21/diy-instructions-for-building-a-lisperati1000-computer/",
-      "date": "2026-12-21T14:59:04Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Ambient Machine, a soundscape box",
-      "link": "https://blog.adafruit.com/2026/12/21/ambient-machine-a-soundscape-box/",
-      "date": "2026-12-21T14:50:54Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "EEVblog coded a game 35 year ago. Claude AI just made it playable again",
-      "link": "https://blog.adafruit.com/2026/12/21/eevblog-coded-a-game-35-year-ago-claude-ai-just-made-it-playable-again/",
-      "date": "2026-12-21T14:45:38Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Grinchy box",
-      "link": "https://blog.adafruit.com/2026/12/21/a-grinchy-box/",
-      "date": "2026-12-21T14:41:38Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Raspberry Pi Store in Cambridge is closing",
-      "link": "https://blog.adafruit.com/2026/12/21/the-raspberry-pi-store-in-cambridge-is-closing/",
-      "date": "2026-12-21T14:35:12Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Building the Smallest 3D-Printed Seven-Segment Display",
       "link": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
       "date": "2026-12-21T12:00:24Z",
@@ -100,44 +140,12 @@
       "tag": "electronics"
     },
     {
-      "title": "Sharing Your Music With the World Silently",
-      "link": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently/",
-      "date": "2026-12-21T09:00:40Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Teardown of a TDS Water Quality Meter",
-      "link": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
-      "date": "2026-12-21T06:00:30Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Mac Classic Spends Two Years on a Hot Canadian Roof",
-      "link": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/",
-      "date": "2026-12-21T03:00:17Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Hackaday Links: December 20, 2026",
-      "link": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026/",
+      "title": "2026 Wrap Up from the Rails Foundation",
+      "link": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
       "date": "2026-12-21T00:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Camera Lens Changes Shape to Adjust Focus",
-      "link": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
-      "date": "2026-12-20T21:00:56Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
     },
     {
       "title": "On Rails — David Sojevic &amp; Josef Strzibny: One Search Model, 160 Engines",
@@ -239,14 +247,6 @@
       "title": "This Week in Rails: November 6, 2026",
       "link": "https://rubyonrails.org/2026/11/6/this-week-in-rails",
       "date": "2026-11-06T00:00:00Z",
-      "source": "Ruby on Rails",
-      "source_url": "https://rubyonrails.org/",
-      "tag": "rails"
-    },
-    {
-      "title": "Rails Versions 8.0.5.2 and 8.1.4.1 have been released!",
-      "link": "https://rubyonrails.org/2026/11/4/Rails-8.0.5.2-and-8.1.4.1-have-been-released",
-      "date": "2026-11-04T02:30:00Z",
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
       "tag": "rails"
