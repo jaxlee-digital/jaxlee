@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-22T00:41:31Z",
+  "updated": "2026-12-22T14:09:54Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Generative snowflakes ready for the laser cutter #ArtTuesday",
+      "link": "https://blog.adafruit.com/2026/12/22/generative-snowflakes-ready-for-the-laser-cutter-arttuesday/",
+      "date": "2026-12-22T13:30:39Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making a 100 year old Airplane with 21st Century Technology",
+      "link": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
+      "date": "2026-12-22T12:00:13Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How to use heat sinks",
+      "link": "https://blog.adafruit.com/2026/12/22/how-to-use-heat-sinks/",
+      "date": "2026-12-22T11:16:56Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Bicycle Provides Power for Thresher",
+      "link": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
+      "date": "2026-12-22T09:00:32Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Used Motor Oil Is not an Ideal Fuel, But It Works",
+      "link": "https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
+      "date": "2026-12-22T06:00:01Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Making a Sub-250 Gram Long-Range Flying Wing Drone",
+      "link": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
+      "date": "2026-12-22T03:00:33Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "CircuitPython 11.0.1 Released!",
       "link": "https://blog.adafruit.com/2026/12/21/circuitpython-11-0-1-released/",
@@ -76,22 +124,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Nova Raid – an 8-bit arcade shooter written in Odin with raylib",
-      "link": "https://blog.adafruit.com/2026/12/21/nova-raid-an-8-bit-arcade-shooter-written-in-odin-with-raylib/",
-      "date": "2026-12-21T21:30:53Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A web browser from scratch, in 6000 lines of C",
-      "link": "https://blog.adafruit.com/2026/12/21/a-web-browser-from-scratch-in-6000-lines-of-c/",
-      "date": "2026-12-21T21:23:44Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "3D Printing the FDM Version of Wax Audio Cylinders",
       "link": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
       "date": "2026-12-21T21:00:20Z",
@@ -103,38 +135,6 @@
       "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
       "link": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr/",
       "date": "2026-12-21T19:30:26Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Hobbyist-Level 3D Scanning and the Curse of Learning Curves",
-      "link": "https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves/",
-      "date": "2026-12-21T18:00:18Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Questioning the Food Safety Aspects of 3D Printed Objects",
-      "link": "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/",
-      "date": "2026-12-21T16:30:01Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Disposable Bluetooth Lollipop",
-      "link": "https://hackaday.com/2026/12/21/the-disposable-bluetooth-lollipop/",
-      "date": "2026-12-21T15:00:45Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building the Smallest 3D-Printed Seven-Segment Display",
-      "link": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display/",
-      "date": "2026-12-21T12:00:24Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
