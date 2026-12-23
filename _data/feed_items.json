@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-22T23:12:01Z",
+  "updated": "2026-12-23T06:06:54Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Chemical Identification by ATR-FTIR",
+      "link": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+      "date": "2026-12-23T03:00:47Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Singing Fruit Fly",
+      "link": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
+      "date": "2026-12-23T00:00:51Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/22/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-22/",
@@ -127,22 +143,6 @@
       "title": "The NES Was Almost A Home Gambling System",
       "link": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/",
       "date": "2026-12-22T15:00:08Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Making a 100 year old Airplane with 21st Century Technology",
-      "link": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
-      "date": "2026-12-22T12:00:13Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Bicycle Provides Power for Thresher",
-      "link": "https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/",
-      "date": "2026-12-22T09:00:32Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
