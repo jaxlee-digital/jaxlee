@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-23T13:54:39Z",
+  "updated": "2026-12-23T23:02:25Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
+      "link": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
+      "date": "2026-12-23T21:00:20Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "FLOSS Weekly Episode 886: You Got Bruced",
+      "link": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
+      "date": "2026-12-23T19:30:19Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "2026 Supercon Talks: Thin Films for Science",
+      "link": "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/",
+      "date": "2026-12-23T18:00:36Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Beating Minecraft via LLM",
+      "link": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/",
+      "date": "2026-12-23T15:00:35Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How to Make Your Christmas Stockings Glow",
+      "link": "https://blog.adafruit.com/2026/12/23/how-to-make-your-christmas-stockings-glow/",
+      "date": "2026-12-23T15:00:24Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/23/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-23-2/",
+      "date": "2026-12-23T14:29:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3",
       "link": "https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/",
@@ -39,22 +87,6 @@
       "title": "Writing to MiniDiscs From Your Browser in 2026",
       "link": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
       "date": "2026-12-23T06:00:29Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Chemical Identification by ATR-FTIR",
-      "link": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
-      "date": "2026-12-23T03:00:47Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Singing Fruit Fly",
-      "link": "https://hackaday.com/2026/12/22/a-singing-fruit-fly/",
-      "date": "2026-12-23T00:00:51Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -105,38 +137,6 @@
       "date": "2026-12-22T21:18:53Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Tomy Tutor Transfer: a Bitbanged Serial Port in TMS9995 Assembly",
-      "link": "https://hackaday.com/2026/12/22/tomy-tutor-transfer-a-bitbanged-serial-port-in-tms9995-assembly/",
-      "date": "2026-12-22T21:00:43Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "osci-motion lets you ‘animate anything’ on your oscilloscope",
-      "link": "https://blog.adafruit.com/2026/12/22/osci-motion-lets-you-animate-anything-on-your-oscilloscope/",
-      "date": "2026-12-22T20:28:42Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Official Trailer for Live Action Zelda Movie",
-      "link": "https://blog.adafruit.com/2026/12/22/official-trailer-for-live-action-zelda-movie/",
-      "date": "2026-12-22T20:20:45Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "I Cast A Very Small Lightning Bolt",
-      "link": "https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/",
-      "date": "2026-12-22T19:30:47Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
