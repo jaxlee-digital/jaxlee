@@ -14,7 +14,7 @@ permalink: /resumes/consulting/
 
   <p class="lede">I am a Ruby on Rails developer. I have been building and maintaining web applications since 2012, mostly on small remote teams. Since 2016, I have worked on the Adafruit Learning System.</p>
 
-  <p>I prefer long-lived projects. I like reading a codebase before rewriting it, finding what is load-bearing, and making it easier to work in while shipping. Most of my work has been Rails, with React, PostgreSQL, MySQL and AWS. I care about UX, tests, and documentation. I scope features by what they do for users rather than story points. I have been remote since 2015, so I have a habit of writing things down.</p>
+  <p>I prefer long-lived projects. I like reading a codebase before rewriting it, finding what is load-bearing, and making it easier to work in while shipping. Most of my work has been Rails, with React, PostgreSQL, MySQL and AWS. I care about UX, tests, and documentation. I scope features by what they do for users rather than story points. I have worked on remote-first teams since 2015, and from home at Adafruit since 2016, so I know how to keep a team moving across time zones. Working from home takes its own discipline. I am self-motivated: I find what needs doing, work asynchronously and keep home life from pulling my focus. As a contractor, I also handle my own taxes and healthcare.</p>
 
   <p>I mentor women entering tech because someone in the Rails community did that for me. This has included helping a few women startup founders lay their foundation.</p>
 
@@ -34,8 +34,8 @@ permalink: /resumes/consulting/
   <h2>Experience</h2>
   <ul class="resume">
     <li>
-      <strong>Adafruit Industries</strong>, Senior Software Developer<br>
-      2016 &ndash; Present &middot; Remote
+      <strong>Adafruit Industries</strong>, Senior Software Developer (contract)<br>
+      2016 &ndash; Present &middot; Remote, from home
       <ul>
         <li>Develop and maintain the Adafruit Learning System, the company's public tutorial and documentation platform.</li>
         <li>Incrementally refactor a long-lived Rails application for maintainability while shipping new features.</li>
@@ -46,12 +46,13 @@ permalink: /resumes/consulting/
     </li>
     <li>
       <strong>Invoca</strong>, Senior Software Developer<br>
-      June 2015 &ndash; January 2017 &middot; Remote (team across Romania, Santa Barbara, Boulder)
+      June 2015 &ndash; 2016 &middot; Boulder, Colorado (satellite office of a remote-first team across Romania, Santa Barbara and Boulder)
       <ul>
         <li>Stack: Ruby on Rails, Test::Unit, MySQL, Backbone, Jasmine, React, SCSS, AWS.</li>
         <li>Architected and shipped a PCI-compliant call recording and transcription service with real-time call outcome evaluation.</li>
         <li>Worked with datasets in the hundreds of millions of rows.</li>
         <li>Brought code review into the standard development process; served as Scrumban master for the team.</li>
+        <li>Managed a team that included remote employees, with company leadership based in Santa Barbara.</li>
       </ul>
     </li>
     <li>
@@ -67,7 +68,7 @@ permalink: /resumes/consulting/
     </li>
     <li>
       <strong>Eckerd College IT Department</strong>, Cross Systems Analyst<br>
-      May 2011 &ndash; January 2012 &middot; Greater Orlando, Florida
+      May 2011 &ndash; January 2012 &middot; St. Petersburg, Florida
       <ul>
         <li>Database and application systems, network analysis, desktop and help-desk support.</li>
       </ul>
