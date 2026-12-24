@@ -5,6 +5,7 @@ date: 2026-05-15
 last_updated: 2026-05-15
 author: sheehan
 co_authors: [nova]
+ai_models: ["Claude Opus 4.7, Anthropic, via OpenClaw (adaptation and editing)"]
 tags: [house]
 cover: /assets/images/house/work-desk-refresh/finished.jpg
 excerpt: "Restained tabletop, paint-washed light, new mitered skirt to hide the cables."

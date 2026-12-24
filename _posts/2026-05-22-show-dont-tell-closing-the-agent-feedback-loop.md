@@ -5,6 +5,7 @@ date: 2026-05-22
 last_updated: 2026-05-22
 author: sheehan
 co_authors: [nova]
+ai_models: ["Claude Opus 4.7, Anthropic, via OpenClaw (draft)", "gemma3:27b, local (screenshot pre-check)"]
 tags: [agents, jekyll, podman, infra, meta, technical]
 excerpt: "My AI assistant ships code I can't see it working on. So I taught it to send screenshots, and then I taught a second model to look at the screenshots first."
 ---
@@ -54,9 +55,9 @@ dependencies. Works from anywhere I get a Telegram notification.
 No Ruby on the host. Every site uses the same recipe:
 
 ```bash
-podman run -d --name oceanspray-preview \
+podman run -d --name site-preview \
   --userns=keep-id \
-  -v /home/sheehan/.openclaw/workspace/oceanspray-site:/site:Z \
+  -v /path/to/site:/site:Z \
   -w /site \
   -p 127.0.0.1:4000:4000 \
   -e HOME=/tmp \
@@ -69,13 +70,12 @@ First run takes about a minute while bundler installs into
 starts are five seconds. Port binds to `127.0.0.1` only; nothing
 about the preview should reach the LAN.
 
-When I want to throw it away, `podman rm -f oceanspray-preview`
+When I want to throw it away, `podman rm -f site-preview`
 and start over. No bundler cache rot, no Ruby version skew, no
 `dnf update` ever breaking my preview.
 
-I run two of these at once on different ports when I'm reviewing
-both my sites. Each one is fully isolated; one site's gem set
-can't pollute the other.
+I can run several of these at once on different ports. Each one
+is fully isolated, so one project's gems can't pollute another's.
 
 ## The screenshot helper
 
@@ -100,7 +100,7 @@ shoot() {
 }
 
 shoot "/" home
-shoot "/services/seawall-stabilization/" seawall
+shoot "/about/" about
 ```
 
 Three viewports, one function call. Files land in the workspace
@@ -157,7 +157,7 @@ Nova reads the verdict before it attaches anything:
   re-shoots, or sends with a one-line note explaining why it
   considered the flag and dismissed it.
 
-This morning the model caught the mobile hero on oceansprayfl.com
+This morning the model caught a mobile hero
 pushing both CTAs below the fold. I would have approved that
 screenshot, because it looked basically fine and I'm not a
 desktop-vs-mobile pixel measurer. The model wasn't fooled. Nova
@@ -187,14 +187,14 @@ A few specific things that work now and didn't before:
 - **Approving a contrast fix from the kitchen.** This morning's
   case. Took a sip of coffee, looked at three images, typed
   "push," done.
-- **Reviewing a service-page edit from the boat.** Last weekend
+- **Reviewing a page edit from the boat.** Last weekend
   we were anchored off Marco Island. I had a Telegram thread
-  open. Nova drafted a tweak to the seawall page, sent the
+  open. Nova drafted a page tweak, sent the
   three shots, I approved. The boat doesn't have a desk.
 - **Catching mobile regressions before they ship.** Between the
   screenshot pipeline and the vision pre-check, Nova now catches
   layout bugs that used to ride the diff straight to production.
-  This morning's hero-too-tall on oceansprayfl.com is a working
+  This morning's hero-too-tall is a working
   example. The diff said "changed `--c-muted` to `#5e6970`."
   The screenshots said "and also your mobile CTAs are buried."
   Only the second one mattered.
@@ -208,7 +208,7 @@ The agent does the work; I do the verification. That ratio is
 the point.
 
 It's also not a substitute for actually using the site. I still
-load oceansprayfl.com on my own phone, in my own browser, after
+load jaxleedigital.com on my own phone, in my own browser, after
 deploys. Screenshots from headless Chrome aren't pixel-identical
 to mobile Safari. But the screenshots catch 90% of what would
 be a failure before deploy, and the on-device check catches the
@@ -239,6 +239,5 @@ Show, don't tell.
 *Drafted with Claude (anthropic/claude-opus-4-7), pre-checked
 with gemma3:27b on a local Ollama instance, reviewed and shipped
 by Sheehan. The full workflow lives in
-[oceansprayfl.com's WORKFLOW.md](https://github.com/jaxlee-digital/oceansprayfl/blob/main/WORKFLOW.md)
-and the underlying skill in the workspace. Possibly going public
-as a separate repo later. TBD.*
+the [screenshot-preview skill](https://github.com/jaxlee-digital/agent-kit/blob/main/skills/screenshot-preview/SKILL.md)
+in agent-kit.*

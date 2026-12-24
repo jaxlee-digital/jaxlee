@@ -54,4 +54,4 @@ Sheehan dictates naturally. Before anything goes into copy:
 
 - The voice pass (`jaxlee-curator`) must keep the page's perspective. If it turns third person into "I" on a third-person page, revert that during the fact-check.
 - Before any push, check the changed copy against the tables above: every "I" is Sheehan, Nova is "it", Sheehan is "she", no stray "you" meaning Nova.
-- Other site rules (no em dashes, "Southwest Florida", no Ocean Spray FL) live in `jaxlee-curator` and `WORKFLOW.md`.
+- Other site rules (no em dashes, "Southwest Florida") live in `jaxlee-curator` and `WORKFLOW.md`.

@@ -53,9 +53,8 @@ EXTRA_FLAGS=""          # set to "--drafts" to include _drafts/
 
 Browse at `http://localhost:4001/jaxlee/`.
 
-Port 4001 (not 4000) so jaxlee and oceanspray previews can run
-simultaneously without colliding. If you only ever run one at a
-time, either port works.
+Port 4001 (not 4000) so it doesn't collide with other local
+previews on 4000. If nothing else is running, either port works.
 
 ## Accessibility & standards
 
@@ -161,7 +160,7 @@ For multi-year/recurring places, use inline `<h2 id="YYYY">` headings in the bod
 - `_resumes/`, `_log/`, `photography/`, `software/`,
   `sailing.md`, `work.md`, `writing/` — collection content
 - `AGENT.md` — color palette + the canonical Accessibility &
-  standards checklist used by both sites
+  standards checklist
 - `_config.yml` — site config
 
 ## Verify deploy

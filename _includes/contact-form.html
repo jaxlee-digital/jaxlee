@@ -2,6 +2,8 @@
   Contact form. Posts JSON to the n8n webhook at hooks.jaxleedigital.com.
   Usage: {% include contact-form.html %}  (one per page; ids are fixed)
   Backend: infra/n8n/README.md. Spam: Turnstile + honeypot + origin check.
+  Turnstile loads lazily on first focus/pointer in the form (privacy: no third-party
+  script until the visitor starts contact). See /privacy/.
 {% endcomment %}
 {% if jekyll.environment == "production" %}
   {% assign turnstile_key = "0x4AAAAAAGaZwqQQKhZ_Zwyf" %}
@@ -38,7 +40,8 @@
       <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
     </div>
 
-    <div class="cf-turnstile" data-sitekey="{{ turnstile_key }}" data-theme="light"></div>
+    <div class="contact-form__turnstile" id="cf-turnstile-slot"></div>
+    <p class="contact-form__privacy">A spam check (Cloudflare Turnstile) runs only once you start filling in this form. Nothing else on this site tracks you. <a href="{{ '/privacy/' | relative_url }}">Privacy</a></p>
 
     <button type="submit" class="contact-form__submit">Send</button>
     <p class="contact-form__status" id="contact-status" role="status" aria-live="polite"></p>
@@ -48,7 +51,6 @@
 
 </div>
 
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
 (function () {
   var form = document.getElementById('contact-form');
@@ -56,6 +58,25 @@
   var button = form.querySelector('button[type="submit"]');
   var ENDPOINT = 'https://hooks.jaxleedigital.com/webhook/contact';
   var FALLBACK = 'Something went wrong sending your message. Please email info@jaxleedigital.com instead.';
+  var SITEKEY = '{{ turnstile_key }}';
+  var widgetId = null;
+  var requested = false;
+
+  // Load Turnstile only after the visitor starts using the form.
+  window.jlTurnstileReady = function () {
+    widgetId = window.turnstile.render('#cf-turnstile-slot', { sitekey: SITEKEY, theme: 'light' });
+  };
+  function loadTurnstile() {
+    if (requested) { return; }
+    requested = true;
+    var s = document.createElement('script');
+    s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=jlTurnstileReady';
+    s.async = true;
+    s.defer = true;
+    document.head.appendChild(s);
+  }
+  form.addEventListener('focusin', loadTurnstile);
+  form.addEventListener('pointerdown', loadTurnstile);
 
   function say(msg, kind) {
     status.textContent = msg;
@@ -71,6 +92,7 @@
     var data = {};
     new FormData(form).forEach(function (v, k) { data[k] = v; });
     if (!data['cf-turnstile-response']) {
+      loadTurnstile();
       say('Please complete the verification check above.', 'error');
       return;
     }
@@ -99,7 +121,7 @@
       .catch(function (err) { say(FALLBACK + ' (' + ((err && err.message) || 'network error') + ')', 'error'); })
       .finally(function () {
         button.disabled = false;
-        if (window.turnstile) { window.turnstile.reset(); }
+        if (window.turnstile && widgetId !== null) { window.turnstile.reset(widgetId); }
       });
   });
 })();

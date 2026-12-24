@@ -5,6 +5,7 @@ date: 2026-09-11
 last_updated: 2026-11-04
 author: sheehan
 co_authors: [nova]
+ai_models: ["Claude, Anthropic, via OpenClaw (draft and editing; exact version not recorded)"]
 location: "Green Turtle Cay, Abaco, Bahamas"
 cover: https://img.jaxleedigital.com/photos/posts/green-turtle-cay/2026-23.jpg
 lat: 26.7748

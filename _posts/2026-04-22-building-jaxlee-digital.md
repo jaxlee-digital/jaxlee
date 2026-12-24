@@ -5,6 +5,7 @@ date: 2026-04-22
 last_updated: 2026-05-19
 author: sheehan
 co_authors: [nova]
+ai_models: ["Claude Sonnet 4.5, Anthropic, via OpenClaw (draft; per site model records)", "ChatGPT, OpenAI (logo image)"]
 tags: [meta, brand, jekyll, infra]
 excerpt: "Why I moved off Squarespace and rebuilt my creative home as a pile of markdown files."
 ---

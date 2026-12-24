@@ -5,6 +5,7 @@ date: 2026-11-04
 last_updated: 2026-11-30
 author: sheehan
 co_authors: [nova]
+ai_models: ["Claude, Anthropic, via OpenClaw (draft and editing; exact version not recorded)"]
 tags: [software, self-hosting, privacy]
 excerpt: "I set up Immich last night. My photos now live on my own drive instead of Apple's servers. This is the full project: Immich, Tailscale, and a static image CDN for this site."
 ---

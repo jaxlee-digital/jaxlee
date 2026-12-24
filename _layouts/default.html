@@ -175,6 +175,10 @@
     <p>
       © {{ 'now' | date: "%Y" }} {{ site.author }}. Quiet corner of the internet.
     </p>
+    <p class="site-footer__legal">
+      No tracking. <a href="{{ '/privacy/' | relative_url }}">Privacy</a>.
+      Writing and images <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> (photos of people excluded), code <a href="https://github.com/jaxlee-digital/jaxlee/blob/main/LICENSE">MIT</a>.
+    </p>
     {% if site.social %}
     <ul class="social-links" aria-label="Social links">
       {% for link in site.social %}
