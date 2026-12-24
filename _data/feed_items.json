@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-24T13:59:42Z",
+  "updated": "2026-12-24T22:59:31Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
+      "link": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
+      "date": "2026-12-24T21:00:10Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "3D Printer Music Just in Time for the Holidays",
+      "link": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+      "date": "2026-12-24T19:30:28Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NORAD Santa Tracker",
+      "link": "https://blog.adafruit.com/2026/12/24/norad-santa-tracker/",
+      "date": "2026-12-24T17:15:17Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "First STEM Project: Two Coils, One Transistor, No Soldering",
+      "link": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
+      "date": "2026-12-24T16:30:51Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
+      "link": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
+      "date": "2026-12-24T15:00:25Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "The Voyager 1 Spacecraft Returns Science Data Again",
       "link": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
@@ -31,38 +71,6 @@
       "title": "Merry Christmascene!",
       "link": "https://hackaday.com/2026/12/23/merry-christmascene/",
       "date": "2026-12-24T06:00:38Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "How Animal Cells Encode Their Position in the Body",
-      "link": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
-      "date": "2026-12-24T03:00:48Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Overengineering a Router to Show off to Friends",
-      "link": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
-      "date": "2026-12-24T00:00:07Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
-      "link": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
-      "date": "2026-12-23T21:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "FLOSS Weekly Episode 886: You Got Bruced",
-      "link": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
-      "date": "2026-12-23T19:30:19Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -127,14 +135,6 @@
       "title": "Open City: a 2.5D open-city game on the ESP32-S3",
       "link": "https://blog.adafruit.com/2026/12/22/open-city-a-2-5d-open-city-game-on-the-esp32-s3/",
       "date": "2026-12-22T21:44:34Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "YouTuber leaves a Macintosh Classic on his roof for two years, and it still turns on",
-      "link": "https://blog.adafruit.com/2026/12/22/youtuber-leaves-a-macintosh-classic-on-his-roof-for-two-years-and-it-still-turns-on/",
-      "date": "2026-12-22T21:28:58Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
