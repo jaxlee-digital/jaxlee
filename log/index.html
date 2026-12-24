@@ -31,6 +31,8 @@ permalink: /log/
               <h3>{{ e.title }}</h3>
               {% if e.recurring and e.visits %}
                 <time>{{ e.visits | size }} visit{% if e.visits.size != 1 %}s{% endif %}</time>
+              {% elsif e.date_label %}
+                <time>{{ e.date_label }}</time>
               {% elsif e.date %}
                 <time>{{ e.date | date: "%b %-d, %Y" }}</time>
               {% endif %}
@@ -56,7 +58,7 @@ permalink: /log/
           {
             title: {{ e.title | jsonify }},
             url: {{ e.url | relative_url | jsonify }},
-            date: {{ e.date | date: "%b %-d, %Y" | jsonify }},
+            date: {% if e.date_label %}{{ e.date_label | jsonify }}{% else %}{{ e.date | date: "%b %-d, %Y" | jsonify }}{% endif %},
             lat: {{ e.lat }},
             lng: {{ e.lng }},
             cover: {{ e.cover | relative_url | jsonify }},

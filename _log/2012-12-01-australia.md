@@ -6,6 +6,16 @@ date_label: "December 2012"
 image: "/assets/images/log/australia-2012/14-twelve-apostles.jpg"
 cover: /assets/images/log/australia-2012/14-twelve-apostles.jpg
 location: "Melbourne, Portsea and the Grampians, Australia"
+lat: -37.8136
+lng: 144.9631
+route:
+  - { lat: -37.8136, lng: 144.9631, label: "Melbourne" }
+  - { lat: -38.3200, lng: 144.7120, label: "Portsea" }
+  - { lat: -38.6680, lng: 143.7210, label: "Great Ocean Road" }
+  - { lat: -38.6650, lng: 143.1050, label: "The Twelve Apostles" }
+  - { lat: -37.1390, lng: 142.5180, label: "The Grampians" }
+  - { lat: -37.8136, lng: 144.9631, label: "Back to Melbourne" }
+route_note: "Straight lines between the places in the photos, not the actual roads."
 excerpt: "Melbourne, Portsea, the Great Ocean Road and the Grampians. Hostels the whole way."
 ai_models: ["Claude Opus 5.5, Anthropic, via OpenClaw (captions, layout)"]
 facts:
