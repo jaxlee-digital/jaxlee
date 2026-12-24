@@ -14,17 +14,17 @@ permalink: /resumes/sailing/
 
   <blockquote class="pullquote">
     <p>&ldquo;As the (daughter) of a son of a sailor I went out on the sea for adventure.&rdquo;</p>
-    <cite>&mdash; Jimmy Buffett</cite>
+    <cite>Jimmy Buffett</cite>
   </blockquote>
 
   <h2>Education</h2>
   <ul class="resume">
     <li>
-      <strong>Community School of Naples</strong>, Class of 2007 &mdash; Naples, Florida<br>
+      <strong>Community School of Naples</strong>, Class of 2007, Naples, Florida<br>
       Captain of Sailing Team, 2005&ndash;2007
     </li>
     <li>
-      <strong>Eckerd College</strong>, Class of 2011 &mdash; St. Petersburg, Florida<br>
+      <strong>Eckerd College</strong>, Class of 2011, St. Petersburg, Florida<br>
       Major: Computer Science &middot; Varsity Sailing Team, 2007&ndash;2009
     </li>
   </ul>
@@ -32,23 +32,23 @@ permalink: /resumes/sailing/
   <h2>Work experience</h2>
   <ul class="resume">
     <li>
-      <strong>Collier County Parks and Recreation</strong> &mdash; Naples, Florida<br>
+      <strong>Collier County Parks and Recreation</strong>, Naples, Florida<br>
       Sailing Instructor &middot; Summers 2006, 2007
     </li>
     <li>
-      <strong>Colie Sails</strong> &mdash; Point Pleasant, New Jersey<br>
+      <strong>Colie Sails</strong>, Point Pleasant, New Jersey<br>
       Floor worker: cutting covers, splicing lines, rigging, sewing, and other hand work &middot; Summer 2008
     </li>
     <li>
-      <strong>San Diego Yacht Club</strong> &mdash; San Diego, California<br>
+      <strong>San Diego Yacht Club</strong>, San Diego, California<br>
       Sailing Instructor (2009) &middot; Head Sailing Instructor (2010)
     </li>
   </ul>
 
   <h2>Honors &amp; achievements</h2>
   <ul class="resume">
-    <li>Third, 2007 World Championships, International Snipe Class &mdash; Oporto, Portugal</li>
-    <li>Top Woman Sailor, 2006 Snipe Western Hemisphere Championships &mdash; Miami, Florida</li>
+    <li>Third, 2007 World Championships, International Snipe Class, Oporto, Portugal</li>
+    <li>Top Woman Sailor, 2006 Snipe Western Hemisphere Championships, Miami, Florida</li>
     <li>Raced internationally with teams and solo, in boats from Lasers to TP52s</li>
     <li>Newport Bermuda Race, 2014, aboard <em>Westray</em>, a classic wooden yawl</li>
     <li>Captained a 37-foot cruising catamaran around the British Virgin Islands, 2013</li>
@@ -61,10 +61,9 @@ permalink: /resumes/sailing/
     <figcaption>At the helm in the British Virgin Islands, 2013.</figcaption>
   </figure>
 
+  <p><a href="{{ '/log/british-virgin-islands/' | relative_url }}">The British Virgin Islands trip: route, stops and the checkout sail &rarr;</a></p>
+
   <p><a href="{{ '/log/newport-to-bermuda/' | relative_url }}">Photos from the 2014 Newport Bermuda Race aboard <em>Westray</em> &rarr;</a></p>
-
-
-
 
   <h2>Skills</h2>
   <ul class="resume">

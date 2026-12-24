@@ -14,8 +14,8 @@ permalink: /resumes/
   <ul class="resume-list">
     <li class="resume-list__item">
       <a href="{{ '/resumes/consulting/' | relative_url }}">
-        <h2>Consulting &mdash; software &amp; product</h2>
-        <p>Full-stack web, Ruby on Rails, JavaScript frameworks. MVPs, product roadmaps, technical diligence, mentorship. Decade-plus of experience.</p>
+        <h2>Consulting: software &amp; product</h2>
+        <p>Full-stack web, Ruby on Rails, JavaScript frameworks. MVPs, product roadmaps, technical diligence, mentorship. Building web applications since 2012.</p>
       </a>
     </li>
     <li class="resume-list__item">

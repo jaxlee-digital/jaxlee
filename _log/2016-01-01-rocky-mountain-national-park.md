@@ -8,8 +8,10 @@ facts:
     value: "Sometime between 2011 and 2021"
 image: "/assets/images/log/colorado-hiking/sd-meadow-trail.jpg"
 cover: /assets/images/log/colorado-hiking/sd-meadow-trail.jpg
-location: "Rocky Mountain National Park, Colorado"
-excerpt: "Winter trails in Rocky Mountain National Park."
+location: "Rocky Mountain National Park and surrounding areas, Colorado"
+lat: 40.3428
+lng: -105.6836
+excerpt: "Winter trails in Rocky Mountain National Park and the surrounding areas."
 ai_models: ["Claude Opus 5.5, Anthropic, via OpenClaw (captions, layout)"]
 gallery:
   - src: /assets/images/log/colorado-hiking/sd-snowshoe-trail.jpg
@@ -29,4 +31,4 @@ gallery:
     credit_url: "https://stilldavid.com/"
 ---
 
-Winter hikes and snowshoeing in Rocky Mountain National Park.
+Winter hikes and snowshoeing in Rocky Mountain National Park and the surrounding areas.
