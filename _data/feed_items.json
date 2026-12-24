@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-23T23:02:25Z",
+  "updated": "2026-12-24T06:13:13Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Merry Christmascene!",
+      "link": "https://hackaday.com/2026/12/23/merry-christmascene/",
+      "date": "2026-12-24T06:00:38Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How Animal Cells Encode Their Position in the Body",
+      "link": "https://hackaday.com/2026/12/23/how-animal-cells-encode-their-position-in-the-body/",
+      "date": "2026-12-24T03:00:48Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Overengineering a Router to Show off to Friends",
+      "link": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
+      "date": "2026-12-24T00:00:07Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
       "link": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
@@ -65,30 +89,6 @@
       "date": "2026-12-23T13:00:18Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Flying Whale, Some Strings Attached",
-      "link": "https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/",
-      "date": "2026-12-23T12:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Crashing the Bird Feeder Party",
-      "link": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
-      "date": "2026-12-23T09:00:31Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Writing to MiniDiscs From Your Browser in 2026",
-      "link": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
-      "date": "2026-12-23T06:00:29Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
