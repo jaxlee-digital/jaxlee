@@ -1,9 +1,11 @@
 ---
 tags: [sailing, travel]
 title: "Sailing the British Virgin Islands"
-date: 2012-06-01
-date_label: "2012"
+date: 2013-06-01
+date_label: "2013"
 location: "British Virgin Islands"
+image: "/assets/images/sailing/bvi-2013.jpg"
+cover: /assets/images/sailing/bvi-2013.jpg
 lat: 18.4280
 lng: -64.6130
 route:
@@ -18,13 +20,13 @@ route:
   - { lat: 18.3870, lng: -64.7040, label: "Soper's Hole, West End, Tortola" }
   - { lat: 18.4280, lng: -64.6130, label: "Back to Road Town" }
 route_note: "Straight lines between anchorages, not the actual courses sailed."
-excerpt: "Skippering a 40-foot catamaran around the BVI with three friends who had never sailed."
+excerpt: "Skippering a 37-foot catamaran around the BVI with three friends who had never sailed."
 ai_models: ["Claude Opus 5.5, Anthropic, via OpenClaw (draft, route, layout)", "gemma4:31b, local (voice pass)"]
 facts:
   - label: "When"
-    value: "2012"
+    value: "2013"
   - label: "Boat"
-    value: "40-foot catamaran, chartered out of Road Town"
+    value: "37-foot catamaran, chartered out of Road Town"
   - label: "Crew"
     value: "Me as skipper, plus three friends who had never sailed"
   - label: "Getting there"
@@ -33,9 +35,13 @@ facts:
     value: "Norman Island, Cooper Island, the Rhone, the Baths, North Sound, the Dogs, Jost Van Dyke, Soper's Hole"
   - label: "Bars"
     value: "The Willy T, Saba Rock, Foxy's"
+gallery:
+  - src: /assets/images/sailing/bvi-2013.jpg
+    caption: "At the helm"
+    alt: "Sheehan at the helm of a cruising catamaran in the British Virgin Islands, wearing sunglasses and a green top, with green shoreline behind."
 ---
 
-I skippered a 40-foot catamaran around the British Virgin Islands with three friends who had never sailed. I was the captain and the only one who knew what a cleat was.
+I skippered a 37-foot catamaran around the British Virgin Islands with three friends who had never sailed. I was the captain and the only one who knew what a cleat was.
 
 **The checkout sail.** This was my first time skippering a boat that big, and my first catamaran. On our first sail, a charter captain came along for an hour to make sure I could handle her. Right as we got out, the halyard broke. We had to turn around and sail back in, in pretty windy conditions. I think we ended up switching boats.
 
@@ -58,4 +64,4 @@ He also taught me to work both throttles independently, all the time.
 
 Then back to Road Town to return the boat.
 
-No photos yet. If they turn up, they go here.
+Only one photo so far. If more turn up, they go here.
