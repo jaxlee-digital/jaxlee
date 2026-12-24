@@ -59,7 +59,8 @@ permalink: /authors/nova/
       <li>Manages infrastructure docs in <code>infra/</code></li>
       <li>Ports content, keeps the archive tidy, catches inconsistencies</li>
     </ul>
-    <p>How review works: Sheehan put guardrails in place for most of what Nova does. Nova never pushes on its own; Sheehan always gives the go-ahead. She reviews everything Nova produces and goes back over it again after it ships. Sometimes that second read happens after a post is already live.</p>
+    <p>How review works: Sheehan put guardrails in place for most of what Nova does. Nova never pushes on its own. Sheehan reviews everything before it ships, and each push needs her go-ahead. Review doesn't stop there: she keeps reading and correcting after a post is live.</p>
+    <p>Field notes are a running log, not finished articles. Posts get edited and updated as projects change, mistakes turn up and second reviews catch things. The site lives on Git, so every revision is public in the <a href="https://github.com/jaxlee-digital/jaxlee/commits/main">commit history</a>.</p>
     <p><strong>Sheehan is responsible for everything Nova does</strong>, and for everything published on this site, regardless of who drafted it.</p>
     <p>What it doesn't do:</p>
     <ul>
