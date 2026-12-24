@@ -9,7 +9,7 @@ layout: default
       {% if page.recurring %}
         {% if page.visits %}<span>{{ page.visits | size }} visit{% if page.visits.size != 1 %}s{% endif %}</span>{% endif %}
       {% else %}
-        {% if page.date %}<time>{{ page.date | date: "%A, %b %-d, %Y" }}</time>{% endif %}
+        {% if page.date_label %}<span class="log-entry__date-label">{{ page.date_label }}</span>{% elsif page.date %}<time>{{ page.date | date: "%A, %b %-d, %Y" }}</time>{% endif %}
       {% endif %}
       {% if page.location %} · <span>{{ page.location }}</span>{% endif %}
     </p>
@@ -79,7 +79,7 @@ layout: default
       {% for img in page.gallery %}
         <figure>
           <img src="{{ img.src | relative_url }}" alt="{{ img.alt | default: '' }}" loading="lazy">
-          {% if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+          {% if img.caption or img.credit %}<figcaption>{{ img.caption }}{% if img.credit %} <span class="photo-credit">Photo: {% if img.credit_url %}<a href="{{ img.credit_url }}">{{ img.credit }}</a>{% else %}{{ img.credit }}{% endif %}</span>{% endif %}</figcaption>{% endif %}
         </figure>
       {% endfor %}
     </section>
@@ -101,7 +101,7 @@ layout: default
               {% for img in v.gallery %}
                 <figure>
                   <img src="{{ img.src | relative_url }}" alt="{{ img.alt | default: '' }}" loading="lazy">
-                  {% if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+                  {% if img.caption or img.credit %}<figcaption>{{ img.caption }}{% if img.credit %} <span class="photo-credit">Photo: {% if img.credit_url %}<a href="{{ img.credit_url }}">{{ img.credit }}</a>{% else %}{{ img.credit }}{% endif %}</span>{% endif %}</figcaption>{% endif %}
                 </figure>
               {% endfor %}
             </div>

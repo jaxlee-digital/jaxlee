@@ -14,7 +14,7 @@
     <div class="post-card__body">
       <p class="post-card__meta">
         <time class="post-card__date" datetime="{{ post.date | date_to_xmlschema }}">
-          {{ post.date | date: "%Y.%m.%d" }}
+          {% if post.date_label %}{{ post.date_label }}{% else %}{{ post.date | date: "%Y.%m.%d" }}{% endif %}
         </time>
         {% if post.collection == "log" %}<span class="post-card__badge">Log</span>{% endif %}
       </p>

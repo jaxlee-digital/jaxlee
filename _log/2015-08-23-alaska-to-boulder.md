@@ -37,27 +37,53 @@ facts:
   - label: "Through"
     value: "Chicken, Dawson City, Skagway, the Alaska Highway, Jasper, Banff, Montana, Yellowstone and the Tetons"
 gallery:
-  - src: /assets/images/log/alaska-to-boulder/01-on-our-way.jpg
-    caption: "On our way, Alaska, August 23"
-    alt: "Sheehan and a friend with backpacks, setting out"
+  - src: /assets/images/log/alaska-to-boulder/sd-planning-the-route.jpg
+    caption: "Planning the route"
+    alt: "Sheehan studying a map of Alaska spread across a kitchen table"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/02-hitching-to-glennallen.jpg
     caption: "Hitching to Glennallen"
     alt: "Sheehan in a straw hat and plaid shirt on the roadside, thumb out, holding a cardboard sign that reads Glenn Allen"
-  - src: /assets/images/log/alaska-to-boulder/03-found-the-truck.jpg
-    caption: "Found the truck"
-    alt: "Sheehan and a friend smiling in the cab of a pickup"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-glacier-overlook.jpg
+    caption: "Matanuska Glacier overlook"
+    alt: "Sheehan in a sun hat at an overlook, fall color and a glacier valley behind her"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-with-the-truck.jpg
+    caption: "With the truck"
+    alt: "Sheehan beside a white pickup with a black topper and a red gas can on the roof"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/04-chicken.jpg
     caption: "Chicken, Alaska"
     alt: "The Chicken Creek Cafe, a small wooden building"
   - src: /assets/images/log/alaska-to-boulder/05-the-setup.jpg
     caption: "The setup"
     alt: "A tent and a pickup by a campfire at dusk"
+  - src: /assets/images/log/alaska-to-boulder/sd-campfire.jpg
+    caption: "Campfire"
+    alt: "A campfire at dusk, someone in a plaid shirt holding a bottle of whiskey"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/06-the-perfect-spot.jpg
     caption: "The perfect spot"
     alt: "Sunset over a calm lake"
   - src: /assets/images/log/alaska-to-boulder/07-good-morning.jpg
     caption: "Good morning"
     alt: "A camp pot of breakfast by a lake"
+  - src: /assets/images/log/alaska-to-boulder/sd-open-road.jpg
+    caption: "The open road"
+    alt: "An empty highway through fall color toward cloud-wrapped mountains"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-lake-island.jpg
+    caption: "Toward Skagway"
+    alt: "A deep blue lake with a small island below snow-dusted mountains"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/08-entering-skagway.jpg
     caption: "Entering Skagway"
     alt: "A blue lake between forested mountains"
@@ -70,33 +96,71 @@ gallery:
   - src: /assets/images/log/alaska-to-boulder/11-the-truck.jpg
     caption: "The truck"
     alt: "A pickup with a red gas can on a gravel road"
-  - src: /assets/images/log/alaska-to-boulder/12-fisherman-dave.jpg
-    caption: "Fisherman Dave"
-    alt: "A man fishing in a wide river"
   - src: /assets/images/log/alaska-to-boulder/13-bridge-camping.jpg
     caption: "Bridge camping"
     alt: "A steel bridge over a river near camp"
-  - src: /assets/images/log/alaska-to-boulder/14-morning-coffee.jpg
-    caption: "Morning coffee"
-    alt: "Sheehan and a friend with coffee mugs by the water"
   - src: /assets/images/log/alaska-to-boulder/15-liard-hot-springs.jpg
     caption: "Liard Hot Springs, British Columbia"
     alt: "Clear hot springs pool beside a wooden boardwalk"
+  - src: /assets/images/log/alaska-to-boulder/sd-riverbank.jpg
+    caption: "On the riverbank"
+    alt: "Sheehan in a beanie and plaid shirt standing on rocks above a wide river lined with spruce"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-glacial-river.jpg
+    caption: "Glacial river"
+    alt: "A turquoise river winding past gravel bars and golden trees below a mountain"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/16-mount-robson.jpg
     caption: "Mount Robson, British Columbia"
     alt: "Snow-capped Mount Robson above the forest"
-  - src: /assets/images/log/alaska-to-boulder/17-rockies-selfie.jpg
-    caption: "Canadian Rockies selfie"
-    alt: "Sheehan and a friend in sunglasses on a mountain trail"
-  - src: /assets/images/log/alaska-to-boulder/18-backpacking-rockies.jpg
-    caption: "Backpacking the Canadian Rockies"
-    alt: "A hiker with a big pack on a mountain trail"
+  - src: /assets/images/log/alaska-to-boulder/sd-skyline-pack.jpg
+    caption: "Skyline Trail, Jasper"
+    alt: "Sheehan from behind with a big blue pack and orange sleeping bag on a forest trail"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-skyline-filtering-water.jpg
+    caption: "Filtering water, Skyline Trail"
+    alt: "Sheehan crouched by a meadow stream, pumping water through a filter"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-skyline-view.jpg
+    caption: "Above the treeline"
+    alt: "Sheehan from behind in a purple hood, looking over alpine slopes toward distant peaks"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-skyline-plank-bridge.jpg
+    caption: "Crossing a creek"
+    alt: "Sheehan in a purple jacket crossing a plank bridge over a creek in an alpine meadow"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-skyline-alpine-valley.jpg
+    caption: "Skyline Trail, Jasper"
+    alt: "A lone hiker in a purple jacket on a trail through a wide alpine valley"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-food-hang.jpg
+    caption: "Hanging the food"
+    alt: "Food bags hung on cables between tall trees at a backcountry campsite"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
+  - src: /assets/images/log/alaska-to-boulder/sd-banff.jpg
+    caption: "Banff, Alberta"
+    alt: "Banff Avenue under cloudy skies with Cascade Mountain behind the town"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/19-saving-beartooth.jpg
     caption: "Saving Beartooth, Montana"
     alt: "A helicopter flying over a hazy wildfire area"
   - src: /assets/images/log/alaska-to-boulder/20-beartooth-helicopter.jpg
     caption: "Saving Beartooth, Montana"
     alt: "A firefighting helicopter carrying a water bucket"
+  - src: /assets/images/log/alaska-to-boulder/sd-beartooth-water-drop.jpg
+    caption: "Saving Beartooth, Montana"
+    alt: "A firefighting helicopter dipping its bucket into a river below dry hills"
+    credit: "stilldavid.com"
+    credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/alaska-to-boulder/21-grand-tetons.jpg
     caption: "The Grand Tetons, Wyoming"
     alt: "The Teton range rising over sagebrush flats"
