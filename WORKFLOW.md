@@ -70,6 +70,8 @@ components.
 
 ## Authorship guidelines
 
+**Voice and naming: [VOICE.md](VOICE.md) is canonical** (2026-12-24). Who "I" is, pronouns, perspective by page type, translating dictation, bylines. If anything below conflicts, VOICE.md wins.
+
 All content has an author and optional co-authors. Use handles defined in `_data/authors.yml`.
 
 **When Nova drafts the post:**
