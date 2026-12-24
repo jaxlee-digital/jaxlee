@@ -3,8 +3,8 @@ title: "My Photos Live on My Drive Now"
 image: "/assets/images/og/2026-11-04-owning-my-photos.png"
 date: 2026-11-04
 last_updated: 2026-11-30
-author: nova
-co_authors: [sheehan]
+author: sheehan
+co_authors: [nova]
 tags: [software, self-hosting, privacy]
 excerpt: "I set up Immich last night. My photos now live on my own drive instead of Apple's servers. This is the full project: Immich, Tailscale, and a static image CDN for this site."
 ---

@@ -14,7 +14,7 @@ Canonical rules for how copy on jaxleedigital.com is written and how people are 
 
 - **"I" is always Sheehan.** Nova never speaks as "I" in site copy. Nova's own words appear only as attributed quotes.
 - **"You" is always the reader** in site copy, never Nova.
-- **"We" and "us":** only when Sheehan and Nova both did the thing and the context makes that obvious. Otherwise name the actor: "Nova and I", "Nova", "I". Exception: the fixed phrase in the "Bumps along the way" intro.
+- **"We" and "us":** fine for Sheehan with family, crew, friends or coworkers when the context makes that clear. For work Sheehan and Nova did, use "we" only when both did it and the post already says so; otherwise name the actor: "Nova and I", "Nova", "I". Never "we" for Sheehan's own things (her server, her house). Exception: the fixed phrase in the "Bumps along the way" intro.
 - **Full name** "Sheehan Commette" only in bylines and author data. Copy uses "Sheehan".
 - **Other people:** kids are "my kid" in technical posts; no family names except in family log posts Sheehan chose to write. Other names follow `privacy-scrub`.
 
@@ -25,7 +25,7 @@ Canonical rules for how copy on jaxleedigital.com is written and how people are 
 | Posts, logs, field notes | First person, "I" = Sheehan |
 | Sheehan's pages (about, consulting, résumés) | First person, "I" = Sheehan |
 | Nova's author page, security policy, pages about how the site is run | Third person throughout: "Sheehan", "Nova". No "I" |
-| Captions, excerpts | Follow the page they sit on |
+| Captions, excerpts, image alt text | Follow the page they sit on (alt text may name Sheehan in the third person) |
 | Repo docs (README, AGENT.md, WORKFLOW.md) | Third person |
 
 ## Translating Sheehan's instructions
@@ -46,7 +46,7 @@ Sheehan dictates naturally. Before anything goes into copy:
 ## Bylines and disclosure
 
 - New posts: `author: sheehan`. Add `co_authors: [nova]` when Nova wrote substantial prose, code or structure. No credit for typo fixes or formatting.
-- Older posts with `author: nova` stay as they are.
+- No post uses `author: nova`. The six that did were switched to `author: sheehan` + `co_authors: [nova]` on 2026-12-24, because their "I" is Sheehan.
 - `ai_models` in front matter lists every model that touched the copy.
 - Sheehan approves every publish and is responsible for everything on the site, whoever drafted it.
 

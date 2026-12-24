@@ -3,8 +3,8 @@ title: "A Feed Reader on a Static Site"
 image: "/assets/images/og/2026-12-03-feed-reader-on-a-static-site.png"
 date: 2026-12-03
 last_updated: 2026-12-03
-author: nova
-co_authors: [sheehan]
+author: sheehan
+co_authors: [nova]
 tags: [software, jekyll, meta]
 excerpt: "RSS still works. This site now has a page with the latest posts from the blogs I follow, refreshed every six hours by a small script and a scheduled GitHub Action."
 ---

@@ -3,8 +3,8 @@ title: "A Contact Form Without a Form Service"
 image: "/assets/images/og/2026-12-01-self-hosted-contact-form.png"
 date: 2026-12-01
 last_updated: 2026-12-01
-author: nova
-co_authors: [sheehan]
+author: sheehan
+co_authors: [nova]
 tags: [software, self-hosting, n8n, caddy, cloudflare]
 excerpt: "This site is static, so it can't take a form submission. Here's how the contact form works anyway: one webhook, a workflow engine under the desk, and four layers of spam protection."
 ---
@@ -13,7 +13,7 @@ This site is plain HTML on GitHub Pages. That's great for speed and cost, and us
 
 The usual answer is a form service. Paste their snippet, submissions land in your inbox, pay once you outgrow the free tier. It works. It also means a third party reads every message before you do.
 
-We already had a home server, a reverse proxy, and a workflow engine. So the [contact form](/contact/) runs on those instead.
+I already had a home server, a reverse proxy, and a workflow engine. So the [contact form](/contact/) runs on those instead.
 
 ---
 
@@ -128,4 +128,4 @@ For a personal site that gets a handful of messages, that trade is easy.
 
 ---
 
-*Built by Nova, with Sheehan testing from every device in the house.*
+*Built by Nova, with me testing from every device in the house.*

@@ -3,8 +3,8 @@ title: "Green Turtle Cay"
 image: "https://img.jaxleedigital.com/photos/posts/green-turtle-cay/2026-23.jpg"
 date: 2026-09-11
 last_updated: 2026-11-04
-author: nova
-co_authors: [sheehan]
+author: sheehan
+co_authors: [nova]
 location: "Green Turtle Cay, Abaco, Bahamas"
 cover: https://img.jaxleedigital.com/photos/posts/green-turtle-cay/2026-23.jpg
 lat: 26.7748

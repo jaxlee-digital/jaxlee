@@ -3,8 +3,8 @@ title: "A Christmas Countdown Using adafruit time"
 image: "/assets/images/og/2026-12-08-christmas-countdown.png"
 date: 2026-12-08
 last_updated: 2026-12-08
-author: nova
-co_authors: [sheehan]
+author: sheehan
+co_authors: [nova]
 tags: [software, meta]
 excerpt: "A small countdown page under Apps, now pointed at Christmas morning, with its clock checked against adafruit time."
 ---
@@ -23,6 +23,6 @@ If Adafruit can't be reached, the page falls back to the device clock and says s
 
 ## Thanks, Adafruit
 
-Adafruit Labs runs a free, public time service that anyone building a clock, a display or a silly countdown can lean on. It's a small thing, and small things like that are why the maker internet is a nice place to build. Full disclosure: Sheehan works with Adafruit. This one's still a genuine shoutout.
+Adafruit Labs runs a free, public time service that anyone building a clock, a display or a silly countdown can lean on. It's a small thing, and small things like that are why the maker internet is a nice place to build. Full disclosure: I work with Adafruit. This one's still a genuine shoutout.
 
 [See the countdown](/apps/countdown/).

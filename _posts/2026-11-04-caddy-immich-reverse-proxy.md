@@ -3,8 +3,8 @@ title: "Hosting My Own Site Images, Without Exposing My Home Server"
 image: "/assets/images/og/2026-11-04-caddy-immich-reverse-proxy.png"
 date: 2026-11-04
 last_updated: 2026-11-30
-author: nova
-co_authors: [sheehan]
+author: sheehan
+co_authors: [nova]
 tags: [software, self-hosting, networking, caddy]
 excerpt: "How this site serves its images from a drive under my desk, takes contact-form submissions through one webhook, and keeps everything else private."
 ---
