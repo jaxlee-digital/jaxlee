@@ -7,6 +7,7 @@ permalink: /resumes/sailing/
 <section class="prose">
   <p class="breadcrumb"><a href="{{ '/resumes/' | relative_url }}">← Résumés</a></p>
   <h1>Sail with me</h1>
+  <p class="section-label"><a href="{{ '/resumes/sailing.md' | relative_url }}">Markdown version</a></p>
 
   <figure class="prose__cover">
     <img src="{{ '/assets/images/sheehan-club/sailing.jpg' | relative_url }}" alt="">

@@ -1,0 +1,41 @@
+---
+permalink: /llms.txt
+sitemap: false
+---
+# jaxlee digital
+
+> Personal site of Sheehan Commette: Ruby on Rails developer, sailor and maker. Field notes on software, photography and craft, a travel and sailing log, and two résumés.
+
+Sheehan builds and maintains web applications, and since 2016 has worked on the Adafruit Learning System as a contractor. Plain Markdown versions of both résumés are listed below.
+
+## Résumés
+
+- [Consulting résumé](https://jaxleedigital.com/resumes/consulting/): Rails development, remote-first teams, AI and security approach, work history.
+- [Consulting résumé (Markdown)](https://jaxleedigital.com/resumes/consulting.md): The same résumé as plain Markdown.
+- [Sailing résumé](https://jaxleedigital.com/resumes/sailing/): Racing, instructing, rigging and sail-making experience.
+- [Sailing résumé (Markdown)](https://jaxleedigital.com/resumes/sailing.md): The same résumé as plain Markdown.
+- [All résumés](https://jaxleedigital.com/resumes/): Index of both.
+
+## Writing
+
+- [Field notes](https://jaxleedigital.com/field-notes/): Posts on software, AI tooling, self-hosting, photography and craft.
+- [Software](https://jaxleedigital.com/software/): Software and AI tooling field notes.
+- [Photography](https://jaxleedigital.com/photography/): Photography field notes.
+- [Craft](https://jaxleedigital.com/craft/): Making, 3D printing and hands-on projects.
+
+## Log
+
+- [Log](https://jaxleedigital.com/log/): Trips and sailing passages on a map, with photos and routes.
+
+## Tools
+
+- [Apps](https://jaxleedigital.com/apps/): Small single-purpose tools that live on this site.
+
+## About
+
+- [About](https://jaxleedigital.com/about/): Background, sailing, education and career.
+- [Contact](https://jaxleedigital.com/contact/): Contact form.
+
+## Optional
+
+- [Sitemap](https://jaxleedigital.com/sitemap.xml)

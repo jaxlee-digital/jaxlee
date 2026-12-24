@@ -7,6 +7,7 @@ permalink: /resumes/consulting/
 <section class="prose">
   <p class="breadcrumb"><a href="{{ '/resumes/' | relative_url }}">← Résumés</a></p>
   <h1>Consulting</h1>
+  <p class="section-label"><a href="{{ '/resumes/consulting.md' | relative_url }}">Markdown version</a></p>
 
   <figure class="prose__cover">
     <img src="{{ '/assets/images/consulting/desk.jpg' | relative_url }}" alt="My desk: two monitors, a split keyboard with a mouse on each side, and a cutting mat in the middle">
