@@ -1,5 +1,4 @@
 ---
-published: false
 tags: [photography]
 title: "Rocky Mountain National Park"
 date: 2016-01-01
@@ -20,12 +19,12 @@ gallery:
     credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/colorado-hiking/sd-meadow-trail.jpg
     caption: "Through the meadow"
-    alt: "A hiker in a maroon jacket and green pack on a trail through golden grass toward snowy peaks"
+    alt: "Sheehan in a maroon jacket and green pack on a trail through golden grass toward snowy peaks"
     credit: "stilldavid.com"
     credit_url: "https://stilldavid.com/"
   - src: /assets/images/log/colorado-hiking/sd-snowy-peaks.jpg
     caption: "Looking up the valley"
-    alt: "A hiker in a beanie with snowshoes strapped to a green pack, facing snowy mountains"
+    alt: "Sheehan in a beanie with snowshoes strapped to a green pack, facing snowy mountains"
     credit: "stilldavid.com"
     credit_url: "https://stilldavid.com/"
 ---
