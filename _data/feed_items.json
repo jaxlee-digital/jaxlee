@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-24T06:13:13Z",
+  "updated": "2026-12-24T13:59:42Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+      "link": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+      "date": "2026-12-24T12:00:43Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Fixture Based 3D Printing for No Supports",
+      "link": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+      "date": "2026-12-24T09:00:07Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "From the mail bag…",
+      "link": "https://blog.adafruit.com/2026/12/24/from-the-mail-bag-819/",
+      "date": "2026-12-24T06:30:24Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Merry Christmascene!",
       "link": "https://hackaday.com/2026/12/23/merry-christmascene/",
@@ -39,22 +63,6 @@
       "title": "FLOSS Weekly Episode 886: You Got Bruced",
       "link": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
       "date": "2026-12-23T19:30:19Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "2026 Supercon Talks: Thin Films for Science",
-      "link": "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/",
-      "date": "2026-12-23T18:00:36Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Beating Minecraft via LLM",
-      "link": "https://hackaday.com/2026/12/23/beating-minecraft-via-llm/",
-      "date": "2026-12-23T15:00:35Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
@@ -127,14 +135,6 @@
       "title": "YouTuber leaves a Macintosh Classic on his roof for two years, and it still turns on",
       "link": "https://blog.adafruit.com/2026/12/22/youtuber-leaves-a-macintosh-classic-on-his-roof-for-two-years-and-it-still-turns-on/",
       "date": "2026-12-22T21:28:58Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "3D printing the FDM version of wax audio cylinders",
-      "link": "https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
-      "date": "2026-12-22T21:18:53Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
