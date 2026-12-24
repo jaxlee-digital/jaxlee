@@ -8,7 +8,8 @@ layout: default
 
   <ul class="archive__list">
     {% assign has_posts = false %}
-    {% for post in site.posts %}
+    {% assign tagged = site.posts | concat: site.log | sort: "date" | reverse %}
+    {% for post in tagged %}
       {% if post.tags contains page.tag %}
         {% assign has_posts = true %}
         <li>

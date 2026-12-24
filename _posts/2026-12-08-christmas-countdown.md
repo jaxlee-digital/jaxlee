@@ -6,7 +6,7 @@ last_updated: 2026-12-08
 author: sheehan
 co_authors: [nova]
 ai_models: ["Claude, Anthropic, via OpenClaw (draft and editing; exact version not recorded)"]
-tags: [software, meta]
+tags: [tech, software, meta]
 excerpt: "A small countdown page under Apps, now pointed at Christmas morning, with its clock checked against adafruit time."
 ---
 

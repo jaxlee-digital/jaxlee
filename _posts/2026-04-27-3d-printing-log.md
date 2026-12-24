@@ -6,7 +6,7 @@ last_updated: 2026-12-18 11:45:00 -0500
 ai_models: ["Claude Opus 5.5 (draft)", "gemma4:31b, local (voice pass)"]
 author: sheehan
 co_authors: [nova]
-tags: [craft, 3d-printing]
+tags: [craft, 3d-printing, tech]
 excerpt: "Running log of prints off the Bambu Lab A1 mini."
 cover: /assets/images/craft/desk-2026-05-14.jpg
 hero: /assets/images/craft/desk-2026-05-14.jpg

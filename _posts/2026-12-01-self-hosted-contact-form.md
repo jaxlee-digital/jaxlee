@@ -6,7 +6,7 @@ last_updated: 2026-12-01
 author: sheehan
 co_authors: [nova]
 ai_models: ["Claude, Anthropic, via OpenClaw (draft and editing; exact version not recorded)"]
-tags: [software, self-hosting, n8n, caddy, cloudflare]
+tags: [tech, software, self-hosting, n8n, caddy, cloudflare]
 excerpt: "This site is static, so it can't take a form submission. Here's how the contact form works anyway: one webhook, a workflow engine under the desk, and four layers of spam protection."
 ---
 

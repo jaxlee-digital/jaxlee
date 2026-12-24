@@ -1,4 +1,5 @@
 ---
+tags: [photography]
 title: "Cabbage Key"
 image: "/assets/images/log/2026-05-16-cabbage-key/00-arrival.jpg"
 date: 2026-05-16

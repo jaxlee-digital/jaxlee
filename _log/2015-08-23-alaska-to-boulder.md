@@ -1,9 +1,10 @@
 ---
+tags: [photography, travel]
 title: "Alaska to Boulder"
-image: "/assets/images/log/alaska-to-boulder/16-mount-robson.jpg"
+image: "/assets/images/log/alaska-to-boulder/21-grand-tetons.jpg"
 location: "Alaska to Boulder, Colorado"
 date: 2015-08-23
-cover: /assets/images/log/alaska-to-boulder/16-mount-robson.jpg
+cover: /assets/images/log/alaska-to-boulder/21-grand-tetons.jpg
 lat: 40.0150
 lng: -105.2705
 route:
@@ -39,9 +40,9 @@ gallery:
   - src: /assets/images/log/alaska-to-boulder/01-on-our-way.jpg
     caption: "On our way, Alaska, August 23"
     alt: "Sheehan and a friend with backpacks, setting out"
-  - src: /assets/images/log/alaska-to-boulder/02-to-glennallen.jpg
+  - src: /assets/images/log/alaska-to-boulder/02-hitching-to-glennallen.jpg
     caption: "Hitching to Glennallen"
-    alt: "A friend on the roadside holding a cardboard sign"
+    alt: "Sheehan in a straw hat and plaid shirt on the roadside, thumb out, holding a cardboard sign that reads Glenn Allen"
   - src: /assets/images/log/alaska-to-boulder/03-found-the-truck.jpg
     caption: "Found the truck"
     alt: "Sheehan and a friend smiling in the cab of a pickup"

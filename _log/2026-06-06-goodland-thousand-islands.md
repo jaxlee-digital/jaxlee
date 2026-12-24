@@ -1,4 +1,5 @@
 ---
+tags: [photography]
 title: "Goodland and the Thousand Islands"
 image: "/assets/images/log/2026-06-06-goodland-thousand-islands/04-goodland-marina.jpg"
 date: 2026-06-06

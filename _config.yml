@@ -37,13 +37,14 @@ plugins:
 
 # Feed configuration (jekyll-feed)
 # Main feed: /feed.xml
-# Per-tag feeds: /feed/by_tag/photography.xml, /feed/by_tag/software.xml, /feed/by_tag/craft.xml
+# Per-tag feeds: /feed/by_tag/photography.xml, /feed/by_tag/software.xml, /feed/by_tag/tech.xml, /feed/by_tag/craft.xml
 feed:
   posts_limit: 20
   excerpt_only: false
   tags:
     - photography
     - software
+    - tech
     - craft
 
 paginate: 10

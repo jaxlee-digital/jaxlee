@@ -4,7 +4,7 @@ image: "/assets/images/og/2026-04-16-dygma-defy-review.png"
 date: 2026-04-16
 last_updated: 2026-04-16
 author: sheehan
-tags: [hardware, keyboards, review]
+tags: [tech, hardware, keyboards, review]
 ---
 
 I have been using the [Dygma Defy](https://dygma.com/products/dygma-defy) for a while now and wanted to share my thoughts.

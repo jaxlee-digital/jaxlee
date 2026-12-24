@@ -6,7 +6,7 @@ last_updated: 2026-05-15
 author: sheehan
 co_authors: [nova]
 ai_models: ["Claude Opus 4.7, Anthropic, via OpenClaw (adaptation and editing)"]
-tags: [house]
+tags: [house, craft]
 cover: /assets/images/house/work-desk-refresh/finished.jpg
 excerpt: "Restained tabletop, paint-washed light, new mitered skirt to hide the cables."
 canonical_url: https://adafruit-playground.com/u/Sheehan/pages/work-desk-refresh

@@ -6,7 +6,7 @@ last_updated: 2026-12-03
 author: sheehan
 co_authors: [nova]
 ai_models: ["Claude, Anthropic, via OpenClaw (draft and editing; exact version not recorded)"]
-tags: [software, jekyll, meta]
+tags: [tech, software, jekyll, meta]
 excerpt: "RSS still works. This site now has a page with the latest posts from the blogs I follow, refreshed every six hours by a small script and a scheduled GitHub Action."
 ---
 

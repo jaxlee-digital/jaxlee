@@ -1,4 +1,5 @@
 ---
+tags: [photography, travel, sailing]
 title: "Newport to Bermuda"
 image: "/assets/images/sailing/bermuda-2014/09-under-sail.jpg"
 location: "Newport, Rhode Island to Bermuda"

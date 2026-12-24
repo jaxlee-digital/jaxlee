@@ -6,7 +6,7 @@ last_updated: 2026-11-30
 author: sheehan
 co_authors: [nova]
 ai_models: ["Claude, Anthropic, via OpenClaw (draft and editing; exact version not recorded)"]
-tags: [software, self-hosting, networking, caddy]
+tags: [tech, software, self-hosting, networking, caddy]
 excerpt: "How this site serves its images from a drive under my desk, takes contact-form submissions through one webhook, and keeps everything else private."
 ---
 

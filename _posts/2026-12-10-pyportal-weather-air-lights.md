@@ -5,7 +5,7 @@ date: 2026-12-10
 last_updated: 2026-12-15 13:15:00 -0500
 author: sheehan
 co_authors: [nova]
-tags: [hardware, circuitpython, adafruit, 3d-printing]
+tags: [tech, hardware, circuitpython, adafruit, 3d-printing, craft]
 ai_models: ["Claude Opus 5.5 (draft, code, enclosure design)"]
 excerpt: "A PyPortal weather screen, a FunHouse air-quality hub and an LED strip that glows with the weather, built in an afternoon from parts I already had. With a printable house to put it in."
 cover: https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/desk-glow.jpg
