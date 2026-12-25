@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-25T13:55:10Z",
+  "updated": "2026-12-25T22:59:19Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/",
+      "date": "2026-12-25T22:15:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Build Some Circuit Playground Christmas Trees",
+      "link": "https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/",
+      "date": "2026-12-25T21:00:44Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "It’s a Christmas E-ink Bauble Miracle!",
+      "link": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+      "date": "2026-12-25T21:00:07Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+      "link": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
+      "date": "2026-12-25T18:00:25Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
+      "link": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+      "date": "2026-12-25T15:00:49Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
       "link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
@@ -36,28 +76,12 @@
       "tag": "electronics"
     },
     {
-      "title": "C-Portify: USB-B Replacement That Fits",
-      "link": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
-      "date": "2026-12-25T00:00:03Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
-      "link": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
-      "date": "2026-12-24T21:00:10Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "3D Printer Music Just in Time for the Holidays",
-      "link": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
-      "date": "2026-12-24T19:30:28Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
+      "title": "Merry Ruby Christmas",
+      "link": "https://rubyonrails.org/2026/12/25/this-week-in-rails",
+      "date": "2026-12-25T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
     },
     {
       "title": "NORAD Santa Tracker",
@@ -119,22 +143,6 @@
       "title": "Speeding up I/O-bound Python: from sequential loops to production-ready asyncio",
       "link": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
       "date": "2026-12-22T21:59:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Farey fractions create beautiful fractal images",
-      "link": "https://blog.adafruit.com/2026/12/22/farey-fractions-create-beautiful-fractal-images/",
-      "date": "2026-12-22T21:51:31Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open City: a 2.5D open-city game on the ESP32-S3",
-      "link": "https://blog.adafruit.com/2026/12/22/open-city-a-2-5d-open-city-game-on-the-esp32-s3/",
-      "date": "2026-12-22T21:44:34Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
@@ -250,14 +258,6 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
-    },
-    {
-      "title": "This Week in Rails: November 6, 2026",
-      "link": "https://rubyonrails.org/2026/11/6/this-week-in-rails",
-      "date": "2026-11-06T00:00:00Z",
-      "source": "Ruby on Rails",
-      "source_url": "https://rubyonrails.org/",
-      "tag": "rails"
     },
     {
       "title": "Meet the Fleet: Six Teams Set to Battle for the BVI Championship",
