@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-25T06:10:28Z",
+  "updated": "2026-12-25T13:55:10Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+      "link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+      "date": "2026-12-25T12:00:48Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Experimental Demonstration of Electron–Photon Entanglement",
+      "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+      "date": "2026-12-25T09:00:01Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Clamshell iBook G3 Gets Display Upgrade",
+      "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+      "date": "2026-12-25T06:00:03Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Extracting Time From Broadcast TV",
       "link": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
@@ -41,30 +65,6 @@
       "date": "2026-12-24T17:15:17Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "First STEM Project: Two Coils, One Transistor, No Soldering",
-      "link": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
-      "date": "2026-12-24T16:30:51Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
-      "link": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
-      "date": "2026-12-24T15:00:25Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
-      "link": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
-      "date": "2026-12-24T12:00:43Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
