@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-24T22:59:31Z",
+  "updated": "2026-12-25T06:10:28Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Extracting Time From Broadcast TV",
+      "link": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
+      "date": "2026-12-25T03:00:25Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "C-Portify: USB-B Replacement That Fits",
+      "link": "https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+      "date": "2026-12-25T00:00:03Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "One of the Last CRT Televisions, Modded with European SCART Flair",
       "link": "https://hackaday.com/2026/12/24/one-of-the-last-crt-televisions-modded-with-european-scart-flair/",
@@ -52,27 +68,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Fixture Based 3D Printing for No Supports",
-      "link": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
-      "date": "2026-12-24T09:00:07Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "From the mail bag…",
       "link": "https://blog.adafruit.com/2026/12/24/from-the-mail-bag-819/",
       "date": "2026-12-24T06:30:24Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Merry Christmascene!",
-      "link": "https://hackaday.com/2026/12/23/merry-christmascene/",
-      "date": "2026-12-24T06:00:38Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
