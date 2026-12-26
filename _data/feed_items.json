@@ -1,13 +1,56 @@
 {
-  "updated": "2026-12-26T13:14:23Z",
-  "count": 47,
-  "errors": [
-    {
-      "name": "Aaron Patterson",
-      "error": "URLError"
-    }
-  ],
+  "updated": "2026-12-26T21:55:34Z",
+  "count": 57,
+  "errors": [],
   "items": [
+    {
+      "title": "The History of Boxing Day",
+      "link": "https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/",
+      "date": "2026-12-26T21:00:51Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open Source, Modern Vehicle Tracking",
+      "link": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
+      "date": "2026-12-26T21:00:22Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Excuse Me While I Boot My Font",
+      "link": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
+      "date": "2026-12-26T18:00:07Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Turning an ESP32 into a software-defined radio",
+      "link": "https://blog.adafruit.com/2026/12/26/turning-an-esp32-into-a-software-defined-radio/",
+      "date": "2026-12-26T15:14:47Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
+      "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
+      "date": "2026-12-26T15:00:40Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/26/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-26/",
+      "date": "2026-12-26T14:17:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Improving Atari Video Output By Several Decades",
       "link": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
@@ -41,14 +84,6 @@
       "tag": "electronics"
     },
     {
-      "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
-      "link": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
-      "date": "2026-12-26T00:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/",
       "date": "2026-12-25T22:15:00Z",
@@ -62,22 +97,6 @@
       "date": "2026-12-25T21:00:44Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "It’s a Christmas E-ink Bauble Miracle!",
-      "link": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
-      "date": "2026-12-25T21:00:07Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
-      "link": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
-      "date": "2026-12-25T18:00:25Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -124,30 +143,6 @@
       "title": "NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3",
       "link": "https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/",
       "date": "2026-12-23T13:15:35Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW PRODUCTS – Various USB Plugs to 4-pin XH 2.5mm Cables",
-      "link": "https://blog.adafruit.com/2026/12/23/new-products-various-usb-plugs-to-4-pin-xh-2-5mm-cables/",
-      "date": "2026-12-23T13:00:18Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/22/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-22/",
-      "date": "2026-12-22T22:14:03Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Speeding up I/O-bound Python: from sequential loops to production-ready asyncio",
-      "link": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
-      "date": "2026-12-22T21:59:08Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
@@ -297,6 +292,14 @@
       "tag": "rails"
     },
     {
+      "title": "Static Analysis for the Uninitialized",
+      "link": "https://tenderlovemaking.com/2026/10/18/static-analysis-for-the-uninitialized/",
+      "date": "2026-10-19T03:20:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
       "title": "Redundancy is the engine of progress",
       "link": "https://world.hey.com/dhh/redundancy-is-the-engine-of-progress-76499402",
       "date": "2026-10-07T08:01:15Z",
@@ -335,6 +338,14 @@
       "source": "Sailing World",
       "source_url": "https://www.sailingworld.com/",
       "tag": "sailing"
+    },
+    {
+      "title": "What a time to be alive",
+      "link": "https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/",
+      "date": "2026-09-12T00:02:11Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
     },
     {
       "title": "US SailGP Victorious in Valencia For Second Season Win",
@@ -382,6 +393,70 @@
       "date": "2026-07-16T19:15:59Z",
       "source": "DHH",
       "source_url": "https://world.hey.com/dhh",
+      "tag": "rails"
+    },
+    {
+      "title": "Detecting Full Table Scans With SQLite",
+      "link": "https://tenderlovemaking.com/2026/07/15/detecting-full-table-scans-with-sqlite/",
+      "date": "2026-07-15T15:26:22Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Rails Security, AI, and IBB",
+      "link": "https://tenderlovemaking.com/2026/05/06/rails-security-ai-and-ibb/",
+      "date": "2026-05-06T17:31:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Bainbridge Island Mochi Tsuki",
+      "link": "https://tenderlovemaking.com/shots/2026-01-19-bainbridge-island-mochi-tsuki/",
+      "date": "2026-01-19T23:18:23Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Pixoo64 Ruby Client",
+      "link": "https://tenderlovemaking.com/2026/01/01/pixoo64-ruby-client/",
+      "date": "2026-01-02T03:17:26Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Cat Pics",
+      "link": "https://tenderlovemaking.com/shots/2025-12-30-cat-pics/",
+      "date": "2025-12-31T02:00:58Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Can Bundler Be as Fast as uv?",
+      "link": "https://tenderlovemaking.com/2025/12/29/can-bundler-be-as-fast-as-uv/",
+      "date": "2025-12-29T20:26:00Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Happy Holidays",
+      "link": "https://tenderlovemaking.com/shots/2025-12-22-happy-holidays/",
+      "date": "2025-12-23T00:01:02Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
+      "tag": "rails"
+    },
+    {
+      "title": "Seattle Waterfront",
+      "link": "https://tenderlovemaking.com/shots/2025-12-16-seattle-waterfront/",
+      "date": "2025-12-17T00:49:54Z",
+      "source": "Aaron Patterson",
+      "source_url": "https://tenderlovemaking.com/",
       "tag": "rails"
     }
   ]
