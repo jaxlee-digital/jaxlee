@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-25T22:59:19Z",
+  "updated": "2026-12-26T05:59:12Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn’t Need",
+      "link": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+      "date": "2026-12-26T03:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+      "link": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+      "date": "2026-12-26T00:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/",
@@ -55,22 +71,6 @@
       "title": "Experimental Demonstration of Electron–Photon Entanglement",
       "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
       "date": "2026-12-25T09:00:01Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Clamshell iBook G3 Gets Display Upgrade",
-      "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
-      "date": "2026-12-25T06:00:03Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Extracting Time From Broadcast TV",
-      "link": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
-      "date": "2026-12-25T03:00:25Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
