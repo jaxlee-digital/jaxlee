@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-27T13:26:05Z",
+  "updated": "2026-12-27T22:21:27Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+      "link": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
+      "date": "2026-12-27T21:00:17Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Celebrate with a Personal New Years Eve Ball Drop",
+      "link": "https://blog.adafruit.com/2026/12/27/celebrate-with-a-personal-new-years-eve-ball-drop/",
+      "date": "2026-12-27T21:00:14Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How Computers Align 3D Scans With Iterative Closest Point",
+      "link": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
+      "date": "2026-12-27T18:00:20Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Congratulations, it’s DOOM on a pregnancy test",
+      "link": "https://blog.adafruit.com/2026/12/27/congratulations-its-doom-on-a-pregnancy-test/",
+      "date": "2026-12-27T16:47:26Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Building a Rover to Explore a Collapsed Tunnel",
+      "link": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
+      "date": "2026-12-27T15:00:19Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Turning a stock PlutoSDR-style board into a DECT NR+ radio",
+      "link": "https://blog.adafruit.com/2026/12/27/turning-a-stock-plutosdr-style-board-into-a-dect-nr-radio/",
+      "date": "2026-12-27T14:53:16Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-27/",
+      "date": "2026-12-27T14:18:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Overbuilding a Tape Dispenser with Hand Tools",
       "link": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
@@ -36,35 +92,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Vape breathes New Life as Metronome",
-      "link": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
-      "date": "2026-12-27T00:00:23Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "The History of Boxing Day",
       "link": "https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/",
       "date": "2026-12-26T21:00:51Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open Source, Modern Vehicle Tracking",
-      "link": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking/",
-      "date": "2026-12-26T21:00:22Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Excuse Me While I Boot My Font",
-      "link": "https://hackaday.com/2026/12/26/excuse-me-while-i-boot-my-font/",
-      "date": "2026-12-26T18:00:07Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -111,38 +143,6 @@
       "title": "NORAD Santa Tracker",
       "link": "https://blog.adafruit.com/2026/12/24/norad-santa-tracker/",
       "date": "2026-12-24T17:15:17Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "From the mail bag…",
-      "link": "https://blog.adafruit.com/2026/12/24/from-the-mail-bag-819/",
-      "date": "2026-12-24T06:30:24Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "How to Make Your Christmas Stockings Glow",
-      "link": "https://blog.adafruit.com/2026/12/23/how-to-make-your-christmas-stockings-glow/",
-      "date": "2026-12-23T15:00:24Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/23/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-23-2/",
-      "date": "2026-12-23T14:29:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3",
-      "link": "https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/",
-      "date": "2026-12-23T13:15:35Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
