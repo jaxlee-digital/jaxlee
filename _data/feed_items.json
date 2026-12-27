@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-27T05:51:41Z",
+  "updated": "2026-12-27T13:26:05Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Overbuilding a Tape Dispenser with Hand Tools",
+      "link": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
+      "date": "2026-12-27T12:00:20Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Emulating the Fairchild F8 processor with an AVR",
+      "link": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
+      "date": "2026-12-27T09:10:16Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Portable 64 is Getting Real Hardware",
+      "link": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
+      "date": "2026-12-27T06:00:29Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Almighty Magnet Leads The Field",
       "link": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
@@ -52,35 +76,11 @@
       "tag": "electronics"
     },
     {
-      "title": "Hiding DOOM Inside a .GIF of DOOM is Pretty Dope",
-      "link": "https://hackaday.com/2026/12/26/hiding-doom-inside-a-gif-of-doom-is-pretty-dope/",
-      "date": "2026-12-26T15:00:40Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "The Python on Microcontrollers Newsletter: subscribe for free",
       "link": "https://blog.adafruit.com/2026/12/26/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-26/",
       "date": "2026-12-26T14:17:00Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Improving Atari Video Output By Several Decades",
-      "link": "https://hackaday.com/2026/12/26/improving-atari-video-output-by-several-decades/",
-      "date": "2026-12-26T12:00:07Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
-      "link": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals/",
-      "date": "2026-12-26T09:00:32Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
