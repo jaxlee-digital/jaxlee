@@ -1,8 +1,136 @@
 {
-  "updated": "2026-12-28T06:45:21Z",
+  "updated": "2026-12-28T22:33:08Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Which employer did Guido van Rossum like the most?",
+      "link": "https://blog.adafruit.com/2026/12/28/which-employer-did-guido-van-rossum-like-the-most/",
+      "date": "2026-12-28T22:22:26Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Using e-Paper lookup tables (LUTs)",
+      "link": "https://blog.adafruit.com/2026/12/28/using-e-paper-lookup-tables-luts/",
+      "date": "2026-12-28T21:58:15Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Nordic Semiconductor’s nRF54LM20B ultra-low-power wireless SoC",
+      "link": "https://blog.adafruit.com/2026/12/28/nordic-semiconductors-nrf54lm20b-ultra-low-power-wireless-soc/",
+      "date": "2026-12-28T21:49:24Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "34-year-old Windows 3.1 source code leaks",
+      "link": "https://blog.adafruit.com/2026/12/28/34-year-old-windows-3-1-source-code-leaks/",
+      "date": "2026-12-28T21:41:10Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Star Trek Tricorder: a forgotten build brought back to life",
+      "link": "https://blog.adafruit.com/2026/12/28/star-trek-tricorder-a-forgotten-build-brought-back-to-life/",
+      "date": "2026-12-28T21:27:44Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Floptini: a USB floppy controller using a Raspberry Pi Pico 2",
+      "link": "https://blog.adafruit.com/2026/12/28/floptini-a-usb-floppy-controller-on-a-raspberry-pi-pico-2/",
+      "date": "2026-12-28T21:24:08Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "DOS64SMP: a x86-64 DOS extender",
+      "link": "https://blog.adafruit.com/2026/12/28/dos64smp-a-x86-64-dos-extender/",
+      "date": "2026-12-28T21:21:14Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open-source FPGA board combines three test instruments",
+      "link": "https://blog.adafruit.com/2026/12/28/open-source-fpga-board-combines-three-test-instruments/",
+      "date": "2026-12-28T21:16:37Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A logic analyzer which runs in a browser",
+      "link": "https://blog.adafruit.com/2026/12/28/a-logic-analyzer-which-runs-in-a-browser/",
+      "date": "2026-12-28T21:13:28Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A 3.5mm audio line-in WLED controller",
+      "link": "https://blog.adafruit.com/2026/12/28/a-3-5mm-audio-line-in-wled-controller/",
+      "date": "2026-12-28T21:07:27Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
+      "link": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
+      "date": "2026-12-28T21:00:10Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Open-Source Laser Powder Bed Fusion Machine",
+      "link": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
+      "date": "2026-12-28T18:00:00Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Building a Shape-Shifting VTOL Quadcopter",
+      "link": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
+      "date": "2026-12-28T16:30:04Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Noise-Reduction Systems that Addressed Audio Tape’s Flaws",
+      "link": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
+      "date": "2026-12-28T15:30:28Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Cube Collective Is Listening",
+      "link": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
+      "date": "2026-12-28T12:00:44Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
+      "link": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
+      "date": "2026-12-28T09:00:35Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Floptini: USB Floppy Controller on a Pico 2",
       "link": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
@@ -12,140 +140,12 @@
       "tag": "electronics"
     },
     {
-      "title": "Hackaday Links: December 27, 2026",
-      "link": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
-      "date": "2026-12-28T03:00:31Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Watching the Geminids By Radio",
-      "link": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
-      "date": "2026-12-28T00:00:11Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-      "link": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
-      "date": "2026-12-27T21:00:17Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Celebrate with a Personal New Years Eve Ball Drop",
-      "link": "https://blog.adafruit.com/2026/12/27/celebrate-with-a-personal-new-years-eve-ball-drop/",
-      "date": "2026-12-27T21:00:14Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "How Computers Align 3D Scans With Iterative Closest Point",
-      "link": "https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/",
-      "date": "2026-12-27T18:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Congratulations, it’s DOOM on a pregnancy test",
-      "link": "https://blog.adafruit.com/2026/12/27/congratulations-its-doom-on-a-pregnancy-test/",
-      "date": "2026-12-27T16:47:26Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building a Rover to Explore a Collapsed Tunnel",
-      "link": "https://hackaday.com/2026/12/27/building-a-rover-to-explore-a-collapsed-tunnel/",
-      "date": "2026-12-27T15:00:19Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Turning a stock PlutoSDR-style board into a DECT NR+ radio",
-      "link": "https://blog.adafruit.com/2026/12/27/turning-a-stock-plutosdr-style-board-into-a-dect-nr-radio/",
-      "date": "2026-12-27T14:53:16Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-27/",
-      "date": "2026-12-27T14:18:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Overbuilding a Tape Dispenser with Hand Tools",
-      "link": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
-      "date": "2026-12-27T12:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The History of Boxing Day",
-      "link": "https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/",
-      "date": "2026-12-26T21:00:51Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Turning an ESP32 into a software-defined radio",
-      "link": "https://blog.adafruit.com/2026/12/26/turning-an-esp32-into-a-software-defined-radio/",
-      "date": "2026-12-26T15:14:47Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/26/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-26/",
-      "date": "2026-12-26T14:17:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/",
-      "date": "2026-12-25T22:15:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Build Some Circuit Playground Christmas Trees",
-      "link": "https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/",
-      "date": "2026-12-25T21:00:44Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Merry Ruby Christmas",
       "link": "https://rubyonrails.org/2026/12/25/this-week-in-rails",
       "date": "2026-12-25T00:00:00Z",
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
       "tag": "rails"
-    },
-    {
-      "title": "NORAD Santa Tracker",
-      "link": "https://blog.adafruit.com/2026/12/24/norad-santa-tracker/",
-      "date": "2026-12-24T17:15:17Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
     },
     {
       "title": "Vero’s New Sailing Gem",
