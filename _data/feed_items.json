@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-27T22:21:27Z",
+  "updated": "2026-12-28T06:45:21Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Floptini: USB Floppy Controller on a Pico 2",
+      "link": "https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/",
+      "date": "2026-12-28T06:00:33Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hackaday Links: December 27, 2026",
+      "link": "https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/",
+      "date": "2026-12-28T03:00:31Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Watching the Geminids By Radio",
+      "link": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/",
+      "date": "2026-12-28T00:00:11Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
       "link": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/",
@@ -63,30 +87,6 @@
       "title": "Overbuilding a Tape Dispenser with Hand Tools",
       "link": "https://hackaday.com/2026/12/27/overbuilding-a-tape-dispenser-with-hand-tools/",
       "date": "2026-12-27T12:00:20Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Emulating the Fairchild F8 processor with an AVR",
-      "link": "https://hackaday.com/2026/12/27/emulating-the-fairchild-f8-processor-with-an-avr/",
-      "date": "2026-12-27T09:10:16Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Portable 64 is Getting Real Hardware",
-      "link": "https://hackaday.com/2026/12/26/portable-64-is-getting-real-hardware/",
-      "date": "2026-12-27T06:00:29Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Almighty Magnet Leads The Field",
-      "link": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
-      "date": "2026-12-27T03:00:41Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
