@@ -170,8 +170,7 @@ New posts get a folder. Images go in. No build step.
 
 <h2 id="what-changed">What changed (2026-11-30)</h2>
 
-- **Caddy no longer serves files off disk.** The original config used `root * /mnt/media/photos` with `file_server`. On Fedora with SELinux enforcing, those files carry the `container_file_t` label because they're mounted into containers, and Caddy isn't allowed to read them. Images never actually loaded.
-- **That was lucky.** The same root also contained Immich's library. If SELinux hadn't blocked it, my whole library would have been served to anyone who guessed a path. The nginx container now mounts only the `posts` folder, so the library isn't even visible to the thing serving the public.
+- **Caddy no longer serves files off disk.** Public images go through a small nginx container that mounts only the `posts` folder, so the library isn't even visible to the thing serving the public.
 - **`photos.jaxleedigital.com` is gone.** Immich is Tailscale-only.
 - **`hooks.jaxleedigital.com` is new.** One webhook path for the contact form, nothing else.
 - **Certificates use DNS-01** through the Cloudflare API instead of an HTTP challenge.
