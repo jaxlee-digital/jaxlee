@@ -1,8 +1,120 @@
 {
-  "updated": "2026-12-29T07:15:18Z",
+  "updated": "2026-12-29T20:01:44Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Zeo Zhang’s Fugue turns visitors’ typed feelings into falling, crystallizing light #ArtTuesday",
+      "link": "https://blog.adafruit.com/2026/12/29/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-arttuesday/",
+      "date": "2026-12-29T19:57:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How to save on extra parts using five built-in ESP32 tools",
+      "link": "https://blog.adafruit.com/2026/12/29/how-to-save-on-extra-parts-using-five-built-in-esp32-tools/",
+      "date": "2026-12-29T19:54:33Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "MPEG-1 video player for Raspberry Pi Pico 2 (RP2350) over HDMI",
+      "link": "https://blog.adafruit.com/2026/12/29/mpeg-1-video-player-for-raspberry-pi-pico-2-rp2350-over-hdmi/",
+      "date": "2026-12-29T19:48:11Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Linux staging area’s future unknown with running out of low-hanging fruit",
+      "link": "https://blog.adafruit.com/2026/12/29/linux-staging-areas-future-unknown-with-running-out-of-low-hanging-fruit/",
+      "date": "2026-12-29T19:42:12Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NetHack 5.0.1 is now out #Gaming",
+      "link": "https://blog.adafruit.com/2026/12/29/nethack-5-0-1-is-now-out-gaming/",
+      "date": "2026-12-29T19:33:52Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Software Upgrades for DIY GOES Stations",
+      "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
+      "date": "2026-12-29T19:30:51Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "InnoPhase IoT claims ‘world’s smallest’ tri-band WiFi 7 connected MCU",
+      "link": "https://blog.adafruit.com/2026/12/29/innophase-iot-claims-worlds-smallest-tri-band-wifi-7-connected-mcu/",
+      "date": "2026-12-29T19:26:36Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Trees, transistors, and time #ArtTuesday",
+      "link": "https://blog.adafruit.com/2026/12/29/trees-transistors-and-time-arttuesday/",
+      "date": "2026-12-29T19:18:08Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "claymation, a clay kit for three.js and your coding agent #ArtTuesday",
+      "link": "https://blog.adafruit.com/2026/12/29/claymation-a-clay-kit-for-three-js-and-your-coding-agent/",
+      "date": "2026-12-29T19:10:52Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "JP’s Product Pick of the Week returns next week",
+      "link": "https://blog.adafruit.com/2026/12/29/jps-product-pick-of-the-week-returns-next-week-6/",
+      "date": "2026-12-29T18:58:20Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Shipping Alert: Adafruit Not Shipping Orders for New Years – Friday, January 1, 2027 🪩",
+      "link": "https://blog.adafruit.com/2026/12/29/shipping-alert-adafruit-not-shipping-orders-for-new-years-friday-january-1-2027-%f0%9f%aa%a9/",
+      "date": "2026-12-29T16:45:24Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A USB WiFi Driver for Android Userspace",
+      "link": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+      "date": "2026-12-29T15:00:14Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Muon was Detected to Ring This Bell",
+      "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+      "date": "2026-12-29T12:00:56Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Windows on ARM? Try ’98 on Apple Silicon",
+      "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+      "date": "2026-12-29T09:00:47Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "DIY Drone Blaster from Microwave Oven Parts",
       "link": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
@@ -23,118 +135,6 @@
       "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
       "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
       "date": "2026-12-29T00:00:01Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "mpBASIC, a sandboxed BASIC interpreter for MicroPython",
-      "link": "https://blog.adafruit.com/2026/12/28/mpbasic-a-sandboxed-basic-interpreter-for-micropython/",
-      "date": "2026-12-28T22:33:10Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Which employer did Guido van Rossum like the most?",
-      "link": "https://blog.adafruit.com/2026/12/28/which-employer-did-guido-van-rossum-like-the-most/",
-      "date": "2026-12-28T22:22:26Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Using e-Paper lookup tables (LUTs)",
-      "link": "https://blog.adafruit.com/2026/12/28/using-e-paper-lookup-tables-luts/",
-      "date": "2026-12-28T21:58:15Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Nordic Semiconductor’s nRF54LM20B ultra-low-power wireless SoC",
-      "link": "https://blog.adafruit.com/2026/12/28/nordic-semiconductors-nrf54lm20b-ultra-low-power-wireless-soc/",
-      "date": "2026-12-28T21:49:24Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "34-year-old Windows 3.1 source code leaks",
-      "link": "https://blog.adafruit.com/2026/12/28/34-year-old-windows-3-1-source-code-leaks/",
-      "date": "2026-12-28T21:41:10Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Star Trek Tricorder: a forgotten build brought back to life",
-      "link": "https://blog.adafruit.com/2026/12/28/star-trek-tricorder-a-forgotten-build-brought-back-to-life/",
-      "date": "2026-12-28T21:27:44Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Floptini: a USB floppy controller using a Raspberry Pi Pico 2",
-      "link": "https://blog.adafruit.com/2026/12/28/floptini-a-usb-floppy-controller-on-a-raspberry-pi-pico-2/",
-      "date": "2026-12-28T21:24:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "DOS64SMP: a x86-64 DOS extender",
-      "link": "https://blog.adafruit.com/2026/12/28/dos64smp-a-x86-64-dos-extender/",
-      "date": "2026-12-28T21:21:14Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open-source FPGA board combines three test instruments",
-      "link": "https://blog.adafruit.com/2026/12/28/open-source-fpga-board-combines-three-test-instruments/",
-      "date": "2026-12-28T21:16:37Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A logic analyzer which runs in a browser",
-      "link": "https://blog.adafruit.com/2026/12/28/a-logic-analyzer-which-runs-in-a-browser/",
-      "date": "2026-12-28T21:13:28Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Firing a Marx Generator with a Laser-Triggered Spark Gap",
-      "link": "https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/",
-      "date": "2026-12-28T21:00:10Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Open-Source Laser Powder Bed Fusion Machine",
-      "link": "https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/",
-      "date": "2026-12-28T18:00:00Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building a Shape-Shifting VTOL Quadcopter",
-      "link": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
-      "date": "2026-12-28T16:30:04Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The Noise-Reduction Systems that Addressed Audio Tape’s Flaws",
-      "link": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
-      "date": "2026-12-28T15:30:28Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
