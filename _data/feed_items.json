@@ -1,8 +1,104 @@
 {
-  "updated": "2026-12-29T20:01:44Z",
+  "updated": "2026-12-30T06:37:29Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Read Hackaday on RetroCampus BBS",
+      "link": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
+      "date": "2026-12-30T06:00:27Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Analog Robot Tracks, Gathers Light",
+      "link": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
+      "date": "2026-12-30T03:00:12Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "40c3: Key Knowledge in Lockpicking",
+      "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+      "date": "2026-12-30T00:00:03Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A SpaceX odyssey: hacking the Starlink User Terminal",
+      "link": "https://blog.adafruit.com/2026/12/29/a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "date": "2026-12-29T22:30:48Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Classics, But: games you know, with one rule changed",
+      "link": "https://blog.adafruit.com/2026/12/29/classics-but-games-you-know-with-one-rule-changed/",
+      "date": "2026-12-29T22:27:55Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Claude Code designed a PCB, and it worked right away",
+      "link": "https://blog.adafruit.com/2026/12/29/claude-code-designed-my-pcb-and-it-worked-right-away/",
+      "date": "2026-12-29T22:21:13Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Building a tiny GTA-style Open City game for ESP32",
+      "link": "https://blog.adafruit.com/2026/12/29/building-a-tiny-gta-style-open-city-game-for-esp32/",
+      "date": "2026-12-29T21:55:30Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents",
+      "link": "https://blog.adafruit.com/2026/12/29/allwinner-thunderworkbench-embedded-hardware-debugging-workbench-mcp-bridge-for-ai-agents/",
+      "date": "2026-12-29T21:42:39Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Building a programmable 3D Christmas tree",
+      "link": "https://blog.adafruit.com/2026/12/29/building-a-programmable-3d-christmas-tree/",
+      "date": "2026-12-29T21:29:50Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "How To Detect Microwave Popcorn Pops Reliably",
+      "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
+      "date": "2026-12-29T21:00:08Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "DIY split-flap display with games and multilingual word clock",
+      "link": "https://blog.adafruit.com/2026/12/29/diy-split-flap-display-with-games-and-multilingual-word-clock/",
+      "date": "2026-12-29T20:08:15Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The original Unreal Tournament is back, rebuilt in Unreal Engine 5 and free to play",
+      "link": "https://blog.adafruit.com/2026/12/29/the-original-unreal-tournament-is-back-rebuilt-in-unreal-engine-5-and-free-to-play/",
+      "date": "2026-12-29T20:03:18Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Zeo Zhang’s Fugue turns visitors’ typed feelings into falling, crystallizing light #ArtTuesday",
       "link": "https://blog.adafruit.com/2026/12/29/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-arttuesday/",
@@ -20,75 +116,11 @@
       "tag": "electronics"
     },
     {
-      "title": "MPEG-1 video player for Raspberry Pi Pico 2 (RP2350) over HDMI",
-      "link": "https://blog.adafruit.com/2026/12/29/mpeg-1-video-player-for-raspberry-pi-pico-2-rp2350-over-hdmi/",
-      "date": "2026-12-29T19:48:11Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Linux staging area’s future unknown with running out of low-hanging fruit",
-      "link": "https://blog.adafruit.com/2026/12/29/linux-staging-areas-future-unknown-with-running-out-of-low-hanging-fruit/",
-      "date": "2026-12-29T19:42:12Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NetHack 5.0.1 is now out #Gaming",
-      "link": "https://blog.adafruit.com/2026/12/29/nethack-5-0-1-is-now-out-gaming/",
-      "date": "2026-12-29T19:33:52Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Software Upgrades for DIY GOES Stations",
       "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
       "date": "2026-12-29T19:30:51Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "InnoPhase IoT claims ‘world’s smallest’ tri-band WiFi 7 connected MCU",
-      "link": "https://blog.adafruit.com/2026/12/29/innophase-iot-claims-worlds-smallest-tri-band-wifi-7-connected-mcu/",
-      "date": "2026-12-29T19:26:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Trees, transistors, and time #ArtTuesday",
-      "link": "https://blog.adafruit.com/2026/12/29/trees-transistors-and-time-arttuesday/",
-      "date": "2026-12-29T19:18:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "claymation, a clay kit for three.js and your coding agent #ArtTuesday",
-      "link": "https://blog.adafruit.com/2026/12/29/claymation-a-clay-kit-for-three-js-and-your-coding-agent/",
-      "date": "2026-12-29T19:10:52Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "JP’s Product Pick of the Week returns next week",
-      "link": "https://blog.adafruit.com/2026/12/29/jps-product-pick-of-the-week-returns-next-week-6/",
-      "date": "2026-12-29T18:58:20Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Shipping Alert: Adafruit Not Shipping Orders for New Years – Friday, January 1, 2027 🪩",
-      "link": "https://blog.adafruit.com/2026/12/29/shipping-alert-adafruit-not-shipping-orders-for-new-years-friday-january-1-2027-%f0%9f%aa%a9/",
-      "date": "2026-12-29T16:45:24Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
@@ -103,38 +135,6 @@
       "title": "A Muon was Detected to Ring This Bell",
       "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
       "date": "2026-12-29T12:00:56Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Windows on ARM? Try ’98 on Apple Silicon",
-      "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
-      "date": "2026-12-29T09:00:47Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "DIY Drone Blaster from Microwave Oven Parts",
-      "link": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
-      "date": "2026-12-29T06:00:42Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
-      "link": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
-      "date": "2026-12-29T03:00:50Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
-      "link": "https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/",
-      "date": "2026-12-29T00:00:01Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
