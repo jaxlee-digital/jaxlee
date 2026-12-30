@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-30T06:37:29Z",
+  "updated": "2026-12-30T19:37:45Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "DIY LED World Map With Live Data (ESP32)",
+      "link": "https://blog.adafruit.com/2026/12/30/diy-led-world-map-with-live-data-esp32/",
+      "date": "2026-12-30T16:49:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Three Years of Looking Up, Visualized",
+      "link": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/",
+      "date": "2026-12-30T16:30:08Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "link": "https://blog.adafruit.com/2026/12/30/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-30-2/",
+      "date": "2026-12-30T15:20:00Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Save Endangered Pond Turtles in Pond Patrol",
+      "link": "https://blog.adafruit.com/2026/12/30/save-endangered-pond-turtles-in-pond-patrol/",
+      "date": "2026-12-30T15:00:44Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Even a Pile of Matchboxes Can Learn",
+      "link": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
+      "date": "2026-12-30T15:00:18Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Make a Mini-Mechanic Manikin",
+      "link": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
+      "date": "2026-12-30T12:00:47Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
+      "link": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
+      "date": "2026-12-30T09:00:48Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Read Hackaday on RetroCampus BBS",
       "link": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
@@ -76,67 +132,11 @@
       "tag": "electronics"
     },
     {
-      "title": "How To Detect Microwave Popcorn Pops Reliably",
-      "link": "https://hackaday.com/2026/12/29/how-to-detect-microwave-popcorn-pops-reliably/",
-      "date": "2026-12-29T21:00:08Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "DIY split-flap display with games and multilingual word clock",
       "link": "https://blog.adafruit.com/2026/12/29/diy-split-flap-display-with-games-and-multilingual-word-clock/",
       "date": "2026-12-29T20:08:15Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "The original Unreal Tournament is back, rebuilt in Unreal Engine 5 and free to play",
-      "link": "https://blog.adafruit.com/2026/12/29/the-original-unreal-tournament-is-back-rebuilt-in-unreal-engine-5-and-free-to-play/",
-      "date": "2026-12-29T20:03:18Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Zeo Zhang’s Fugue turns visitors’ typed feelings into falling, crystallizing light #ArtTuesday",
-      "link": "https://blog.adafruit.com/2026/12/29/zeo-zhangs-fugue-turns-visitors-typed-feelings-into-falling-crystallizing-light-arttuesday/",
-      "date": "2026-12-29T19:57:36Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "How to save on extra parts using five built-in ESP32 tools",
-      "link": "https://blog.adafruit.com/2026/12/29/how-to-save-on-extra-parts-using-five-built-in-esp32-tools/",
-      "date": "2026-12-29T19:54:33Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Software Upgrades for DIY GOES Stations",
-      "link": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations/",
-      "date": "2026-12-29T19:30:51Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A USB WiFi Driver for Android Userspace",
-      "link": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
-      "date": "2026-12-29T15:00:14Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A Muon was Detected to Ring This Bell",
-      "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
-      "date": "2026-12-29T12:00:56Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
