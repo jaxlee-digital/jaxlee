@@ -1,0 +1,41 @@
+- title: Weather and air quality house
+  kind: Hardware + craft
+  summary: A desk display, air sensors and a strip of lights make the weather and indoor air easier to keep an eye on. Built with boards from my parts bin and a printed enclosure.
+  image: https://img.jaxleedigital.com/photos/posts/pyportal-weather-air-lights/finished-on-shelf.jpg
+  links:
+    - label: Read the weather house build
+      url: /field-notes/2026/12/pyportal-weather-air-lights/
+- title: Following
+  kind: Software
+  summary: A feed reader on this site. Headlines from blogs I follow, with links straight to the original posts.
+  image: /assets/images/og/2026-12-03-feed-reader-on-a-static-site.png
+  links:
+    - label: Open Following
+      url: /apps/following/
+    - label: Read the feed reader build
+      url: /field-notes/2026/12/feed-reader-on-a-static-site/
+- title: My own photo library
+  kind: Self-hosting
+  summary: An Immich photo library on my own drive, with a way to serve pictures on this site. The write-up covers the setup and the choices behind it.
+  image: /assets/images/og/2026-11-04-owning-my-photos.png
+  links:
+    - label: Read the photo library setup
+      url: /field-notes/2026/11/owning-my-photos/
+- title: Recipes
+  kind: Software
+  summary: Family recipes, collected in one place.
+  links:
+    - label: Browse recipes
+      url: /apps/recipes/
+- title: Exercises
+  kind: Software
+  summary: A home gym reference organized by muscle group and equipment.
+  links:
+    - label: Browse exercises
+      url: /apps/exercises/
+- title: 3D printing log
+  kind: Craft
+  summary: Prints, adjustments and notes from the printer.
+  links:
+    - label: Read the printing log
+      url: /field-notes/2026/04/3d-printing-log/

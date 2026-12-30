@@ -288,7 +288,11 @@ then temporal (writing), then professional (résumés), then identity (about).
 
 ## Positioning
 
-**jaxlee digital is a field notebook.**
+**jaxlee digital is a practical workshop with a field notebook.**
+
+Direction approved 2026-12-29: lead with useful things Sheehan makes, not client services. The home page features three real projects, three recent field notes, then photography and the log. `/portfolio/` is a living, curated project index, not a replacement for résumés. Keep photography, log entries and professional background accessible.
+
+Portfolio entries live in `_data/projects.yml`; the first three appear on the home page. Each entry needs a factual description and a working tool or build-note link. Add activity dates or project status only when backed by evidence. No posting schedule is implied.
 
 - A record, not a feed — no schedule, no posting obligation
 - Open scope: photography, software, craft, writing, anything that

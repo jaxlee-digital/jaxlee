@@ -2,7 +2,7 @@
 title: "3D printing log"
 image: "/assets/images/craft/desk-2026-05-14.jpg"
 date: 2026-04-27
-last_updated: 2026-12-18 11:45:00 -0500
+last_updated: 2026-12-27 09:00:00 -0500
 ai_models: ["Claude Opus 5.5 (draft)", "gemma4:31b, local (voice pass)"]
 author: sheehan
 co_authors: [nova]
@@ -34,6 +34,25 @@ Running log of prints off the **Bambu Lab A1 mini**.
   spools to extended humid conditions with rarely any breakage, but
   Elegoo is the exception. It's the only one of the four spools I keep
   loaded on the AMS that breaks with any regularity.
+
+## 2026-12-27: Chalk wheel with gripping sockets
+
+I saw a store-bought chalk wheel with six jumbo sidewalk chalks around a plastic hub. I wanted a version where each socket grips the chalk, similar to the ChalkGripz holder by Makers Mashup on MakerWorld.
+
+Nova designed it in Python. Each socket opening has springy fingers that start 1 mm narrower than the chalk, so the chalk pushes them apart and they hold on. This fits chalk about 1 mm larger or smaller than the set size. There's a slot on top to push out worn-down stubs with a thumb, and a groove near the opening for a hair tie to add extra grip. It prints flat in one piece without supports.
+
+<figure>
+  <img src="{{ '/assets/images/craft/chalk-wheel-render.jpg' | relative_url }}"
+       alt="Nova's 3D render of a green six-armed chalk wheel, each arm holding a jumbo sidewalk chalk in a different pastel color.">
+  <figcaption>Nova's render with six chalks loaded, before the first print.</figcaption>
+</figure>
+
+I haven't printed it yet. I'm starting with a 25-minute test piece with single sockets for 23, 24 and 25 mm chalk to find the right fit.
+
+Files, with the Python generator, are in [maker-projects/chalk-wheel](https://github.com/jaxlee-digital/maker-projects/tree/main/chalk-wheel):
+
+- [Chalk wheel](https://github.com/jaxlee-digital/maker-projects/raw/main/chalk-wheel/chalk-wheel.stl): print flat, as exported. Sized for 24 mm chalk.
+- [Test piece](https://github.com/jaxlee-digital/maker-projects/raw/main/chalk-wheel/chalk-wheel-test.stl): 23, 24 and 25 mm sockets, marked with 1, 2 and 3 notches.
 
 ## 2026-12-18: Hinged box with clip latches
 

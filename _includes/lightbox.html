@@ -1,0 +1,94 @@
+{% comment %}
+  Image expand (lightbox). Native <dialog>, no libraries.
+  Click or press Enter/Space on a content photo to open it full size. Arrows (or the buttons) move
+  through photos in the same gallery or post; Esc or the close button closes; focus returns to the photo.
+  Skips icons, avatars, logos and anything inside a link (those already go somewhere).
+{% endcomment %}
+<dialog class="lightbox" aria-label="Expanded image">
+  <figure class="lightbox__figure">
+    <img class="lightbox__img" alt="">
+    <figcaption class="lightbox__caption"></figcaption>
+  </figure>
+  <p class="lightbox__count" aria-live="polite"></p>
+  <button type="button" class="lightbox__btn lightbox__close" aria-label="Close">&times;</button>
+  <button type="button" class="lightbox__btn lightbox__prev" aria-label="Previous image">&lsaquo;</button>
+  <button type="button" class="lightbox__btn lightbox__next" aria-label="Next image">&rsaquo;</button>
+</dialog>
+<script>
+(function () {
+  var dlg = document.querySelector('.lightbox');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  var main = document.getElementById('main-content');
+  if (!main) return;
+  var big = dlg.querySelector('.lightbox__img');
+  var cap = dlg.querySelector('.lightbox__caption');
+  var count = dlg.querySelector('.lightbox__count');
+  var prev = dlg.querySelector('.lightbox__prev');
+  var next = dlg.querySelector('.lightbox__next');
+  var group = [], idx = 0, opener = null;
+
+  function eligible(img) {
+    if (img.closest('a, button, .lightbox, .post-cards, .home-doors, .neka-widget, .byline, .log-map, .leaflet-container')) return false;
+    if (/icon|avatar|logo|emoji/i.test(img.className + ' ' + img.src)) return false;
+    var w = img.naturalWidth || img.width;
+    return !w || w >= 300;
+  }
+  function groupFor(img) {
+    var box = img.closest('.log-entry__gallery, .photo-grid, .log-visit, article') || main;
+    return Array.prototype.filter.call(box.querySelectorAll('img'), function (i) { return i.dataset.lightbox === '1'; });
+  }
+  function captionFor(img) {
+    var fig = img.closest('figure');
+    var fc = fig && fig.querySelector('figcaption');
+    return fc ? fc.textContent.trim() : '';
+  }
+  function show(i) {
+    idx = (i + group.length) % group.length;
+    var img = group[idx];
+    big.src = img.currentSrc || img.src;
+    big.alt = img.alt || '';
+    var c = captionFor(img);
+    cap.textContent = c;
+    cap.hidden = !c;
+    var many = group.length > 1;
+    prev.hidden = next.hidden = !many;
+    count.textContent = many ? (idx + 1) + ' of ' + group.length : '';
+  }
+  function open(img) {
+    opener = img;
+    group = groupFor(img);
+    show(group.indexOf(img));
+    dlg.showModal();
+    dlg.querySelector('.lightbox__close').focus();
+  }
+
+  Array.prototype.forEach.call(main.querySelectorAll('img'), function (img) {
+    function setup() {
+      if (!eligible(img) || img.dataset.lightbox) return;
+      img.dataset.lightbox = '1';
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      img.setAttribute('aria-label', 'Expand image' + (img.alt ? ': ' + img.alt : ''));
+      img.addEventListener('click', function () { open(img); });
+      img.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); }
+      });
+    }
+    if (img.complete) setup(); else img.addEventListener('load', setup, { once: true });
+  });
+
+  prev.addEventListener('click', function () { show(idx - 1); });
+  next.addEventListener('click', function () { show(idx + 1); });
+  dlg.querySelector('.lightbox__close').addEventListener('click', function () { dlg.close(); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', function (e) {
+    if (group.length < 2) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); show(idx - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); show(idx + 1); }
+  });
+  dlg.addEventListener('close', function () {
+    big.removeAttribute('src');
+    if (opener) opener.focus();
+  });
+})();
+</script>

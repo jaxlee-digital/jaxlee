@@ -1,0 +1,43 @@
+---
+layout: default
+title: Portfolio
+permalink: /portfolio/
+section: portfolio
+description: Useful tools, physical builds and self-hosted projects, with links to the work and the build notes.
+author: sheehan
+co_authors: [nova]
+ai_models: ["OpenAI GPT-6 Astra (draft and structure)"]
+---
+<div class="workshop">
+<header class="workshop-section">
+  <p class="home-intro__eyebrow">jaxlee digital / projects</p>
+  <h1>Portfolio</h1>
+  <p>A working collection of things I have built and set up. Open the tools, read the build notes, or browse the smaller projects.</p>
+</header>
+<section class="workshop-section" aria-labelledby="selected-projects">
+  <h2 id="selected-projects">Selected projects</h2>
+  <ul class="workshop-grid">
+    {% for project in site.data.projects limit:3 %}
+      {% include project-card.html project=project %}
+    {% endfor %}
+  </ul>
+</section>
+<section class="workshop-section" aria-labelledby="more-projects">
+  <h2 id="more-projects">More tools and builds</h2>
+  <ul class="workshop-grid">
+    {% for project in site.data.projects offset:3 %}
+      {% include project-card.html project=project %}
+    {% endfor %}
+  </ul>
+  <a class="button" href="{{ '/apps/' | relative_url }}">All apps &rarr;</a>
+</section>
+<section class="workshop-section" aria-labelledby="elsewhere">
+  <h2 id="elsewhere">Elsewhere</h2>
+  <p>Photography and the log keep the pictures and trips together. My résumés cover the professional background.</p>
+  <ul class="workshop-links">
+    <li><a href="{{ '/photography/' | relative_url }}">Photography &rarr;</a></li>
+    <li><a href="{{ '/log/' | relative_url }}">The log &rarr;</a></li>
+    <li><a href="{{ '/resumes/' | relative_url }}">Résumés &rarr;</a></li>
+  </ul>
+</section>
+</div>

@@ -1,0 +1,15 @@
+<li class="workshop-card">
+  {% if include.project.image %}
+  <img class="workshop-card__image" src="{{ include.project.image | relative_url }}" alt="" loading="lazy" width="640" height="400">
+  {% endif %}
+  <div class="workshop-card__body">
+    <p class="workshop-card__kind">{{ include.project.kind | escape }}</p>
+    <h3>{{ include.project.title | escape }}</h3>
+    <p>{{ include.project.summary | escape }}</p>
+    <ul class="workshop-links">
+      {% for link in include.project.links %}
+      <li><a href="{{ link.url | relative_url }}">{{ link.label | escape }} <span aria-hidden="true">&rarr;</span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</li>

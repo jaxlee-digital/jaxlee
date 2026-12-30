@@ -67,6 +67,11 @@ Run the audit before any deploy that touches templates, layouts,
 or new pages. Skip for routine posts that reuse existing
 components.
 
+## Voice: content curator
+
+All copy (posts, logs, pages, excerpts) goes through `skills/jaxlee-curator/`
+before Sheehan reviews it: local gemma4:31b voice pass, then Nova fact-check.
+
 ## Authorship guidelines
 
 **Voice and naming: [VOICE.md](VOICE.md) is canonical** (2026-12-24). Who "I" is, pronouns, perspective by page type, translating dictation, bylines. If anything below conflicts, VOICE.md wins.
