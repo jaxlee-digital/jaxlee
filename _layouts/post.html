@@ -2,9 +2,12 @@
 layout: default
 ---
 <article class="post">
-  <header class="post__header">
-    <h1>{{ page.title }}</h1>
-    {% include byline.html %}
+  {% assign header_image = page.hero | default: page.image.path | default: page.image | default: "/assets/images/og/default.png" %}
+  <header class="post__header header-art" style="background-image: url('{{ header_image | relative_url | escape }}');">
+    <div class="header-art__panel">
+      <h1>{{ page.title }}</h1>
+      {% include byline.html %}
+    </div>
   </header>
 
   {% if page.hero %}
@@ -14,11 +17,6 @@ layout: default
     {% if page.hero_caption %}
     <figcaption>{{ page.hero_caption }}</figcaption>
     {% endif %}
-  </figure>
-  {% elsif page.image contains '/assets/images/og/' %}
-  {% comment %} Pixel-art link preview card, shown on the page too. {% endcomment %}
-  <figure class="post__pixel">
-    <img src="{{ page.image | relative_url }}" alt="" width="1200" height="630">
   </figure>
   {% endif %}
 

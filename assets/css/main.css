@@ -2812,3 +2812,11 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: var(--rhythm) 0; }
 }
 
 .site-footer__legal a { text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* Header art uses an opaque text panel for readable contrast. */
+.header-art { background-color: var(--paper-alt); background-size: 100% auto; background-repeat: no-repeat; background-position: center top; padding: 0; margin-block: 1.5rem 2.5rem; }
+.header-art::before { content: ""; display: block; padding-top: 52.5%; }
+.header-art__panel { background: var(--paper); color: var(--ink); padding: clamp(1rem, 3vw, 2rem); margin: 0; min-width: 0; }
+.home-intro.header-art__panel { display: block; }
+.header-art__panel .home-intro__aside { max-width: 65ch; }
+.header-art__panel .home-intro__title { margin-bottom: 1rem; }

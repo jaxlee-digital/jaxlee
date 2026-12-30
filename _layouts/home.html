@@ -2,15 +2,18 @@
 layout: default
 ---
 <div class="workshop">
-<section class="home-intro">
+{% assign header_image = page.hero | default: page.image.path | default: page.image | default: "/assets/images/og/default.png" %}
+<section class="header-art" style="background-image: url('{{ header_image | relative_url | escape }}');">
+<div class="home-intro header-art__panel">
   <div class="home-intro__head">
     <p class="home-intro__eyebrow">{{ site.title }} <span aria-hidden="true">/</span> a practical workshop</p>
     <h1 class="home-intro__title">Useful things, made here</h1>
   </div>
   <div class="home-intro__aside">
-    <p class="home-intro__lede">I build small tools, make things for the house, and write down what worked. My software principles carry through: keep things understandable, make them accessible, protect privacy, and own the data. Alongside the builds are photographs and notes from being out in the world.</p>
+    <p class="home-intro__lede">I build small tools, make things for the house, and write down what worked. My software principles carry through: keep things understandable, make them accessible, protect privacy, and own the data. Review the code, test the assumptions, and check that what gets built actually works. Alongside the builds are photographs and notes from being out in the world.</p>
     <p class="home-intro__byline">by Sheehan Commette with Nova</p>
   </div>
+</div>
 </section>
 <section class="workshop-section prose" aria-labelledby="how-this-site-works">
   <h2 id="how-this-site-works">How this site works</h2>
