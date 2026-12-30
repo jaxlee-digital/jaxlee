@@ -11,7 +11,7 @@ image: /assets/images/og/default.png
 excerpt: "The post artwork starts as a small grid of text, not a large image."
 ---
 
-I use little pictures on this site as pixel-art cards. One shows a feed symbol for the reader, another a picture for the photo library, and a J for the site itself. They give each post a recognizable mark without turning everything into a stock photo.
+I use little pictures on this site as [pixel-art cards](https://github.com/jaxlee-digital/jaxlee/blob/main/.agents/skills/pixel-art-card/SKILL.md). One shows a feed symbol for the reader, another a picture for the photo library, and a J for the site itself. They give each post a recognizable mark without turning everything into a stock photo.
 
 Each card begins as a text file, 40 columns by 21 rows. Every character maps to a color. A short Python script with Pillow draws the grid, turning each cell into a 30-pixel square. The output is a 1200 by 630 PNG for link previews.
 
