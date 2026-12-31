@@ -1,8 +1,112 @@
 {
-  "updated": "2026-12-30T19:37:45Z",
+  "updated": "2026-12-31T06:32:08Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
+      "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
+      "date": "2026-12-31T06:00:55Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
+      "link": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
+      "date": "2026-12-31T03:00:45Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "FPGA Tetris Does It All Without a CPU",
+      "link": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
+      "date": "2026-12-31T00:00:21Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Apple macOS 27 runs natively on ARM PCs via custom builds",
+      "link": "https://blog.adafruit.com/2026/12/30/apple-macos-27-runs-natively-on-arm-pcs-via-custom-builds/",
+      "date": "2026-12-30T22:34:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "QBasically – Basically QBASIC in your browser",
+      "link": "https://blog.adafruit.com/2026/12/30/qbasically-basically-qbasic-in-your-browser/",
+      "date": "2026-12-30T22:30:40Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "What the biggest science stories of 2026 were, and what they mean for 2027",
+      "link": "https://blog.adafruit.com/2026/12/30/what-the-biggest-science-stories-of-2026-were-and-what-they-mean-for-2027/",
+      "date": "2026-12-30T22:27:08Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "espix: a Unix(-like) kernel/runtime environment for ESP32",
+      "link": "https://blog.adafruit.com/2026/12/30/espix-a-unix-like-kernel-runtime-environment-for-esp32/",
+      "date": "2026-12-30T22:23:03Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A 3D-printed Moon lamp that shows tonight’s real Moon",
+      "link": "https://blog.adafruit.com/2026/12/30/a-3d-printed-moon-lamp-that-shows-tonights-real-moon/",
+      "date": "2026-12-30T22:18:08Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A round car gauge for an ESP32-S3 AMOLED display",
+      "link": "https://blog.adafruit.com/2026/12/30/a-round-car-gauge-for-an-esp32-s3-amoled-display/",
+      "date": "2026-12-30T22:13:24Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "zspot: A Spotify Connect player based on the Zephyr RTOS",
+      "link": "https://blog.adafruit.com/2026/12/30/zspot-a-spotify-connect-player-based-on-the-zephyr-rtos/",
+      "date": "2026-12-30T22:03:38Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Windows 3.1 ported to WebAssembly, no emulator or VM needed",
+      "link": "https://blog.adafruit.com/2026/12/30/windows-3-1-ported-to-webassembly-no-emulator-or-vm-needed/",
+      "date": "2026-12-30T22:00:23Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "picolinux: Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card",
+      "link": "https://blog.adafruit.com/2026/12/30/picolinux-linux-6-12-running-natively-on-a-stock-raspberry-pi-pico-2-w-520-kb-of-ram-no-psram-no-sd-card/",
+      "date": "2026-12-30T21:46:31Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
+      "link": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
+      "date": "2026-12-30T21:00:37Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "DIY LED World Map With Live Data (ESP32)",
       "link": "https://blog.adafruit.com/2026/12/30/diy-led-world-map-with-live-data-esp32/",
@@ -20,22 +124,6 @@
       "tag": "electronics"
     },
     {
-      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
-      "link": "https://blog.adafruit.com/2026/12/30/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-30-2/",
-      "date": "2026-12-30T15:20:00Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Save Endangered Pond Turtles in Pond Patrol",
-      "link": "https://blog.adafruit.com/2026/12/30/save-endangered-pond-turtles-in-pond-patrol/",
-      "date": "2026-12-30T15:00:44Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "Even a Pile of Matchboxes Can Learn",
       "link": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
       "date": "2026-12-30T15:00:18Z",
@@ -49,94 +137,6 @@
       "date": "2026-12-30T12:00:47Z",
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed",
-      "link": "https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/",
-      "date": "2026-12-30T09:00:48Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Read Hackaday on RetroCampus BBS",
-      "link": "https://hackaday.com/2026/12/29/read-hackaday-on-retrocampus-bbs/",
-      "date": "2026-12-30T06:00:27Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Analog Robot Tracks, Gathers Light",
-      "link": "https://hackaday.com/2026/12/29/analog-robot-tracks-gathers-light/",
-      "date": "2026-12-30T03:00:12Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "40c3: Key Knowledge in Lockpicking",
-      "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
-      "date": "2026-12-30T00:00:03Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A SpaceX odyssey: hacking the Starlink User Terminal",
-      "link": "https://blog.adafruit.com/2026/12/29/a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "date": "2026-12-29T22:30:48Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Classics, But: games you know, with one rule changed",
-      "link": "https://blog.adafruit.com/2026/12/29/classics-but-games-you-know-with-one-rule-changed/",
-      "date": "2026-12-29T22:27:55Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Claude Code designed a PCB, and it worked right away",
-      "link": "https://blog.adafruit.com/2026/12/29/claude-code-designed-my-pcb-and-it-worked-right-away/",
-      "date": "2026-12-29T22:21:13Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building a tiny GTA-style Open City game for ESP32",
-      "link": "https://blog.adafruit.com/2026/12/29/building-a-tiny-gta-style-open-city-game-for-esp32/",
-      "date": "2026-12-29T21:55:30Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Allwinner ThunderWorkbench: embedded hardware debugging workbench & MCP bridge for AI agents",
-      "link": "https://blog.adafruit.com/2026/12/29/allwinner-thunderworkbench-embedded-hardware-debugging-workbench-mcp-bridge-for-ai-agents/",
-      "date": "2026-12-29T21:42:39Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Building a programmable 3D Christmas tree",
-      "link": "https://blog.adafruit.com/2026/12/29/building-a-programmable-3d-christmas-tree/",
-      "date": "2026-12-29T21:29:50Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "DIY split-flap display with games and multilingual word clock",
-      "link": "https://blog.adafruit.com/2026/12/29/diy-split-flap-display-with-games-and-multilingual-word-clock/",
-      "date": "2026-12-29T20:08:15Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
     },
     {
