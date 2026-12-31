@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-31T06:32:08Z",
+  "updated": "2026-12-31T19:54:37Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "John Park’s Workshop returns next week",
+      "link": "https://blog.adafruit.com/2026/12/31/john-parks-workshop-returns-next-week-4/",
+      "date": "2026-12-31T18:59:33Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "NeoSander Tool Holder Pen #3Dprinting #3DThursday",
+      "link": "https://blog.adafruit.com/2026/12/31/neosander-tool-holder-pen-3dprinting-3dthursday/",
+      "date": "2026-12-31T18:00:37Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
+      "link": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
+      "date": "2026-12-31T18:00:07Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Paper Cup Holds a Tune",
+      "link": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
+      "date": "2026-12-31T15:00:58Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
+      "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
+      "date": "2026-12-31T12:00:01Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "The Morris Worm Source Code Surfaces",
+      "link": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
+      "date": "2026-12-31T09:00:12Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "From the mail bag…",
+      "link": "https://blog.adafruit.com/2026/12/31/from-the-mail-bag-820/",
+      "date": "2026-12-31T06:30:48Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
     {
       "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
       "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
@@ -26,6 +82,14 @@
       "source": "Hackaday",
       "source_url": "https://hackaday.com/",
       "tag": "electronics"
+    },
+    {
+      "title": "This Year in Rails",
+      "link": "https://rubyonrails.org/2026/12/31/this-week-in-rails",
+      "date": "2026-12-31T00:00:00Z",
+      "source": "Ruby on Rails",
+      "source_url": "https://rubyonrails.org/",
+      "tag": "rails"
     },
     {
       "title": "Apple macOS 27 runs natively on ARM PCs via custom builds",
@@ -81,62 +145,6 @@
       "date": "2026-12-30T22:03:38Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Windows 3.1 ported to WebAssembly, no emulator or VM needed",
-      "link": "https://blog.adafruit.com/2026/12/30/windows-3-1-ported-to-webassembly-no-emulator-or-vm-needed/",
-      "date": "2026-12-30T22:00:23Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "picolinux: Linux 6.12 running natively on a stock Raspberry Pi Pico 2 W: 520 KB of RAM, no PSRAM, no SD card",
-      "link": "https://blog.adafruit.com/2026/12/30/picolinux-linux-6-12-running-natively-on-a-stock-raspberry-pi-pico-2-w-520-kb-of-ram-no-psram-no-sd-card/",
-      "date": "2026-12-30T21:46:31Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Can You Imagine a More Exciting PS2 Game Than Windows NT?",
-      "link": "https://hackaday.com/2026/12/30/can-you-imagine-a-more-exciting-ps2-game-than-windows-nt/",
-      "date": "2026-12-30T21:00:37Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "DIY LED World Map With Live Data (ESP32)",
-      "link": "https://blog.adafruit.com/2026/12/30/diy-led-world-map-with-live-data-esp32/",
-      "date": "2026-12-30T16:49:40Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Three Years of Looking Up, Visualized",
-      "link": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized/",
-      "date": "2026-12-30T16:30:08Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Even a Pile of Matchboxes Can Learn",
-      "link": "https://hackaday.com/2026/12/30/even-a-pile-of-matchboxes-can-learn/",
-      "date": "2026-12-30T15:00:18Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Make a Mini-Mechanic Manikin",
-      "link": "https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/",
-      "date": "2026-12-30T12:00:47Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -238,14 +246,6 @@
     {
       "title": "On Rails — Marco Roth: Teaching Rails to Read Its Own Template",
       "link": "https://rubyonrails.org/2026/11/13/on-rails-marco-roth-herb-reaction-view",
-      "date": "2026-11-13T00:00:00Z",
-      "source": "Ruby on Rails",
-      "source_url": "https://rubyonrails.org/",
-      "tag": "rails"
-    },
-    {
-      "title": "Hotwire guide and more",
-      "link": "https://rubyonrails.org/2026/11/13/this-week-in-rails",
       "date": "2026-11-13T00:00:00Z",
       "source": "Ruby on Rails",
       "source_url": "https://rubyonrails.org/",
