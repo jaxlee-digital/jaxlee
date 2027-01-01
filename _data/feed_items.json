@@ -1,8 +1,64 @@
 {
-  "updated": "2026-12-31T19:54:37Z",
+  "updated": "2027-01-01T07:01:29Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "DIY E-Paper Clamshell Typer",
+      "link": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "date": "2027-01-01T06:00:44Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Happy New Year, 2027! 🪩🥳",
+      "link": "https://blog.adafruit.com/2026/12/31/happy-new-year-2027-%f0%9f%aa%a9%f0%9f%a5%b3/",
+      "date": "2027-01-01T04:59:45Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Nanobots On The Brain",
+      "link": "https://hackaday.com/2026/12/31/nanobots-on-the-brain/",
+      "date": "2027-01-01T03:00:27Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Raspberry Pi Zero/W, 2 Snap-Fit Case – PETG for Heat Resistance #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/31/raspberry-pi-zero-w-2-snap-fit-case-petg-for-heat-resistance-3dthursday-3dprinting/",
+      "date": "2027-01-01T00:07:09Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "A Look Inside the ESP32-S3’s Multi-Die Package",
+      "link": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
+      "date": "2027-01-01T00:00:51Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Feather RP2040 USB Host Case – jfedor’s 2-Piece Snap Case #3DThursday #3DPrinting",
+      "link": "https://blog.adafruit.com/2026/12/31/feather-rp2040-usb-host-case-jfedors-2-piece-snap-case-3dthursday-3dprinting/",
+      "date": "2026-12-31T22:10:32Z",
+      "source": "Adafruit Blog",
+      "source_url": "https://blog.adafruit.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
+      "link": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
+      "date": "2026-12-31T21:00:40Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "John Park’s Workshop returns next week",
       "link": "https://blog.adafruit.com/2026/12/31/john-parks-workshop-returns-next-week-4/",
@@ -44,43 +100,11 @@
       "tag": "electronics"
     },
     {
-      "title": "The Morris Worm Source Code Surfaces",
-      "link": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
-      "date": "2026-12-31T09:00:12Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "From the mail bag…",
       "link": "https://blog.adafruit.com/2026/12/31/from-the-mail-bag-820/",
       "date": "2026-12-31T06:30:48Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Unboxing and Booting an Untouched, Nearly-Unknown PC From 1983",
-      "link": "https://hackaday.com/2026/12/30/unboxing-and-booting-an-untouched-nearly-unknown-pc-from-1983/",
-      "date": "2026-12-31T06:00:55Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "FLOSS Weekly Episode 887: The Fractured Whiteboard",
-      "link": "https://hackaday.com/2026/12/30/floss-weekly-episode-887-the-fractured-whiteboard/",
-      "date": "2026-12-31T03:00:45Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "FPGA Tetris Does It All Without a CPU",
-      "link": "https://hackaday.com/2026/12/30/fpga-tetris-does-it-all-without-a-cpu/",
-      "date": "2026-12-31T00:00:21Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
@@ -119,30 +143,6 @@
       "title": "espix: a Unix(-like) kernel/runtime environment for ESP32",
       "link": "https://blog.adafruit.com/2026/12/30/espix-a-unix-like-kernel-runtime-environment-for-esp32/",
       "date": "2026-12-30T22:23:03Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A 3D-printed Moon lamp that shows tonight’s real Moon",
-      "link": "https://blog.adafruit.com/2026/12/30/a-3d-printed-moon-lamp-that-shows-tonights-real-moon/",
-      "date": "2026-12-30T22:18:08Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "A round car gauge for an ESP32-S3 AMOLED display",
-      "link": "https://blog.adafruit.com/2026/12/30/a-round-car-gauge-for-an-esp32-s3-amoled-display/",
-      "date": "2026-12-30T22:13:24Z",
-      "source": "Adafruit Blog",
-      "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "zspot: A Spotify Connect player based on the Zephyr RTOS",
-      "link": "https://blog.adafruit.com/2026/12/30/zspot-a-spotify-connect-player-based-on-the-zephyr-rtos/",
-      "date": "2026-12-30T22:03:38Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
       "tag": "electronics"
