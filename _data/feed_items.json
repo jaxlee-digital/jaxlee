@@ -1,8 +1,40 @@
 {
-  "updated": "2027-01-01T07:01:29Z",
+  "updated": "2027-01-01T19:55:29Z",
   "count": 57,
   "errors": [],
   "items": [
+    {
+      "title": "[Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space",
+      "link": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+      "date": "2027-01-01T18:00:36Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "This Week In Security: Anacron Backdoor, Ansible Galaxy Breach, German Root Shells, MrBeast Spies",
+      "link": "https://hackaday.com/2027/01/01/this-week-in-security-anacron-backdoor-ansible-galaxy-breach-german-root-shells-mrbeast-spies/",
+      "date": "2027-01-01T15:00:59Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "link": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+      "date": "2027-01-01T12:00:55Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
+    {
+      "title": "Blendy, CAD for Android",
+      "link": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "date": "2027-01-01T09:00:28Z",
+      "source": "Hackaday",
+      "source_url": "https://hackaday.com/",
+      "tag": "electronics"
+    },
     {
       "title": "DIY E-Paper Clamshell Typer",
       "link": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
@@ -52,14 +84,6 @@
       "tag": "electronics"
     },
     {
-      "title": "Hey Claude, Make This Abandoned Hardware Useful Again",
-      "link": "https://hackaday.com/2026/12/31/hey-claude-make-this-abandoned-hardware-useful-again/",
-      "date": "2026-12-31T21:00:40Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
       "title": "John Park’s Workshop returns next week",
       "link": "https://blog.adafruit.com/2026/12/31/john-parks-workshop-returns-next-week-4/",
       "date": "2026-12-31T18:59:33Z",
@@ -73,30 +97,6 @@
       "date": "2026-12-31T18:00:37Z",
       "source": "Adafruit Blog",
       "source_url": "https://blog.adafruit.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Christmas Tree Evades Cat, Uses its Motors to Travel the World",
-      "link": "https://hackaday.com/2026/12/31/christmas-tree-evades-cat-uses-its-motors-to-travel-the-world/",
-      "date": "2026-12-31T18:00:07Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Paper Cup Holds a Tune",
-      "link": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
-      "date": "2026-12-31T15:00:58Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
-      "tag": "electronics"
-    },
-    {
-      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
-      "link": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
-      "date": "2026-12-31T12:00:01Z",
-      "source": "Hackaday",
-      "source_url": "https://hackaday.com/",
       "tag": "electronics"
     },
     {
