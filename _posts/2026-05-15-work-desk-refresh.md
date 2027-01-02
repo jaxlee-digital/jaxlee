@@ -38,6 +38,8 @@ I added a new keyboard pullout to fit everything.
   </div>
 </figure>
 
+The wood is basswood. The glue-up wasn't great, and there was some warping, but nothing a little sanding couldn't fix. It's a light wood and needed a topcoat for durability. Water-based to avoid yellowing.
+
 I still haven't finished attaching it.
 
 ---
