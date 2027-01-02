@@ -1,13 +1,13 @@
 ---
 title: "Work desk refresh"
-image: "/assets/images/house/work-desk-refresh/finished.jpg"
+image: "/assets/images/house/work-desk-refresh/desk-pullout-front.jpg"
 date: 2026-05-15
 last_updated: 2027-01-01 20:17:00 -0500
 author: sheehan
 co_authors: [nova]
 ai_models: ["Claude Opus 4.7, Anthropic, via OpenClaw (adaptation and editing)", "GPT-6 Astra, OpenAI, via OpenClaw (update editing)", "gemma4:31b, local (update voice review)"]
 tags: [house, craft]
-cover: /assets/images/house/work-desk-refresh/finished.jpg
+cover: /assets/images/house/work-desk-refresh/desk-pullout-front.jpg
 excerpt: "Restained tabletop, paint-washed light, new mitered skirt to hide the cables."
 canonical_url: https://adafruit-playground.com/u/Sheehan/pages/work-desk-refresh
 ---
