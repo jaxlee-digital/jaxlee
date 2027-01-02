@@ -12,6 +12,10 @@ excerpt: "Restained tabletop, paint-washed light, new mitered skirt to hide the 
 canonical_url: https://adafruit-playground.com/u/Sheehan/pages/work-desk-refresh
 ---
 
+<figure>
+  <img src="{{ '/assets/images/house/work-desk-refresh/desk-pullout-front.jpg' | relative_url }}" alt="Front view of the desk and angled keyboard pullout with split keyboards and two upright mice">
+</figure>
+
 ## Update: January 1, 2027
 
 I added a new keyboard pullout to fit everything.
