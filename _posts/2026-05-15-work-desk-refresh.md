@@ -2,15 +2,47 @@
 title: "Work desk refresh"
 image: "/assets/images/house/work-desk-refresh/finished.jpg"
 date: 2026-05-15
-last_updated: 2026-05-15
+last_updated: 2027-01-01 20:17:00 -0500
 author: sheehan
 co_authors: [nova]
-ai_models: ["Claude Opus 4.7, Anthropic, via OpenClaw (adaptation and editing)"]
+ai_models: ["Claude Opus 4.7, Anthropic, via OpenClaw (adaptation and editing)", "GPT-6 Astra, OpenAI, via OpenClaw (update editing)", "gemma4:31b, local (update voice review)"]
 tags: [house, craft]
 cover: /assets/images/house/work-desk-refresh/finished.jpg
 excerpt: "Restained tabletop, paint-washed light, new mitered skirt to hide the cables."
 canonical_url: https://adafruit-playground.com/u/Sheehan/pages/work-desk-refresh
 ---
+
+## Update: January 1, 2027
+
+I added a new keyboard pullout to fit everything.
+
+<figure>
+  <img src="{{ '/assets/images/house/work-desk-refresh/pullout-setup.jpg' | relative_url }}" alt="Angled wooden keyboard pullout holding a split keyboard, a compact pink keyboard and two upright mice beneath the desk">
+</figure>
+
+<figure class="ba-pair">
+  <div>
+    <img src="{{ '/assets/images/house/work-desk-refresh/pullout-template.jpg' | relative_url }}" alt="Paper template with angled wings taped together on the workbench" loading="lazy">
+  </div>
+  <div>
+    <img src="{{ '/assets/images/house/work-desk-refresh/pullout-dowels.jpg' | relative_url }}" alt="Wooden dowels and matching holes in the angled pullout joint" loading="lazy">
+  </div>
+</figure>
+
+<figure class="ba-pair">
+  <div>
+    <img src="{{ '/assets/images/house/work-desk-refresh/pullout-clamped.jpg' | relative_url }}" alt="Three-piece keyboard pullout held together with bar clamps" loading="lazy">
+  </div>
+  <div>
+    <img src="{{ '/assets/images/house/work-desk-refresh/pullout-sanded.jpg' | relative_url }}" alt="Assembled wooden pullout with sanded edges and angled side wings on the workbench" loading="lazy">
+  </div>
+</figure>
+
+I still haven't finished attaching it.
+
+---
+
+## Original post: May 15, 2026
 
 Since going remote in 2016, I've been upgrading my office setup piece by piece each year. This year I moved and wanted to change the color of the desk to match the new office, and add a skirt to hide all the cords now that the desk sits in the middle of the room. I'd already stained and sealed the tabletop, so I figured it would be a quick project. I was wrong.
 
